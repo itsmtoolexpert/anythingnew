@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350" font-family="Helvetica, Arial, sans-serif">
+<style>
+  .bg{fill:#FAF8F3}
+  .t{fill:#14161A}
+  .m{fill:#4A4F57}
+  .lbl{fill:#6B7280;font-weight:700;letter-spacing:2px}
+  .vendor{fill:#F1F3F6;stroke:#9CA3AF;stroke-width:2}
+  .node{fill:#FFFFFF;stroke:#C9CDD3;stroke-width:3}
+  .loop{fill:none;stroke:#C9CDD3;stroke-width:5;stroke-dasharray:2 12;stroke-linecap:round}
+  .card{fill:#FFFFFF;stroke:#C9CDD3;stroke-width:2}
+  .inv{fill:#FFF4E5;stroke:#C2410C;stroke-width:3;stroke-dasharray:10 8}
+  .tok{fill:#1D4ED8}
+  @keyframes n1{0%,2%{stroke:#1D4ED8;fill:#EEF3FF}20%,100%{stroke:#C9CDD3;fill:#FFFFFF}}
+  @keyframes n2{0%,23%{stroke:#C9CDD3;fill:#FFFFFF}25%,45%{stroke:#1D4ED8;fill:#EEF3FF}48%,100%{stroke:#C9CDD3;fill:#FFFFFF}}
+  @keyframes n3{0%,48%{stroke:#C9CDD3;fill:#FFFFFF}50%,72%{stroke:#15803D;fill:#ECFDF3}75%,100%{stroke:#C9CDD3;fill:#FFFFFF}}
+  @keyframes n4{0%,73%{stroke:#C9CDD3;fill:#FFFFFF}75%,96%{stroke:#1D4ED8;fill:#EEF3FF}99%,100%{stroke:#C9CDD3;fill:#FFFFFF}}
+  #n1{animation:n1 10s linear infinite}
+  #n2{animation:n2 10s linear infinite}
+  #n3{animation:n3 10s linear infinite}
+  #n4{animation:n4 10s linear infinite}
+  @keyframes ex{0%,50%{stroke-dashoffset:0;opacity:.25}52%,80%{opacity:1}100%{stroke-dashoffset:-180;opacity:.25}}
+  #exlink{animation:ex 10s linear infinite}
+  @keyframes q{0%,52%{opacity:.35}58%,66%{opacity:1}72%,100%{opacity:.35}}
+  #qbox{animation:q 10s linear infinite}
+  @keyframes s{0%,74%{opacity:0}78%,96%{opacity:1}100%{opacity:0}}
+  #self{animation:s 10s linear infinite}
+</style>
+<rect class="bg" width="1080" height="1350"/>
+
+<text class="t" x="60" y="100" font-size="54" font-weight="800">The fixer is also the auditor</text>
+<text class="m" x="60" y="146" font-size="23">Datadog, Nov 30: Bits AI now detects, investigates and remediates.</text>
+<text class="m" x="60" y="178" font-size="23">Its new AI Control Plane reviews what the agents did.</text>
+
+<rect class="vendor" x="50" y="210" width="980" height="650" rx="22"/>
+<text class="lbl" x="80" y="248" font-size="20">INSIDE ONE VENDOR: DATADOG</text>
+
+<path class="loop" d="M540,330 A310,205 0 0 1 850,535 A310,205 0 0 1 540,740 A310,205 0 0 1 230,535 A310,205 0 0 1 540,330 Z"/>
+
+<circle class="tok" r="14">
+  <animateMotion dur="10s" repeatCount="indefinite" path="M540,330 A310,205 0 0 1 850,535 A310,205 0 0 1 540,740 A310,205 0 0 1 230,535 A310,205 0 0 1 540,330 Z"/>
+</circle>
+
+<g>
+  <rect id="n1" class="node" x="400" y="275" width="280" height="110" rx="14"/>
+  <text class="t" x="540" y="320" font-size="30" font-weight="800" text-anchor="middle">1 · Detect</text>
+  <text class="m" x="540" y="356" font-size="21" text-anchor="middle">Bits AI, from first alert</text>
+</g>
+<g>
+  <rect id="n2" class="node" x="720" y="480" width="290" height="110" rx="14"/>
+  <text class="t" x="865" y="525" font-size="30" font-weight="800" text-anchor="middle">2 · Investigate</text>
+  <text class="m" x="865" y="561" font-size="21" text-anchor="middle">runs on Scout 1.0 model</text>
+</g>
+<g>
+  <rect id="n3" class="node" x="380" y="685" width="320" height="120" rx="14"/>
+  <text class="t" x="540" y="728" font-size="30" font-weight="800" text-anchor="middle">3 · Remediate</text>
+  <text class="m" x="540" y="760" font-size="20" text-anchor="middle">scripts, API calls, fix PRs</text>
+  <text class="m" x="540" y="788" font-size="20" text-anchor="middle">inside guardrails you set</text>
+</g>
+<g>
+  <rect id="n4" class="node" x="70" y="470" width="300" height="130" rx="14"/>
+  <text class="t" x="220" y="512" font-size="30" font-weight="800" text-anchor="middle">4 · Review</text>
+  <text class="m" x="220" y="546" font-size="20" text-anchor="middle">AI Control Plane: behavior,</text>
+  <text class="m" x="220" y="574" font-size="20" text-anchor="middle">quality, risk, cost</text>
+</g>
+
+<g id="self">
+  <text x="540" y="470" font-size="26" font-weight="800" text-anchor="middle" fill="#C2410C">Same vendor acts</text>
+  <text x="540" y="504" font-size="26" font-weight="800" text-anchor="middle" fill="#C2410C">and grades the act</text>
+  <text class="m" x="540" y="540" font-size="20" text-anchor="middle">AI Guard (GA) blocks unsafe actions inline</text>
+</g>
+
+
+
+<line id="exlink" x1="540" y1="805" x2="540" y2="905" stroke="#C2410C" stroke-width="5" stroke-dasharray="12 10"/>
+<g id="qbox">
+  <rect class="inv" x="170" y="905" width="740" height="112" rx="16"/>
+  <text class="t" x="540" y="950" font-size="28" font-weight="800" text-anchor="middle">ITSM change record (ServiceNow, JSM) ?</text>
+  <text class="m" x="540" y="988" font-size="21" text-anchor="middle">not mentioned in the Nov 30 announcement</text>
+</g>
+
+<text class="lbl" x="60" y="1068" font-size="20">SAME WEEKEND, THE SPEND GATE MOVED TO THE GATEWAY</text>
+<rect class="card" x="60" y="1084" width="470" height="100" rx="12"/>
+<text class="t" x="80" y="1124" font-size="23" font-weight="800">Azure AI Gateway · GA Nov 28</text>
+<text class="m" x="80" y="1160" font-size="20">spend by user/team/app, budget limits</text>
+<rect class="card" x="550" y="1084" width="470" height="100" rx="12"/>
+<text class="t" x="570" y="1124" font-size="23" font-weight="800">Datadog AI Gateway · LA</text>
+<text class="m" x="570" y="1160" font-size="20">spend controls, 10+ model providers</text>
+
+<text class="t" x="60" y="1240" font-size="25" font-weight="700">If one vendor fixes the incident and grades the fix,</text>
+<text class="t" x="60" y="1274" font-size="25" font-weight="700">your change record is the only independent witness.</text>
+<text class="m" x="60" y="1324" font-size="20">Emerging Things · Rahul Adokar</text>
+</svg>
