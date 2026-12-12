@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350" font-family="Helvetica, Arial, sans-serif">
+<style>
+  .bg{fill:#F7F5F0}
+  .ink{fill:#14213D}
+  .muted{fill:#4A5568}
+  .card{fill:#FFFFFF;stroke:#CBD5E0;stroke-width:2}
+  .hl{fill:#E6F0FF;stroke:#2B6CB0;stroke-width:3;opacity:0}
+  .hlsec{fill:#FDECEC;stroke:#C53030;stroke-width:3;opacity:0}
+  .spine{stroke:#CBD5E0;stroke-width:6}
+  .spinefill{stroke:#2B6CB0;stroke-width:6;stroke-dasharray:680;stroke-dashoffset:680}
+  .node{fill:#FFFFFF;stroke:#2B6CB0;stroke-width:4}
+  .date{font-size:20px;font-weight:700;fill:#2B6CB0;letter-spacing:1px}
+  .vend{font-size:26px;font-weight:800;fill:#14213D}
+  .det{font-size:21px;fill:#2D3748}
+  .tag{font-size:20px;font-weight:700}
+  .cmdb{fill:#FFFAF0;stroke:#D69E2E;stroke-width:4;stroke-dasharray:14 10}
+  .q{fill:#D69E2E;font-weight:800;font-size:72px}
+  .cnt{font-size:44px;font-weight:800;fill:#FFFFFF;opacity:0}
+  @keyframes h1{0%,3%{opacity:0}7%,92%{opacity:1}97%,100%{opacity:0}}
+  @keyframes h2{0%,15%{opacity:0}19%,92%{opacity:1}97%,100%{opacity:0}}
+  @keyframes h3{0%,27%{opacity:0}31%,92%{opacity:1}97%,100%{opacity:0}}
+  @keyframes h4{0%,39%{opacity:0}43%,92%{opacity:1}97%,100%{opacity:0}}
+  @keyframes h5{0%,51%{opacity:0}55%,92%{opacity:1}97%,100%{opacity:0}}
+  @keyframes c1{0%,3%{opacity:0}7%,15%{opacity:1}19%,100%{opacity:0}}
+  @keyframes c2{0%,15%{opacity:0}19%,27%{opacity:1}31%,100%{opacity:0}}
+  @keyframes c3{0%,27%{opacity:0}31%,39%{opacity:1}43%,100%{opacity:0}}
+  @keyframes c4{0%,39%{opacity:0}43%,51%{opacity:1}55%,100%{opacity:0}}
+  @keyframes c5{0%,51%{opacity:0}55%,92%{opacity:1}97%,100%{opacity:0}}
+  @keyframes fill{0%{stroke-dashoffset:680}55%,92%{stroke-dashoffset:0}100%{stroke-dashoffset:680}}
+  @keyframes qpulse{0%,58%{opacity:.3}65%{opacity:1}71%{opacity:.45}77%{opacity:1}100%{opacity:.3}}
+  @keyframes box{0%,58%{stroke:#D69E2E}65%,90%{stroke:#C05621}100%{stroke:#D69E2E}}
+  @keyframes thesis{0%,66%{fill:#4A5568}74%,94%{fill:#14213D}100%{fill:#4A5568}}
+  .a1{animation:h1 10s linear infinite}
+  .a2{animation:h2 10s linear infinite}
+  .a3{animation:h3 10s linear infinite}
+  .a4{animation:h4 10s linear infinite}
+  .a5{animation:h5 10s linear infinite}
+  .k1{animation:c1 10s linear infinite}
+  .k2{animation:c2 10s linear infinite}
+  .k3{animation:c3 10s linear infinite}
+  .k4{animation:c4 10s linear infinite}
+  .k5{animation:c5 10s linear infinite}
+  .spinefill{animation:fill 10s linear infinite}
+  .qp{animation:qpulse 10s linear infinite}
+  .bx{animation:box 10s linear infinite}
+  .th{animation:thesis 10s linear infinite}
+</style>
+<rect class="bg" width="1080" height="1350"/>
+
+<!-- Title -->
+<text x="60" y="112" class="ink" font-size="54" font-weight="800">One week. Five agent inventories.</text>
+<text x="60" y="160" class="muted" font-size="26">Dec 1–8, 2026: who now discovers, registers or scopes your AI agents</text>
+
+<!-- Counter badge -->
+<circle cx="980" cy="214" r="38" fill="#2B6CB0"/>
+<text x="980" y="230" text-anchor="middle" class="cnt k1">1</text>
+<text x="980" y="230" text-anchor="middle" class="cnt k2">2</text>
+<text x="980" y="230" text-anchor="middle" class="cnt k3">3</text>
+<text x="980" y="230" text-anchor="middle" class="cnt k4">4</text>
+<text x="980" y="230" text-anchor="middle" class="cnt k5">5</text>
+<text x="925" y="222" text-anchor="end" class="muted" font-size="22" font-weight="700">inventories shipped</text>
+
+<!-- Spine -->
+<line x1="110" y1="320" x2="110" y2="1000" class="spine"/>
+<line x1="110" y1="320" x2="110" y2="1000" class="spinefill"/>
+
+<!-- Row 1: AWS -->
+<rect x="160" y="268" width="860" height="130" rx="16" class="card"/>
+<rect x="160" y="268" width="860" height="130" rx="16" class="hl a1"/>
+<circle cx="110" cy="333" r="16" class="node"/>
+<text x="190" y="302" class="date">TUE DEC 1 · HYPERSCALER</text>
+<text x="190" y="337" class="vend">AWS Continuum for agents</text>
+<text x="190" y="373" class="det">Scans AWS, Azure, Google Cloud for shadow agents · gated preview</text>
+
+<!-- Row 2: Akamai -->
+<rect x="160" y="414" width="860" height="130" rx="16" class="card"/>
+<rect x="160" y="414" width="860" height="130" rx="16" class="hlsec a2"/>
+<circle cx="110" cy="479" r="16" class="node"/>
+<text x="190" y="448" class="date">TUE DEC 1 · SECURITY / EDGE</text>
+<text x="190" y="483" class="vend">Akamai Agent Security</text>
+<text x="190" y="519" class="det">Finds agents, maps what each can reach · on sale Q1 2027</text>
+
+<!-- Row 3: F5 Zenity -->
+<rect x="160" y="560" width="860" height="130" rx="16" class="card"/>
+<rect x="160" y="560" width="860" height="130" rx="16" class="hlsec a3"/>
+<circle cx="110" cy="625" r="16" class="node"/>
+<text x="190" y="594" class="date">THU DEC 3 · SECURITY / NETWORK</text>
+<text x="190" y="629" class="vend">F5 to acquire Zenity · ~$700M</text>
+<text x="190" y="665" class="det">Buys agent mapping + governance · close expected FQ2 2027</text>
+
+<!-- Row 4: Salesforce -->
+<rect x="160" y="706" width="860" height="130" rx="16" class="card"/>
+<rect x="160" y="706" width="860" height="130" rx="16" class="hl a4"/>
+<circle cx="110" cy="771" r="16" class="node"/>
+<text x="190" y="740" class="date">THU DEC 3 → GA DEC 8 · SAAS PLATFORM</text>
+<text x="190" y="775" class="vend">Salesforce Agent Identity</text>
+<text x="190" y="811" class="det">Every agent registers and identifies itself on every request</text>
+
+<!-- Row 5: Virtana -->
+<rect x="160" y="852" width="860" height="130" rx="16" class="card"/>
+<rect x="160" y="852" width="860" height="130" rx="16" class="hl a5"/>
+<circle cx="110" cy="917" r="16" class="node"/>
+<text x="190" y="886" class="date">MON DEC 7 · OBSERVABILITY</text>
+<text x="190" y="921" class="vend">Virtana agent accountability controls</text>
+<text x="190" y="957" class="det">Role scopes, graduated autonomy, audit log per IT ops agent</text>
+
+<!-- ITSM box -->
+<rect x="60" y="1020" width="960" height="150" rx="18" class="cmdb bx"/>
+<text x="95" y="1062" class="date" fill="#C05621" style="fill:#C05621">ITSM / CMDB THIS WEEK</text>
+<text x="95" y="1100" class="det" font-size="23">Policy sync only (ServiceNow × AWS AgentCore, Dec 1).</text>
+<text x="95" y="1140" class="det" font-size="23" font-weight="700">A new agent inventory from ITSM:</text>
+<text x="950" y="1124" text-anchor="middle" class="q qp">?</text>
+
+<!-- Thesis -->
+<text x="540" y="1228" text-anchor="middle" font-size="27" font-weight="800" class="th">The agent inventory is now a product others sell.</text>
+<text x="540" y="1264" text-anchor="middle" font-size="27" font-weight="800" class="th">Make every one of them a CMDB discovery feed.</text>
+
+<!-- Footer -->
+<text x="540" y="1322" text-anchor="middle" class="muted" font-size="20">Emerging Things · Rahul Adokar</text>
+</svg>

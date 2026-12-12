@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350" font-family="Helvetica, Arial, sans-serif">
+<style>
+  .bg{fill:#FAF8F3}
+  .t{fill:#14161A}
+  .m{fill:#4A4F57}
+  .lbl{fill:#6B7280;font-weight:700;letter-spacing:2px}
+  .card{fill:#FFFFFF;stroke:#C9CDD3;stroke-width:3}
+  .q{fill:#FFF4E5;stroke:#C2410C;stroke-width:3;stroke-dasharray:10 8}
+  .spine{stroke:#D5D8DD;stroke-width:8;fill:none;stroke-linecap:round}
+  @keyframes c1{0%,4%{stroke:#C9CDD3;fill:#FFFFFF}6%,94%{stroke:#1D4ED8;fill:#EEF3FF}98%,100%{stroke:#C9CDD3;fill:#FFFFFF}}
+  @keyframes c2{0%,17%{stroke:#C9CDD3;fill:#FFFFFF}19%,94%{stroke:#1D4ED8;fill:#EEF3FF}98%,100%{stroke:#C9CDD3;fill:#FFFFFF}}
+  @keyframes c3{0%,30%{stroke:#C9CDD3;fill:#FFFFFF}32%,94%{stroke:#B45309;fill:#FFF7E6}98%,100%{stroke:#C9CDD3;fill:#FFFFFF}}
+  @keyframes c4{0%,43%{stroke:#C9CDD3;fill:#FFFFFF}45%,94%{stroke:#15803D;fill:#ECFDF3}98%,100%{stroke:#C9CDD3;fill:#FFFFFF}}
+  @keyframes c5{0%,56%{stroke:#C9CDD3;fill:#FFFFFF}58%,94%{stroke:#1D4ED8;fill:#EEF3FF}98%,100%{stroke:#C9CDD3;fill:#FFFFFF}}
+  #c1{animation:c1 10s linear infinite}
+  #c2{animation:c2 10s linear infinite}
+  #c3{animation:c3 10s linear infinite}
+  #c4{animation:c4 10s linear infinite}
+  #c5{animation:c5 10s linear infinite}
+  @keyframes tok{0%{transform:translate(88px,300px);opacity:0}3%{opacity:1}
+    13%{transform:translate(88px,440px)}26%{transform:translate(88px,580px)}39%{transform:translate(88px,720px)}
+    52%{transform:translate(88px,860px)}62%{transform:translate(88px,960px);opacity:1}66%,100%{transform:translate(88px,960px);opacity:0}}
+  #tok{animation:tok 10s linear infinite}
+  @keyframes fill{0%{stroke-dashoffset:700}62%{stroke-dashoffset:0}94%{stroke-dashoffset:0}100%{stroke-dashoffset:700}}
+  #fillspine{stroke-dasharray:700;animation:fill 10s linear infinite}
+  @keyframes merge{0%,43%{transform:scale(1)}46%{transform:scale(1.12)}49%{transform:scale(1)}52%{transform:scale(1.12)}55%,100%{transform:scale(1)}}
+  #mergebtn{transform-box:fill-box;transform-origin:center;animation:merge 10s linear infinite}
+  @keyframes br{0%,64%{opacity:.12}68%,94%{opacity:1}100%{opacity:.12}}
+  #bridge{animation:br 10s linear infinite}
+  @keyframes dash{from{stroke-dashoffset:0}to{stroke-dashoffset:-36}}
+  #bridge path{animation:dash 1s linear infinite}
+  @keyframes qq{0%,70%{opacity:.4}75%,94%{opacity:1}100%{opacity:.4}}
+  #qbox{animation:qq 10s linear infinite}
+  @keyframes th{0%,78%{fill:#6B7280}82%,96%{fill:#14161A}100%{fill:#6B7280}}
+  .th{animation:th 10s linear infinite}
+</style>
+<rect class="bg" width="1080" height="1350"/>
+
+<text class="t" x="60" y="100" font-size="52" font-weight="800">The merge button is the new CAB</text>
+<text class="m" x="60" y="150" font-size="24">Dec 1–8: agents write, fix, score and ship the change.</text>
+<text class="m" x="60" y="184" font-size="24">The human yes now happens at merge, not in the change ticket.</text>
+
+<text class="lbl" x="130" y="248" font-size="20">THE PIPELINE (WHERE THE CHANGE IS JUDGED)</text>
+<text class="lbl" x="790" y="248" font-size="20">ITSM</text>
+
+<!-- spine -->
+<line class="spine" x1="88" y1="300" x2="88" y2="960"/>
+<line id="fillspine" x1="88" y1="300" x2="88" y2="960" stroke="#1D4ED8" stroke-width="8" stroke-linecap="round" fill="none"/>
+
+<!-- stage 1 -->
+<rect id="c1" class="card" x="130" y="270" width="600" height="110" rx="16"/>
+<text class="t" x="155" y="315" font-size="28" font-weight="800">1 · Agent writes the change</text>
+<text class="m" x="155" y="352" font-size="21">Claude, Codex, Cursor connect via Bitbucket MCP</text>
+<text class="m" x="700" y="315" font-size="20" text-anchor="end">Atlassian · Dec 8</text>
+
+<!-- stage 2 -->
+<rect id="c2" class="card" x="130" y="410" width="600" height="110" rx="16"/>
+<text class="t" x="155" y="455" font-size="28" font-weight="800">2 · Agent fixes builds and tests</text>
+<text class="m" x="155" y="492" font-size="21">Bitbucket Agentic Pipelines · available now</text>
+
+<!-- stage 3 -->
+<rect id="c3" class="card" x="130" y="550" width="600" height="110" rx="16"/>
+<text class="t" x="155" y="595" font-size="28" font-weight="800">3 · Agent scores the risk on the PR</text>
+<text class="m" x="155" y="632" font-size="21">AWS Ops Agent: SAFE / CAUTION / BLOCK · GA Dec 2</text>
+
+<!-- stage 4 -->
+<rect id="c4" class="card" x="130" y="690" width="600" height="110" rx="16"/>
+<text class="t" x="155" y="735" font-size="28" font-weight="800">4 · Engineer clicks merge</text>
+<text class="m" x="155" y="772" font-size="21">Merge queue + checks · the only human gate</text>
+<g id="mergebtn">
+  <rect x="590" y="702" width="120" height="42" rx="10" fill="#15803D"/>
+  <text x="650" y="731" font-size="21" font-weight="800" fill="#FFFFFF" text-anchor="middle">MERGE</text>
+</g>
+
+<!-- stage 5 -->
+<rect id="c5" class="card" x="130" y="830" width="600" height="110" rx="16"/>
+<text class="t" x="155" y="875" font-size="28" font-weight="800">5 · Rollout checked vs live traffic</text>
+<text class="m" x="155" y="912" font-size="21">Dynatrace Bluebox: evidence to a GitHub Issue · Dec 1</text>
+
+<!-- ITSM box -->
+<rect id="qbox" class="q" x="770" y="480" width="270" height="380" rx="18"/>
+<text class="t" x="905" y="540" font-size="26" font-weight="800" text-anchor="middle">Change record</text>
+<text class="m" x="905" y="575" font-size="21" text-anchor="middle">Jira SM</text>
+<text class="m" x="905" y="603" font-size="21" text-anchor="middle">ServiceNow · BMC</text>
+<text x="905" y="700" font-size="96" font-weight="800" fill="#C2410C" text-anchor="middle">?</text>
+<text class="m" x="905" y="770" font-size="21" text-anchor="middle">Sees the verdict</text>
+<text class="m" x="905" y="798" font-size="21" text-anchor="middle">only if someone</text>
+<text class="m" x="905" y="826" font-size="21" text-anchor="middle">wires it in</text>
+
+<!-- Atlassian bridge (beta) -->
+<g id="bridge">
+  <path d="M730 605 C 750 605, 750 640, 770 640" stroke="#15803D" stroke-width="5" fill="none" stroke-dasharray="12 6"/>
+  <rect x="770" y="890" width="270" height="140" rx="14" fill="#ECFDF3" stroke="#15803D" stroke-width="3"/>
+  <text x="905" y="928" font-size="21" font-weight="800" fill="#15803D" text-anchor="middle">Atlassian bridge</text>
+  <text class="m" x="905" y="960" font-size="20" text-anchor="middle">PR risk + JSM signals</text>
+  <text class="m" x="905" y="988" font-size="20" text-anchor="middle">"risk-based delivery"</text>
+  <text class="m" x="905" y="1015" font-size="20" text-anchor="middle">beta, coming months</text>
+</g>
+
+<!-- token -->
+<circle id="tok" r="16" cx="0" cy="0" fill="#1D4ED8" stroke="#FFFFFF" stroke-width="4"/>
+
+<!-- thesis -->
+<rect x="60" y="1070" width="960" height="130" rx="18" fill="#FFFFFF" stroke="#14161A" stroke-width="3"/>
+<text class="th" x="540" y="1123" font-size="29" font-weight="800" text-anchor="middle">Approval moved to the merge. A change record that</text>
+<text class="th" x="540" y="1165" font-size="29" font-weight="800" text-anchor="middle">can't read the PR becomes the copy, not the record.</text>
+
+<text class="m" x="60" y="1250" font-size="20">Sources: Atlassian Bitbucket release (Dec 8) · AWS Ops Agent What's New (Dec 2)</text>
+<text class="m" x="60" y="1278" font-size="20">· Dynatrace Bluebox release (Dec 1). Bridge is announced, not shipped.</text>
+<text class="t" x="60" y="1322" font-size="22" font-weight="700">Emerging Things · Rahul Adokar</text>
+</svg>
