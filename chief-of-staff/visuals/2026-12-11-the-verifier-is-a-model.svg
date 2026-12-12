@@ -1,0 +1,156 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350" font-family="Helvetica, Arial, sans-serif">
+<style>
+  .bg{fill:#FAF8F3}
+  .t{fill:#14161A}
+  .m{fill:#4A4F57}
+  .lbl{fill:#6B7280;font-weight:700;letter-spacing:2px}
+  .card{fill:#FFFFFF;stroke:#C9CDD3;stroke-width:3}
+  .lane{fill:#FFFFFF;stroke:#E2E4E8;stroke-width:2}
+  .arrow{stroke:#9CA3AF;stroke-width:5;fill:none;stroke-linecap:round}
+  /* stat cards */
+  @keyframes s1{0%,2%{stroke:#C9CDD3}5%,95%{stroke:#B45309}100%{stroke:#C9CDD3}}
+  @keyframes s2{0%,6%{stroke:#C9CDD3}9%,95%{stroke:#1D4ED8}100%{stroke:#C9CDD3}}
+  @keyframes s3{0%,10%{stroke:#C9CDD3}13%,95%{stroke:#1D4ED8}100%{stroke:#C9CDD3}}
+  #s1{animation:s1 10s linear infinite}
+  #s2{animation:s2 10s linear infinite}
+  #s3{animation:s3 10s linear infinite}
+  /* BEFORE lane */
+  @keyframes h1{0%,15%{fill:#FFFFFF;stroke:#C9CDD3}17%,95%{fill:#F3F4F6;stroke:#4A4F57}100%{fill:#FFFFFF;stroke:#C9CDD3}}
+  @keyframes h2{0%,20%{fill:#FFFFFF;stroke:#C9CDD3}22%,95%{fill:#FFFBEB;stroke:#B45309}100%{fill:#FFFFFF;stroke:#C9CDD3}}
+  @keyframes h3{0%,40%{fill:#FFFFFF;stroke:#C9CDD3}42%,95%{fill:#F3F4F6;stroke:#4A4F57}100%{fill:#FFFFFF;stroke:#C9CDD3}}
+  #h1{animation:h1 10s linear infinite}
+  #h2{animation:h2 10s linear infinite}
+  #h3{animation:h3 10s linear infinite}
+  @keyframes th{
+    0%,15%{transform:translate(180px,484px);opacity:0}
+    16%{transform:translate(180px,484px);opacity:1}
+    21%{transform:translate(540px,484px)}
+    39%{transform:translate(540px,484px)}
+    42%{transform:translate(900px,484px);opacity:1}
+    45%,100%{transform:translate(900px,484px);opacity:0}}
+  #th{animation:th 10s linear infinite}
+  @keyframes wt{0%,21%{opacity:0}23%,27%{opacity:1}29%,31%{opacity:.25}33%,38%{opacity:1}40%,100%{opacity:0}}
+  #wait{animation:wt 10s linear infinite}
+  /* AFTER lane */
+  @keyframes j1{0%,44%{fill:#FFFFFF;stroke:#C9CDD3}46%,95%{fill:#F3F4F6;stroke:#4A4F57}100%{fill:#FFFFFF;stroke:#C9CDD3}}
+  @keyframes j2{0%,49%{fill:#FFFFFF;stroke:#C9CDD3}51%,95%{fill:#EFF6FF;stroke:#1D4ED8}100%{fill:#FFFFFF;stroke:#C9CDD3}}
+  @keyframes j3{0%,54%{fill:#FFFFFF;stroke:#C9CDD3}56%,95%{fill:#ECFDF3;stroke:#15803D}100%{fill:#FFFFFF;stroke:#C9CDD3}}
+  #j1{animation:j1 10s linear infinite}
+  #j2{animation:j2 10s linear infinite}
+  #j3{animation:j3 10s linear infinite}
+  @keyframes tj{
+    0%,44%{transform:translate(180px,714px);opacity:0}
+    45%{transform:translate(180px,714px);opacity:1}
+    50%{transform:translate(540px,714px)}
+    55%{transform:translate(900px,714px);opacity:1}
+    57%,100%{transform:translate(900px,714px);opacity:0}}
+  #tj{animation:tj 10s linear infinite}
+  /* destinations */
+  @keyframes dv{0%,58%{fill:#FFFFFF;stroke:#C9CDD3}60%,95%{fill:#ECFDF3;stroke:#15803D}100%{fill:#FFFFFF;stroke:#C9CDD3}}
+  #dv{animation:dv 10s linear infinite}
+  @keyframes dk{0%,58%{opacity:0}60%,95%{opacity:1}100%{opacity:0}}
+  #dvk{animation:dk 10s linear infinite}
+  @keyframes di{0%,64%{fill:#FFFFFF;stroke:#C9CDD3}67%,72%{fill:#FFFBEB;stroke:#B45309}75%,78%{fill:#FFFFFF;stroke:#E5C08A}81%,95%{fill:#FFFBEB;stroke:#B45309}100%{fill:#FFFFFF;stroke:#C9CDD3}}
+  #di{animation:di 10s linear infinite}
+  @keyframes lk{0%,58%{stroke-dashoffset:60;opacity:0}60%{opacity:1}95%{stroke-dashoffset:0;opacity:1}100%{opacity:0}}
+  .flow{stroke-dasharray:12 10;animation:lk 10s linear infinite}
+  @keyframes lq{0%,64%{opacity:.2}67%,95%{opacity:1}100%{opacity:.2}}
+  .flowq{animation:lq 10s linear infinite}
+  /* EU badge + thesis */
+  @keyframes eu{0%,82%{stroke:#C9CDD3}85%,95%{stroke:#B91C1C}100%{stroke:#C9CDD3}}
+  #eu{animation:eu 10s linear infinite}
+  @keyframes th2{0%,86%{fill:#4A4F57}89%,95%{fill:#14161A}100%{fill:#4A4F57}}
+  #thesis{animation:th2 10s linear infinite}
+</style>
+
+<rect class="bg" width="1080" height="1350"/>
+
+<!-- Title -->
+<text x="60" y="96" class="t" font-size="56" font-weight="800">The verifier is now a model</text>
+<text x="60" y="140" class="m" font-size="26">Who grades an AI agent's work, and where the grade is kept</text>
+
+<!-- Stat strip -->
+<rect id="s1" class="card" x="60" y="172" width="306" height="128" rx="16"/>
+<text x="80" y="222" class="t" font-size="40" font-weight="800">66%</text>
+<text x="80" y="254" class="m" font-size="20">of AI decisions still</text>
+<text x="80" y="280" class="m" font-size="20">human-verified (Dynatrace)</text>
+
+<rect id="s2" class="card" x="387" y="172" width="306" height="128" rx="16"/>
+<text x="407" y="222" class="t" font-size="40" font-weight="800">5B · 2B</text>
+<text x="407" y="254" class="m" font-size="20">Gavel-1 Flash / Nano judges,</text>
+<text x="407" y="280" class="m" font-size="20">open weight (Grafana, Dec 10)</text>
+
+<rect id="s3" class="card" x="714" y="172" width="306" height="128" rx="16"/>
+<text x="734" y="222" class="t" font-size="40" font-weight="800">100%</text>
+<text x="734" y="254" class="m" font-size="20">of agent traffic graded,</text>
+<text x="734" y="280" class="m" font-size="20">Splunk Eval-G1 (vendor claim)</text>
+
+<!-- BEFORE lane -->
+<text x="60" y="352" class="lbl" font-size="22">BEFORE · A PERSON GRADES</text>
+<rect class="lane" x="40" y="366" width="1000" height="136" rx="18"/>
+<rect id="h1" class="card" x="70" y="388" width="220" height="86" rx="14"/>
+<text x="180" y="425" class="t" font-size="24" font-weight="700" text-anchor="middle">Agent session</text>
+<text x="180" y="455" class="m" font-size="20" text-anchor="middle">tools + reply</text>
+<path class="arrow" d="M296 431 H420"/>
+<rect id="h2" class="card" x="430" y="388" width="220" height="86" rx="14"/>
+<text x="540" y="425" class="t" font-size="24" font-weight="700" text-anchor="middle">Human reviewer</text>
+<text x="540" y="455" class="m" font-size="20" text-anchor="middle">reads, approves</text>
+<path class="arrow" d="M656 431 H780"/>
+<rect id="h3" class="card" x="790" y="388" width="220" height="86" rx="14"/>
+<text x="900" y="425" class="t" font-size="24" font-weight="700" text-anchor="middle">Action runs</text>
+<text x="900" y="455" class="m" font-size="20" text-anchor="middle">or doesn't</text>
+<g id="wait">
+  <rect x="460" y="508" width="160" height="34" rx="17" fill="#B45309"/>
+  <text x="540" y="532" fill="#FFFFFF" font-size="20" font-weight="700" text-anchor="middle">queue…</text>
+</g>
+<circle id="th" r="10" fill="#B45309"/>
+
+<!-- AFTER lane -->
+<text x="60" y="582" class="lbl" font-size="22">AFTER · A SMALL MODEL GRADES</text>
+<rect class="lane" x="40" y="596" width="1000" height="136" rx="18"/>
+<rect id="j1" class="card" x="70" y="618" width="220" height="86" rx="14"/>
+<text x="180" y="655" class="t" font-size="24" font-weight="700" text-anchor="middle">Agent session</text>
+<text x="180" y="685" class="m" font-size="20" text-anchor="middle">all, not sampled</text>
+<path class="arrow" d="M296 661 H420"/>
+<rect id="j2" class="card" x="430" y="618" width="220" height="86" rx="14"/>
+<text x="540" y="655" class="t" font-size="24" font-weight="700" text-anchor="middle">Judge model</text>
+<text x="540" y="685" class="m" font-size="20" text-anchor="middle">Gavel-1 · Eval-G1</text>
+<path class="arrow" d="M656 661 H780"/>
+<rect id="j3" class="card" x="790" y="618" width="220" height="86" rx="14"/>
+<text x="900" y="655" class="t" font-size="24" font-weight="700" text-anchor="middle">Verdict</text>
+<text x="900" y="685" class="m" font-size="20" text-anchor="middle">did what was asked?</text>
+<circle id="tj" r="10" fill="#1D4ED8"/>
+
+<!-- Where the verdict goes -->
+<text x="60" y="784" class="lbl" font-size="22">WHERE THE VERDICT IS KEPT</text>
+<path class="arrow flow" d="M900 708 V760 H300 V806" stroke="#15803D"/>
+<path class="arrow flowq" d="M900 708 V806" stroke="#B45309" stroke-dasharray="10 10"/>
+<rect id="dv" class="card" x="60" y="812" width="470" height="150" rx="16"/>
+<text x="84" y="852" class="t" font-size="26" font-weight="700">Observability vendor</text>
+<text x="84" y="884" class="m" font-size="20">Grafana Cloud Agent Observability</text>
+<text x="84" y="912" class="m" font-size="20">Splunk Agent Observability</text>
+<text x="84" y="940" class="m" font-size="20">LogicMonitor Edwin AI + Openlayer</text>
+<g id="dvk"><circle cx="492" cy="846" r="20" fill="#15803D"/><path d="M482 846 l7 7 l13 -14" stroke="#FFFFFF" stroke-width="5" fill="none" stroke-linecap="round"/></g>
+
+<rect id="di" class="card" x="550" y="812" width="470" height="150" rx="16" stroke-dasharray="14 10"/>
+<text x="574" y="852" class="t" font-size="26" font-weight="700">Incident / change record</text>
+<text x="574" y="884" class="m" font-size="20">ITSM: the place the auditor</text>
+<text x="574" y="912" class="m" font-size="20">and the CAB already look</text>
+<text x="574" y="940" class="m" font-size="20">judge version pinned · verdict ?</text>
+<text x="984" y="862" fill="#B45309" font-size="44" font-weight="800" text-anchor="middle">?</text>
+
+<!-- EU badge -->
+<rect id="eu" class="card" x="60" y="992" width="960" height="118" rx="16"/>
+<text x="84" y="1034" class="t" font-size="24" font-weight="700">EU Product Liability Directive · transposition due 9 Dec 2026</text>
+<text x="84" y="1066" class="m" font-size="20">Software and AI systems count as "products" under strict liability</text>
+<text x="84" y="1092" class="m" font-size="20">for products placed on the market after the deadline.</text>
+
+<!-- Thesis -->
+<line x1="60" y1="1150" x2="1020" y2="1150" stroke="#C9CDD3" stroke-width="2"/>
+<text id="thesis" x="60" y="1200" font-size="30" font-weight="800">Machines will grade the agents. Keep the grade</text>
+<text x="60" y="1240" class="t" font-size="30" font-weight="800">where the auditor looks, not where the agent runs.</text>
+
+<!-- Footer -->
+<text x="60" y="1310" class="m" font-size="20">Emerging Things · Rahul Adokar</text>
+<text x="1020" y="1310" class="m" font-size="20" text-anchor="end">Benchmarks and traffic figures are vendor claims</text>
+</svg>
