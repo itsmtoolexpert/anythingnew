@@ -1,0 +1,144 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350" font-family="Helvetica, Arial, sans-serif">
+<style>
+  .bg{fill:#FAF8F3}
+  .t{fill:#14161A}
+  .m{fill:#4A4F57}
+  .lbl{fill:#6B7280;font-weight:700;letter-spacing:2px}
+  .card{fill:#FFFFFF;stroke:#C9CDD3;stroke-width:3}
+  .track{stroke:#D1D5DB;stroke-width:6;fill:none;stroke-linecap:round}
+  .arrow{stroke:#9CA3AF;stroke-width:4;fill:none}
+  /* paperwork cards light amber in sequence */
+  @keyframes a1{0%,5%{fill:#FFFFFF;stroke:#C9CDD3}7%,92%{fill:#FFF7E6;stroke:#B45309}100%{fill:#FFFFFF;stroke:#C9CDD3}}
+  @keyframes a2{0%,13%{fill:#FFFFFF;stroke:#C9CDD3}15%,92%{fill:#FFF7E6;stroke:#B45309}100%{fill:#FFFFFF;stroke:#C9CDD3}}
+  @keyframes a3{0%,21%{fill:#FFFFFF;stroke:#C9CDD3}23%,92%{fill:#FFF7E6;stroke:#B45309}100%{fill:#FFFFFF;stroke:#C9CDD3}}
+  @keyframes a4{0%,29%{fill:#FFFFFF;stroke:#C9CDD3}31%,92%{fill:#FFF7E6;stroke:#B45309}100%{fill:#FFFFFF;stroke:#C9CDD3}}
+  @keyframes a5{0%,37%{fill:#FFFFFF;stroke:#C9CDD3}39%,92%{fill:#FFF7E6;stroke:#B45309}100%{fill:#FFFFFF;stroke:#C9CDD3}}
+  #a1{animation:a1 10s linear infinite}
+  #a2{animation:a2 10s linear infinite}
+  #a3{animation:a3 10s linear infinite}
+  #a4{animation:a4 10s linear infinite}
+  #a5{animation:a5 10s linear infinite}
+  /* token crawling through the paperwork */
+  @keyframes tA{
+    0%,4%{transform:translate(166px,492px);opacity:0}
+    5%{opacity:1}
+    11%{transform:translate(166px,492px)}
+    14%{transform:translate(353px,492px)}
+    19%{transform:translate(353px,492px)}
+    22%{transform:translate(540px,492px)}
+    27%{transform:translate(540px,492px)}
+    30%{transform:translate(727px,492px)}
+    35%{transform:translate(727px,492px)}
+    38%{transform:translate(914px,492px);opacity:1}
+    92%{transform:translate(914px,492px);opacity:1}
+    100%{transform:translate(914px,492px);opacity:0}}
+  #tA{animation:tA 10s linear infinite;fill:#B45309}
+  @keyframes pill{0%,41%{opacity:0}44%,92%{opacity:1}100%{opacity:0}}
+  #pill{animation:pill 10s linear infinite}
+  /* sorter: low-risk token (fast) */
+  @keyframes tL{
+    0%,47%{transform:translate(190px,700px);opacity:0}
+    48%{opacity:1}
+    52%{transform:translate(430px,700px)}
+    57%{transform:translate(600px,660px);opacity:1}
+    92%{transform:translate(600px,660px);opacity:1}
+    100%{transform:translate(600px,660px);opacity:0}}
+  #tL{animation:tL 10s linear infinite;fill:#15803D}
+  @keyframes low{0%,56%{fill:#FFFFFF;stroke:#C9CDD3}58%,92%{fill:#ECFDF3;stroke:#15803D}100%{fill:#FFFFFF;stroke:#C9CDD3}}
+  #low{animation:low 10s linear infinite}
+  /* sorter: production-change token */
+  @keyframes tH{
+    0%,60%{transform:translate(190px,700px);opacity:0}
+    61%{opacity:1}
+    65%{transform:translate(430px,700px)}
+    70%{transform:translate(600px,800px)}
+    74%{transform:translate(600px,800px)}
+    78%{transform:translate(600px,912px);opacity:1}
+    92%{transform:translate(600px,912px);opacity:1}
+    100%{transform:translate(600px,912px);opacity:0}}
+  #tH{animation:tH 10s linear infinite;fill:#1D4ED8}
+  @keyframes high{0%,69%{fill:#FFFFFF;stroke:#C9CDD3}71%,92%{fill:#EFF6FF;stroke:#1D4ED8}100%{fill:#FFFFFF;stroke:#C9CDD3}}
+  #high{animation:high 10s linear infinite}
+  @keyframes rec{0%,77%{opacity:.35}80%{opacity:1}83%{opacity:.5}86%,92%{opacity:1}100%{opacity:.35}}
+  #rec{animation:rec 10s linear infinite}
+  @keyframes dia{0%,49%{fill:#FFFFFF}51%,54%{fill:#F3F4F6}56%,62%{fill:#FFFFFF}64%,67%{fill:#F3F4F6}69%,100%{fill:#FFFFFF}}
+  #dia{animation:dia 10s linear infinite}
+  @keyframes cisa{0%,82%{stroke:#C9CDD3}85%,92%{stroke:#14161A}100%{stroke:#C9CDD3}}
+  #cisa{animation:cisa 10s linear infinite}
+  @keyframes th{0%,85%{fill:#6B7280}88%,92%{fill:#14161A}100%{fill:#6B7280}}
+  .th{animation:th 10s linear infinite}
+</style>
+<rect class="bg" width="1080" height="1350"/>
+
+<!-- title -->
+<text class="lbl" x="60" y="80" font-size="22">ANTHROPIC INTERNAL REPORT · VIA TECHCRUNCH, DEC 15, 2026</text>
+<text class="t" x="60" y="148" font-size="54" font-weight="800">Agents invented change</text>
+<text class="t" x="60" y="210" font-size="54" font-weight="800">management. For every command.</text>
+<text class="m" x="60" y="256" font-size="24">~43,000 agents ran at once in October, vs ~5,300 employees.</text>
+
+<!-- section A: the paperwork -->
+<text class="lbl" x="60" y="322" font-size="20">ONE AGENT TEAM, ONE SIMPLE REQUEST</text>
+<rect id="a1" class="card" x="80" y="342" width="172" height="110" rx="14"/>
+<text class="m" x="98" y="378" font-size="20">1</text>
+<text class="t" x="98" y="420" font-size="25" font-weight="700">Script</text>
+<rect id="a2" class="card" x="267" y="342" width="172" height="110" rx="14"/>
+<text class="m" x="285" y="378" font-size="20">2</text>
+<text class="t" x="285" y="420" font-size="25" font-weight="700">Version no.</text>
+<rect id="a3" class="card" x="454" y="342" width="172" height="110" rx="14"/>
+<text class="m" x="472" y="378" font-size="20">3</text>
+<text class="t" x="472" y="410" font-size="25" font-weight="700">Planning</text>
+<text class="t" x="472" y="438" font-size="25" font-weight="700">memo</text>
+<rect id="a4" class="card" x="641" y="342" width="172" height="110" rx="14"/>
+<text class="m" x="659" y="378" font-size="20">4</text>
+<text class="t" x="659" y="420" font-size="25" font-weight="700">Prelim. test</text>
+<rect id="a5" class="card" x="828" y="342" width="172" height="110" rx="14"/>
+<text class="m" x="846" y="378" font-size="20">5</text>
+<text class="t" x="846" y="410" font-size="25" font-weight="700">Final</text>
+<text class="t" x="846" y="438" font-size="25" font-weight="700">report</text>
+<line class="track" x1="166" y1="492" x2="914" y2="492"/>
+<circle id="tA" r="14" cx="0" cy="0"/>
+<g id="pill">
+  <rect x="80" y="516" width="920" height="50" rx="25" fill="#FFF7E6" stroke="#B45309" stroke-width="2"/>
+  <text x="540" y="549" font-size="22" font-weight="700" fill="#92400E" text-anchor="middle">Routine requests took longer than usual. Same ceremony, any risk.</text>
+</g>
+
+<!-- section B: sort by risk -->
+<text class="lbl" x="60" y="620" font-size="20">THE OLD ITIL FIX: SORT BY RISK FIRST</text>
+<rect class="card" x="80" y="652" width="220" height="96" rx="14"/>
+<text class="t" x="102" y="694" font-size="26" font-weight="700">Agent action</text>
+<text class="m" x="102" y="726" font-size="20">any of 43,000</text>
+<line class="arrow" x1="300" y1="700" x2="372" y2="700"/>
+<polygon id="dia" points="430,642 488,700 430,758 372,700" fill="#FFFFFF" stroke="#4A4F57" stroke-width="3"/>
+<text class="t" x="430" y="708" font-size="22" font-weight="700" text-anchor="middle">Risk?</text>
+<path class="arrow" d="M488 700 L560 660"/>
+<path class="arrow" d="M488 700 L560 800"/>
+<rect id="low" class="card" x="560" y="616" width="440" height="92" rx="14"/>
+<text class="t" x="640" y="654" font-size="23" font-weight="700">Low risk → standard change</text>
+<text class="m" x="640" y="688" font-size="21">pre-approved, logged. No memo.</text>
+<rect id="high" class="card" x="560" y="756" width="440" height="92" rx="14"/>
+<text class="t" x="640" y="794" font-size="23" font-weight="700">Prod change → normal change</text>
+<text class="m" x="640" y="828" font-size="21">risk check + human approval</text>
+<line class="arrow" x1="600" y1="848" x2="600" y2="876"/>
+<g id="rec">
+  <rect x="560" y="876" width="440" height="74" rx="14" fill="#FFFBEB" stroke="#B45309" stroke-width="3" stroke-dasharray="10 8"/>
+  <text x="640" y="912" font-size="22" font-weight="700" fill="#92400E">Change record in ITSM</text>
+  <text x="640" y="938" font-size="20" fill="#92400E">agent ID · owner · approver</text>
+</g>
+<circle id="tL" r="14" cx="0" cy="0"/>
+<circle id="tH" r="14" cx="0" cy="0"/>
+
+<!-- section C: CISA -->
+<rect id="cisa" class="card" x="80" y="990" width="920" height="138" rx="16"/>
+<text class="lbl" x="108" y="1028" font-size="20">CISA · NSA · ACSC GUIDANCE, UPDATED DEC 11</text>
+<text class="t" x="108" y="1066" font-size="23">Accountability is one of six agentic risk categories.</text>
+<text class="t" x="108" y="1100" font-size="23">MSPs that run agents are a security-critical dependency.</text>
+
+<!-- thesis -->
+<text class="th" x="60" y="1196" font-size="34" font-weight="800">Put the paperwork where the risk is,</text>
+<text class="th" x="60" y="1240" font-size="34" font-weight="800">not on every command.</text>
+
+<!-- footer -->
+<line x1="60" y1="1280" x2="1020" y2="1280" stroke="#D1D5DB" stroke-width="2"/>
+<text class="m" x="60" y="1318" font-size="20">Emerging Things · Rahul Adokar</text>
+<text class="m" x="1020" y="1318" font-size="20" text-anchor="end">Sources: TechCrunch (Dec 15) · CISA (Dec 11)</text>
+</svg>
