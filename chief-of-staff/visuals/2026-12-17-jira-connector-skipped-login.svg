@@ -96,7 +96,7 @@
 <!-- fixes -->
 <text x="50" y="940" class="lbl" font-size="20">TREAT THE CONNECTOR AS A CONFIGURATION ITEM</text>
 <rect id="f1" class="card" x="50" y="960" width="300" height="150" rx="14"/>
-<text x="70" y="1004" class="t" font-size="23" font-weight="700">Pin 0.23.1+</text>
+<text x="70" y="1004" class="t" font-size="23" font-weight="700">Pin 0.24.1+</text>
 <text x="70" y="1036" class="m" font-size="20">approved version,</text>
 <text x="70" y="1062" class="m" font-size="20">upgrade = a change</text>
 <rect id="f2" class="card" x="390" y="960" width="300" height="150" rx="14"/>
@@ -112,5 +112,5 @@
 <text x="50" y="1218" class="t" font-size="28" font-weight="700">If nobody owns it, it writes as somebody else.</text>
 <text x="50" y="1264" class="m" font-size="20">Community package sooperset/mcp-atlassian, not Atlassian's own server. Sources: CVE.org, Rapid7.</text>
 <line x1="50" y1="1286" x2="1030" y2="1286" stroke="#C9CDD3" stroke-width="2"/>
-<text x="50" y="1322" class="m" font-size="22" font-weight="700">Emerging Things · Rahul Adokar</text>
+<text x="50" y="1322" class="m" font-size="22" font-weight="700">Emerging Things · Rahul Adokar</text><text x="1030" y="1322" class="m" font-size="20" text-anchor="end">updated 2026-12-18: 0.23.1 fix incomplete</text>
 </svg>
