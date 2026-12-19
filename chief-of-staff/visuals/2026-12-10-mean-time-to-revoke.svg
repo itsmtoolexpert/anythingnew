@@ -1,0 +1,148 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350" font-family="Helvetica, Arial, sans-serif">
+<style>
+  .bg{fill:#FAF8F3}
+  .t{fill:#14161A}
+  .m{fill:#4A4F57}
+  .lbl{fill:#6B7280;font-weight:700;letter-spacing:2px}
+  .card{fill:#FFFFFF;stroke:#C9CDD3;stroke-width:3}
+  .lane{fill:#FFFFFF;stroke:#E2E4E8;stroke-width:2}
+  .arrow{stroke:#9CA3AF;stroke-width:5;fill:none;stroke-linecap:round}
+  /* stat cards light up in sequence */
+  @keyframes c1{0%,2%{stroke:#C9CDD3}5%,95%{stroke:#B91C1C}100%{stroke:#C9CDD3}}
+  @keyframes c2{0%,6%{stroke:#C9CDD3}9%,95%{stroke:#B91C1C}100%{stroke:#C9CDD3}}
+  @keyframes c3{0%,10%{stroke:#C9CDD3}13%,95%{stroke:#B45309}100%{stroke:#C9CDD3}}
+  #c1{animation:c1 10s linear infinite}
+  #c2{animation:c2 10s linear infinite}
+  #c3{animation:c3 10s linear infinite}
+  /* lane A: fast path, steps go green quickly */
+  @keyframes a1{0%,16%{fill:#FFFFFF;stroke:#C9CDD3}18%,95%{fill:#ECFDF3;stroke:#15803D}100%{fill:#FFFFFF;stroke:#C9CDD3}}
+  @keyframes a2{0%,22%{fill:#FFFFFF;stroke:#C9CDD3}24%,95%{fill:#ECFDF3;stroke:#15803D}100%{fill:#FFFFFF;stroke:#C9CDD3}}
+  @keyframes a3{0%,28%{fill:#FFFFFF;stroke:#C9CDD3}30%,95%{fill:#ECFDF3;stroke:#15803D}100%{fill:#FFFFFF;stroke:#C9CDD3}}
+  @keyframes a4{0%,34%{fill:#FFFFFF;stroke:#C9CDD3}36%,95%{fill:#ECFDF3;stroke:#15803D}100%{fill:#FFFFFF;stroke:#C9CDD3}}
+  #a1{animation:a1 10s linear infinite}
+  #a2{animation:a2 10s linear infinite}
+  #a3{animation:a3 10s linear infinite}
+  #a4{animation:a4 10s linear infinite}
+  /* lane B: slow path, stalls at 'Whose agent?' */
+  @keyframes b1{0%,16%{fill:#FFFFFF;stroke:#C9CDD3}18%,95%{fill:#FEF2F2;stroke:#B91C1C}100%{fill:#FFFFFF;stroke:#C9CDD3}}
+  @keyframes b2{0%,24%{fill:#FFFFFF;stroke:#C9CDD3}26%,95%{fill:#FFFBEB;stroke:#B45309}100%{fill:#FFFFFF;stroke:#C9CDD3}}
+  @keyframes b3{0%,62%{fill:#FFFFFF;stroke:#C9CDD3}64%,95%{fill:#FEF2F2;stroke:#B91C1C}100%{fill:#FFFFFF;stroke:#C9CDD3}}
+  @keyframes b4{0%,72%{fill:#FFFFFF;stroke:#C9CDD3}74%,95%{fill:#FEF2F2;stroke:#B91C1C}100%{fill:#FFFFFF;stroke:#C9CDD3}}
+  #b1{animation:b1 10s linear infinite}
+  #b2{animation:b2 10s linear infinite}
+  #b3{animation:b3 10s linear infinite}
+  #b4{animation:b4 10s linear infinite}
+  /* tokens */
+  @keyframes ta{
+    0%,15%{transform:translate(170px,545px);opacity:0}
+    17%{transform:translate(170px,545px);opacity:1}
+    23%{transform:translate(410px,545px)}
+    29%{transform:translate(650px,545px)}
+    35%{transform:translate(900px,545px);opacity:1}
+    40%,100%{transform:translate(900px,545px);opacity:0}}
+  #ta{animation:ta 10s linear infinite}
+  @keyframes tb{
+    0%,15%{transform:translate(170px,765px);opacity:0}
+    17%{transform:translate(170px,765px);opacity:1}
+    25%{transform:translate(410px,765px)}
+    61%{transform:translate(410px,765px)}
+    63%{transform:translate(650px,765px)}
+    73%{transform:translate(900px,765px);opacity:1}
+    78%,100%{transform:translate(900px,765px);opacity:0}}
+  #tb{animation:tb 10s linear infinite}
+  /* stall indicator */
+  @keyframes st{0%,25%{opacity:0}27%,33%{opacity:1}36%,40%{opacity:.25}43%,49%{opacity:1}52%,55%{opacity:.25}58%,61%{opacity:1}63%,100%{opacity:0}}
+  #stall{animation:st 10s linear infinite}
+  /* owner field pulse */
+  @keyframes ow{0%,78%{stroke:#C9CDD3;fill:#FFFFFF}82%,95%{stroke:#B45309;fill:#FFFBEB}100%{stroke:#C9CDD3;fill:#FFFFFF}}
+  #own{animation:ow 10s linear infinite}
+  @keyframes rh{0%,76%{stroke:#C9CDD3}79%,95%{stroke:#1D4ED8}100%{stroke:#C9CDD3}}
+  #rh{animation:rh 10s linear infinite}
+  @keyframes th{0%,82%{fill:#6B7280}86%,97%{fill:#14161A}100%{fill:#6B7280}}
+  .th{animation:th 10s linear infinite}
+  @keyframes dash{from{stroke-dashoffset:0}to{stroke-dashoffset:-36}}
+  .flow{stroke-dasharray:14 10;animation:dash 1s linear infinite}
+</style>
+<rect class="bg" width="1080" height="1350"/>
+
+<text class="t" x="60" y="100" font-size="56" font-weight="800">Mean time to revoke</text>
+<text class="m" x="60" y="148" font-size="24">RSA asked 2,551 IT, security and identity leaders how fast</text>
+<text class="m" x="60" y="180" font-size="24">they can stop a compromised AI agent.</text>
+
+<!-- stat cards -->
+<rect id="c1" class="card" x="60" y="215" width="300" height="165" rx="18"/>
+<text class="t" x="84" y="285" font-size="56" font-weight="800">78.6%</text>
+<text class="m" x="84" y="320" font-size="21">need an hour or more to</text>
+<text class="m" x="84" y="348" font-size="21">stop one, or can't at all</text>
+
+<rect id="c2" class="card" x="390" y="215" width="300" height="165" rx="18"/>
+<text class="t" x="414" y="285" font-size="56" font-weight="800">40.7%</text>
+<text class="m" x="414" y="320" font-size="21">say an AI agent has led</text>
+<text class="m" x="414" y="348" font-size="21">to a security incident</text>
+
+<rect id="c3" class="card" x="720" y="215" width="300" height="165" rx="18"/>
+<text class="t" x="744" y="285" font-size="56" font-weight="800">33%</text>
+<text class="m" x="744" y="320" font-size="21">tie more than half their</text>
+<text class="m" x="744" y="348" font-size="21">agents to a human owner</text>
+
+<!-- lane A -->
+<rect class="lane" x="40" y="415" width="1000" height="230" rx="20"/>
+<text class="lbl" x="64" y="455" font-size="21" fill="#15803D" style="fill:#15803D">OWNER ON RECORD · REVOKE IN UNDER AN HOUR</text>
+<path class="arrow" d="M280 590 H300 M520 590 H540 M760 590 H780"/>
+<rect id="a1" class="card" x="60" y="545" width="220" height="90" rx="14"/>
+<text class="t" x="170" y="598" font-size="24" font-weight="700" text-anchor="middle">Detect</text>
+<rect id="a2" class="card" x="300" y="545" width="220" height="90" rx="14"/>
+<text class="t" x="410" y="584" font-size="24" font-weight="700" text-anchor="middle">Owner</text>
+<text class="t" x="410" y="614" font-size="24" font-weight="700" text-anchor="middle">is known</text>
+<rect id="a3" class="card" x="540" y="545" width="220" height="90" rx="14"/>
+<text class="t" x="650" y="584" font-size="24" font-weight="700" text-anchor="middle">Revoke</text>
+<text class="t" x="650" y="614" font-size="24" font-weight="700" text-anchor="middle">its access</text>
+<rect id="a4" class="card" x="780" y="475" width="240" height="160" rx="14"/>
+<text class="t" x="900" y="545" font-size="48" font-weight="800" text-anchor="middle">22%</text>
+<text class="m" x="900" y="580" font-size="21" text-anchor="middle">incident rate</text>
+<text class="m" x="900" y="610" font-size="20" text-anchor="middle">(revoke &lt; 1 hour)</text>
+<circle id="ta" r="13" stroke="#FFFFFF" stroke-width="3" fill="#15803D" cx="0" cy="0"/>
+
+<!-- lane B -->
+<rect class="lane" x="40" y="665" width="1000" height="230" rx="20"/>
+<text class="lbl" x="64" y="705" font-size="21" style="fill:#B91C1C">NO OWNER ON RECORD · REVOKE TAKES OVER A WEEK</text>
+<path class="arrow" d="M280 810 H300 M520 810 H540 M760 810 H780"/>
+<rect id="b1" class="card" x="60" y="765" width="220" height="90" rx="14"/>
+<text class="t" x="170" y="818" font-size="24" font-weight="700" text-anchor="middle">Detect</text>
+<rect id="b2" class="card" x="300" y="765" width="220" height="90" rx="14"/>
+<text class="t" x="410" y="804" font-size="24" font-weight="700" text-anchor="middle">Whose</text>
+<text class="t" x="410" y="834" font-size="24" font-weight="700" text-anchor="middle">agent is it?</text>
+<g id="stall">
+  <rect x="318" y="712" width="184" height="32" rx="16" fill="#B45309"/>
+  <text x="410" y="735" font-size="20" font-weight="700" text-anchor="middle" fill="#FFFFFF">still searching…</text>
+</g>
+<rect id="b3" class="card" x="540" y="765" width="220" height="90" rx="14"/>
+<text class="t" x="650" y="804" font-size="24" font-weight="700" text-anchor="middle">Revoke</text>
+<text class="t" x="650" y="834" font-size="24" font-weight="700" text-anchor="middle">its access</text>
+<rect id="b4" class="card" x="780" y="725" width="240" height="160" rx="14"/>
+<text class="t" x="900" y="795" font-size="48" font-weight="800" text-anchor="middle">70%</text>
+<text class="m" x="900" y="830" font-size="21" text-anchor="middle">incident rate</text>
+<text class="m" x="900" y="860" font-size="20" text-anchor="middle">(revoke &gt; 7 days)</text>
+<circle id="tb" r="13" stroke="#FFFFFF" stroke-width="3" fill="#B91C1C" cx="0" cy="0"/>
+
+<!-- where the owner field lives -->
+<text class="t" x="60" y="955" font-size="30" font-weight="800">Where does the owner field live?</text>
+<rect id="rh" class="card" x="60" y="980" width="465" height="150" rx="16"/>
+<text class="lbl" x="84" y="1018" font-size="20">RUNTIME · DEC 8</text>
+<text class="t" x="84" y="1056" font-size="23" font-weight="700">Red Hat AI 3.6 OpenShell</text>
+<text class="m" x="84" y="1088" font-size="21">agents run sandboxed with</text>
+<text class="m" x="84" y="1114" font-size="21">delegated identities (preview)</text>
+
+<path class="flow" d="M525 1055 H555" stroke="#B45309" stroke-width="5" fill="none"/>
+<rect id="own" class="card" x="555" y="980" width="465" height="150" rx="16" stroke-dasharray="12 8"/>
+<text class="lbl" x="579" y="1018" font-size="20">CMDB / ITSM</text>
+<text class="t" x="579" y="1056" font-size="23" font-weight="700">agent → owned_by = ?</text>
+<text class="m" x="579" y="1088" font-size="21">the field that decides which</text>
+<text class="m" x="579" y="1114" font-size="21">lane your next incident runs in</text>
+
+<text class="th" x="540" y="1196" font-size="32" font-weight="800" text-anchor="middle">You can't revoke fast what nobody owns.</text>
+
+<text class="m" x="60" y="1250" font-size="20">Source: RSA 2027 ID IQ Report, Business Wire Dec 7, 2026 (vendor survey,</text>
+<text class="m" x="60" y="1276" font-size="20">n=2,551, 9 countries); Red Hat AI 3.6 release, Dec 8, 2026.</text>
+<text class="t" x="60" y="1320" font-size="22" font-weight="700">Emerging Things · Rahul Adokar</text>
+</svg>

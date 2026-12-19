@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350" font-family="Helvetica, Arial, sans-serif">
+<style>
+  .bg{fill:#FAF8F3}
+  .t{fill:#14161A}
+  .m{fill:#4A4F57}
+  .lbl{fill:#6B7280;font-weight:700;letter-spacing:2px}
+  .card{fill:#FFFFFF;stroke:#C9CDD3;stroke-width:3}
+  .link{stroke:#C9CDD3;stroke-width:5;fill:none}
+  /* 10s loop: token down the spine 0-22%, pin approved at 0.23.1 24-40%, goes stale 42-55%, slides to 0.24.1 56-64%, loop lights 66-92% */
+  @keyframes tok{0%{transform:translate(110px,250px);opacity:0}2%{opacity:1}8%{transform:translate(110px,305px)}14%{transform:translate(110px,475px)}20%{transform:translate(110px,645px);opacity:1}22%,100%{transform:translate(110px,645px);opacity:0}}
+  #tok{animation:tok 10s linear infinite}
+  @keyframes n1{0%,7%{fill:#FFFFFF;stroke:#C9CDD3}9%,94%{fill:#FEF2F2;stroke:#B91C1C}100%{fill:#FFFFFF;stroke:#C9CDD3}}
+  @keyframes n2{0%,13%{fill:#FFFFFF;stroke:#C9CDD3}15%,40%{fill:#ECFDF3;stroke:#15803D}43%,94%{fill:#FFF7E6;stroke:#B45309}100%{fill:#FFFFFF;stroke:#C9CDD3}}
+  @keyframes n3{0%,55%{fill:#FFFFFF;stroke:#C9CDD3}60%,94%{fill:#ECFDF3;stroke:#15803D}100%{fill:#FFFFFF;stroke:#C9CDD3}}
+  #n1{animation:n1 10s linear infinite}
+  #n2{animation:n2 10s linear infinite}
+  #n3{animation:n3 10s linear infinite}
+  @keyframes pin{0%,22%{transform:translate(0px,340px);opacity:0}25%,55%{transform:translate(0px,340px);opacity:1}63%,94%{transform:translate(0px,510px);opacity:1}100%{transform:translate(0px,510px);opacity:0}}
+  #pin{animation:pin 10s linear infinite}
+  @keyframes ok{0%,40%{opacity:1}42%,57%{opacity:0}60%,100%{opacity:1}}
+  @keyframes stale{0%,41%{opacity:0}43%,56%{opacity:1}58%,100%{opacity:0}}
+  #ok{animation:ok 10s linear infinite}
+  #stale{animation:stale 10s linear infinite}
+  @keyframes newcve{0%,41%{opacity:0}44%,94%{opacity:1}100%{opacity:0}}
+  #newcve{animation:newcve 10s linear infinite}
+  @keyframes l1{0%,65%{fill:#FFFFFF;stroke:#C9CDD3}67%,94%{fill:#EFF6FF;stroke:#1D4ED8}100%{fill:#FFFFFF;stroke:#C9CDD3}}
+  @keyframes l2{0%,71%{fill:#FFFFFF;stroke:#C9CDD3}73%,94%{fill:#EFF6FF;stroke:#1D4ED8}100%{fill:#FFFFFF;stroke:#C9CDD3}}
+  @keyframes l3{0%,77%{fill:#FFFFFF;stroke:#C9CDD3}79%,94%{fill:#ECFDF3;stroke:#15803D}100%{fill:#FFFFFF;stroke:#C9CDD3}}
+  #l1{animation:l1 10s linear infinite}
+  #l2{animation:l2 10s linear infinite}
+  #l3{animation:l3 10s linear infinite}
+  @keyframes ret{0%,83%{stroke:#C9CDD3}86%,94%{stroke:#1D4ED8}100%{stroke:#C9CDD3}}
+  #ret{animation:ret 10s linear infinite}
+  @keyframes th{0%,84%{fill:#4A4F57}88%,97%{fill:#14161A}100%{fill:#4A4F57}}
+  #thesis{animation:th 10s linear infinite}
+</style>
+<rect class="bg" width="1080" height="1350"/>
+
+<text x="50" y="96" class="t" font-size="52" font-weight="700">The patch needed a patch</text>
+<text x="50" y="146" class="m" font-size="24">mcp-atlassian (community Jira/Confluence MCP server)</text>
+<text x="50" y="178" class="m" font-size="24">Two auth-bypass CVEs, both published Dec 15, 2026</text>
+
+<text x="50" y="232" class="lbl" font-size="20">VERSION</text>
+<text x="800" y="232" class="lbl" font-size="20">YOUR PIN</text>
+
+<line class="link" x1="110" y1="250" x2="110" y2="650"/>
+<circle cx="110" cy="305" r="12" fill="#C9CDD3"/>
+<circle cx="110" cy="475" r="12" fill="#C9CDD3"/>
+<circle cx="110" cy="645" r="12" fill="#C9CDD3"/>
+
+<!-- node 1 -->
+<rect id="n1" class="card" x="150" y="245" width="620" height="130" rx="14"/>
+<text x="172" y="290" class="t" font-size="26" font-weight="700">0.22.0 – 0.23.0</text>
+<text x="172" y="324" class="m" font-size="20">SSE routes skip the auth middleware</text>
+<text x="172" y="354" class="m" font-size="20">CVE-2026-152979 · CVSS 10</text>
+
+<!-- node 2 -->
+<rect id="n2" class="card" x="150" y="415" width="620" height="130" rx="14"/>
+<text x="172" y="460" class="t" font-size="26" font-weight="700">0.23.1 — “the fix”</text>
+<text x="172" y="494" class="m" font-size="20">checks only exact GET /sse + POST /messages;</text>
+<text x="172" y="524" class="m" font-size="20">other methods and sub-paths skip auth</text>
+<g id="newcve"><rect x="440" y="397" width="320" height="36" rx="18" fill="#B45309"/><text x="600" y="422" fill="#FFFFFF" font-size="19" font-weight="700" text-anchor="middle">CVE-2026-152951 · CVSS 4.8</text></g>
+
+<!-- node 3 -->
+<rect id="n3" class="card" x="150" y="585" width="620" height="130" rx="14"/>
+<text x="172" y="630" class="t" font-size="26" font-weight="700">0.24.1 and later</text>
+<text x="172" y="664" class="m" font-size="20">both bypasses closed</text>
+<text x="172" y="694" class="m" font-size="20">(VulnCheck / CVE.org: fixed in 0.24.1)</text>
+
+<!-- moving pin (y offset 340 = node 2 row, 510 = node 3 row) -->
+<g id="pin">
+  <path d="M790 140 L770 140" stroke="#14161A" stroke-width="4"/>
+  <rect x="790" y="105" width="240" height="70" rx="14" fill="#FFFFFF" stroke="#14161A" stroke-width="3"/>
+  <g id="ok"><rect x="802" y="117" width="216" height="46" rx="10" fill="#15803D"/><text x="910" y="148" fill="#FFFFFF" font-size="22" font-weight="700" text-anchor="middle">APPROVED ✓</text></g>
+  <g id="stale"><rect x="802" y="117" width="216" height="46" rx="10" fill="#B45309"/><text x="910" y="148" fill="#FFFFFF" font-size="22" font-weight="700" text-anchor="middle">STALE</text></g>
+</g>
+
+<circle id="tok" r="16" fill="#B91C1C"/>
+
+<!-- Fong-Jones card -->
+<rect class="card" x="50" y="755" width="980" height="120" rx="14"/>
+<text x="72" y="800" class="t" font-size="24" font-weight="700">Fast rollback first (10–15 min), then high change volume</text>
+<text x="72" y="836" class="m" font-size="20">Liz Fong-Jones, Honeycomb · TechTarget, Dec 18, 2026 (paraphrased)</text>
+
+<!-- loop -->
+<text x="50" y="925" class="lbl" font-size="20">MAKE THE PIN EXPIRE ON PURPOSE</text>
+<rect id="l1" class="card" x="50" y="945" width="290" height="130" rx="14"/>
+<text x="70" y="990" class="t" font-size="24" font-weight="700">Advisory feed</text>
+<text x="70" y="1024" class="m" font-size="20">CVE.org · GitHub</text>
+<text x="70" y="1052" class="m" font-size="20">advisories</text>
+<rect id="l2" class="card" x="395" y="945" width="290" height="130" rx="14"/>
+<text x="415" y="990" class="t" font-size="24" font-weight="700">CI record</text>
+<text x="415" y="1024" class="m" font-size="20">version · owner ·</text>
+<text x="415" y="1052" class="m" font-size="20">review-by date</text>
+<rect id="l3" class="card" x="740" y="945" width="290" height="130" rx="14"/>
+<text x="760" y="990" class="t" font-size="24" font-weight="700">Standard change</text>
+<text x="760" y="1024" class="m" font-size="20">re-pin, test,</text>
+<text x="760" y="1052" class="m" font-size="20">roll back fast</text>
+<line class="link" x1="340" y1="1010" x2="395" y2="1010"/>
+<line class="link" x1="685" y1="1010" x2="740" y2="1010"/>
+<path id="ret" class="link" d="M885 1075 L885 1105 L195 1105 L195 1075"/>
+
+<text id="thesis" x="50" y="1170" font-size="30" font-weight="700">An approved version is a decision with an</text>
+<text x="50" y="1210" class="t" font-size="30" font-weight="700">expiry date. Wire the CI to the advisory feed.</text>
+<text x="50" y="1256" class="m" font-size="20">Sources: CVE.org (VulnCheck CNA), sooperset/mcp-atlassian releases, TechTarget.</text>
+<line x1="50" y1="1280" x2="1030" y2="1280" stroke="#C9CDD3" stroke-width="2"/>
+<text x="50" y="1320" class="m" font-size="22" font-weight="700">Emerging Things · Rahul Adokar</text>
+</svg>

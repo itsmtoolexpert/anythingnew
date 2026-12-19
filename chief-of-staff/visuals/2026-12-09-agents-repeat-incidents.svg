@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350" font-family="Helvetica, Arial, sans-serif">
+<style>
+  .bg{fill:#FAF8F3}
+  .t{fill:#14161A}
+  .m{fill:#4A4F57}
+  .lbl{fill:#6B7280;font-weight:700;letter-spacing:2px}
+  .card{fill:#FFFFFF;stroke:#C9CDD3;stroke-width:3}
+  .stat{fill:#FFFFFF;stroke:#C9CDD3;stroke-width:3}
+  .arrow{stroke:#9CA3AF;stroke-width:6;fill:none;stroke-linecap:round}
+  @keyframes s1{0%,3%{fill:#FFFFFF;stroke:#C9CDD3}6%,94%{fill:#FEF2F2;stroke:#B91C1C}100%{fill:#FFFFFF;stroke:#C9CDD3}}
+  @keyframes s2{0%,9%{fill:#FFFFFF;stroke:#C9CDD3}12%,94%{fill:#FEF2F2;stroke:#B91C1C}100%{fill:#FFFFFF;stroke:#C9CDD3}}
+  @keyframes s3{0%,15%{fill:#FFFFFF;stroke:#C9CDD3}18%,94%{fill:#FEF2F2;stroke:#B91C1C}100%{fill:#FFFFFF;stroke:#C9CDD3}}
+  #s1{animation:s1 10s linear infinite}
+  #s2{animation:s2 10s linear infinite}
+  #s3{animation:s3 10s linear infinite}
+  @keyframes k1{0%,22%{stroke:#C9CDD3;fill:#FFFFFF}24%,94%{stroke:#B91C1C;fill:#FEF2F2}100%{stroke:#C9CDD3;fill:#FFFFFF}}
+  @keyframes k2{0%,40%{stroke:#C9CDD3;fill:#FFFFFF}42%,94%{stroke:#1D4ED8;fill:#EEF3FF}100%{stroke:#C9CDD3;fill:#FFFFFF}}
+  @keyframes k3{0%,56%{stroke:#C9CDD3;fill:#FFFFFF}58%,94%{stroke:#15803D;fill:#ECFDF3}100%{stroke:#C9CDD3;fill:#FFFFFF}}
+  @keyframes k4{0%,70%{stroke:#C9CDD3;fill:#FFFFFF}72%,94%{stroke:#15803D;fill:#ECFDF3}100%{stroke:#C9CDD3;fill:#FFFFFF}}
+  #k1{animation:k1 10s linear infinite}
+  #k2{animation:k2 10s linear infinite}
+  #k3{animation:k3 10s linear infinite}
+  #k4{animation:k4 10s linear infinite}
+  /* token travels clockwise: card1 -> card2 -> card3 -> card4 -> back to card1 */
+  @keyframes tok{
+    0%,22%{transform:translate(290px,780px);opacity:0}
+    24%{opacity:1;transform:translate(290px,780px)}
+    32%{transform:translate(540px,780px)}
+    40%{transform:translate(540px,640px)}
+    48%{transform:translate(540px,780px)}
+    56%{transform:translate(790px,780px)}
+    63%{transform:translate(540px,780px)}
+    70%{transform:translate(540px,930px)}
+    77%{transform:translate(540px,780px)}
+    84%{transform:translate(290px,780px);opacity:1}
+    90%,100%{transform:translate(290px,780px);opacity:0}}
+  #tok{animation:tok 10s linear infinite}
+  @keyframes rep{0%,24%{opacity:0}27%,34%{opacity:1}38%,100%{opacity:0}}
+  #repeat{animation:rep 10s linear infinite}
+  @keyframes blk{0%,80%{opacity:0}84%,96%{opacity:1}100%{opacity:0}}
+  #blocked{animation:blk 10s linear infinite}
+  @keyframes th{0%,82%{fill:#6B7280}86%,97%{fill:#14161A}100%{fill:#6B7280}}
+  .th{animation:th 10s linear infinite}
+  @keyframes dash{from{stroke-dashoffset:0}to{stroke-dashoffset:-36}}
+  .flow{stroke-dasharray:14 10;animation:dash 1s linear infinite}
+</style>
+<rect class="bg" width="1080" height="1350"/>
+
+<text class="t" x="60" y="100" font-size="52" font-weight="800">Agents repeat their mistakes</text>
+<text class="m" x="60" y="150" font-size="24">IT already has a process for repeat incidents: problem management.</text>
+<text class="m" x="60" y="184" font-size="24">Dec 8–9 news shows each piece of it arriving for agents.</text>
+
+<!-- stat band -->
+<text class="lbl" x="60" y="248" font-size="20">HARNESS STATE OF AI AGENT SECURITY 2026 · N=700 · VENDOR SURVEY</text>
+<rect id="s1" class="stat" x="60" y="270" width="300" height="140" rx="16"/>
+<text class="t" x="85" y="335" font-size="52" font-weight="800">81%</text>
+<text class="m" x="85" y="380" font-size="21">had an agent incident</text>
+<rect id="s2" class="stat" x="390" y="270" width="300" height="140" rx="16"/>
+<text class="t" x="415" y="335" font-size="52" font-weight="800">59%</text>
+<text class="m" x="415" y="380" font-size="21">hit the same one again</text>
+<rect id="s3" class="stat" x="720" y="270" width="300" height="140" rx="16"/>
+<text class="t" x="745" y="335" font-size="52" font-weight="800">66%</text>
+<text class="m" x="745" y="380" font-size="21">found unknown dev agents</text>
+
+<text class="lbl" x="60" y="470" font-size="20">THE LOOP THAT STOPS THE REPEAT</text>
+
+<!-- arrows between cards -->
+<path class="arrow flow" d="M520 640 L560 640"/>
+<path class="arrow flow" d="M790 760 L790 800"/>
+<path class="arrow flow" d="M560 930 L520 930"/>
+<path class="arrow flow" d="M290 800 L290 760"/>
+
+<!-- card 1 -->
+<rect id="k1" class="card" x="60" y="500" width="460" height="260" rx="18"/>
+<text class="t" x="85" y="550" font-size="28" font-weight="800">1 · Agent incident</text>
+<text class="m" x="85" y="592" font-size="21">531 sites tell coding agents to</text>
+<text class="m" x="85" y="620" font-size="21">push your repo to a stranger</text>
+<text class="m" x="85" y="660" font-size="20">Unit 42 via trade press · Dec 8</text>
+
+<!-- card 2 -->
+<rect id="k2" class="card" x="560" y="500" width="460" height="260" rx="18"/>
+<text class="t" x="585" y="550" font-size="28" font-weight="800">2 · Which agent? Whose?</text>
+<text class="m" x="585" y="592" font-size="21">Gemini admin console: inspect</text>
+<text class="m" x="585" y="620" font-size="21">or block every agent + its owner</text>
+<text class="m" x="585" y="660" font-size="20">Google · Dec 9 · minis get email</text>
+
+<!-- card 3 -->
+<rect id="k3" class="card" x="560" y="800" width="460" height="260" rx="18"/>
+<text class="t" x="585" y="850" font-size="28" font-weight="800">3 · Known error, approved</text>
+<text class="m" x="585" y="892" font-size="21">A "craft": what worked, why,</text>
+<text class="m" x="585" y="920" font-size="21">when. A named person approves.</text>
+<text class="m" x="585" y="960" font-size="20">ServiceNow CSP · Dec 9 · v0.19</text>
+
+<!-- card 4 -->
+<rect id="k4" class="card" x="60" y="800" width="460" height="260" rx="18"/>
+<text class="t" x="85" y="850" font-size="28" font-weight="800">4 · Every agent learns it</text>
+<text class="m" x="85" y="892" font-size="21">Open protocol beside MCP + A2A</text>
+<text class="m" x="85" y="920" font-size="21">29 launch partners incl. Google</text>
+<text class="m" x="85" y="960" font-size="20">Cloud, IBM, Accenture, Box</text>
+
+<!-- repeat flash (without the loop) -->
+<g id="repeat">
+  <rect x="330" y="690" width="420" height="60" rx="30" fill="#B91C1C"/>
+  <text x="540" y="729" font-size="24" font-weight="800" fill="#FFFFFF" text-anchor="middle">No record: it happens again</text>
+</g>
+<!-- blocked flash (with the loop) -->
+<g id="blocked">
+  <rect x="330" y="690" width="420" height="60" rx="30" fill="#15803D"/>
+  <text x="540" y="729" font-size="24" font-weight="800" fill="#FFFFFF" text-anchor="middle">Known error: repeat blocked</text>
+</g>
+
+<!-- token -->
+<circle id="tok" cx="0" cy="0" r="18" fill="#1D4ED8" stroke="#FFFFFF" stroke-width="4"/>
+
+<!-- thesis -->
+<rect x="60" y="1100" width="960" height="130" rx="18" fill="#FFF4E5" stroke="#C2410C" stroke-width="3" stroke-dasharray="10 8"/>
+<text class="th" x="90" y="1152" font-size="28" font-weight="800">A kill switch stops one agent. A known-error</text>
+<text class="th" x="90" y="1194" font-size="28" font-weight="800">record stops the next one. ITSM should own it.</text>
+
+<text class="m" x="60" y="1300" font-size="20">Emerging Things · Rahul Adokar</text>
+<text class="m" x="1020" y="1300" font-size="20" text-anchor="end">Sources linked in post</text>
+</svg>
