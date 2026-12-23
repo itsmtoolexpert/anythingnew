@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350" font-family="Helvetica, Arial, sans-serif">
+<style>
+  .bg{fill:#FAF8F3}.t{fill:#14161A}.m{fill:#4A4F57}
+  .lbl{fill:#6B7280;font-weight:700;letter-spacing:2px}
+  .card{fill:#FFFFFF;stroke:#C9CDD3;stroke-width:3}
+  .link{stroke:#C9CDD3;stroke-width:5;fill:none}
+  /* 10s loop: attacker token enters 0-14%, instance red, reach 20-42%, on-call token blocked 46-58%, rerouted 60-72%, kit lights 72-86% */
+  @keyframes atk{0%{transform:translate(300px,335px);opacity:0}3%{transform:translate(300px,335px);opacity:1}12%{transform:translate(400px,335px);opacity:1}14%,100%{transform:translate(400px,335px);opacity:0}}
+  @keyframes hub{0%,11%{fill:#FFFFFF;stroke:#C9CDD3}15%,94%{fill:#FEF2F2;stroke:#B91C1C}100%{fill:#FFFFFF;stroke:#C9CDD3}}
+  @keyframes r1{0%,20%{fill:#FFFFFF;stroke:#C9CDD3}23%,94%{fill:#FEF2F2;stroke:#B91C1C}100%{fill:#FFFFFF;stroke:#C9CDD3}}
+  @keyframes r2{0%,27%{fill:#FFFFFF;stroke:#C9CDD3}30%,94%{fill:#FEF2F2;stroke:#B91C1C}100%{fill:#FFFFFF;stroke:#C9CDD3}}
+  @keyframes r3{0%,34%{fill:#FFFFFF;stroke:#C9CDD3}37%,94%{fill:#FEF2F2;stroke:#B91C1C}100%{fill:#FFFFFF;stroke:#C9CDD3}}
+  @keyframes s1{0%,16%{transform:translate(540px,390px);opacity:0}17%{transform:translate(540px,390px);opacity:1}22%{transform:translate(205px,475px);opacity:1}23%,100%{transform:translate(205px,475px);opacity:0}}
+  @keyframes s2{0%,23%{transform:translate(540px,390px);opacity:0}24%{transform:translate(540px,390px);opacity:1}29%{transform:translate(540px,475px);opacity:1}30%,100%{transform:translate(540px,475px);opacity:0}}
+  @keyframes s3{0%,30%{transform:translate(540px,390px);opacity:0}31%{transform:translate(540px,390px);opacity:1}36%{transform:translate(875px,475px);opacity:1}37%,100%{transform:translate(875px,475px);opacity:0}}
+  @keyframes onc{0%,43%{transform:translate(780px,335px);opacity:0}45%{transform:translate(780px,335px);opacity:1}51%,57%{transform:translate(705px,335px);opacity:1}60%{transform:translate(780px,335px);opacity:1}62%,100%{transform:translate(780px,335px);opacity:0}}
+  @keyframes stop{0%,50%{opacity:0}52%,94%{opacity:1}100%{opacity:0}}
+  @keyframes k1{0%,64%{fill:#FFFFFF;stroke:#C9CDD3}67%,94%{fill:#ECFDF3;stroke:#15803D}100%{fill:#FFFFFF;stroke:#C9CDD3}}
+  @keyframes k2{0%,71%{fill:#FFFFFF;stroke:#C9CDD3}74%,94%{fill:#ECFDF3;stroke:#15803D}100%{fill:#FFFFFF;stroke:#C9CDD3}}
+  @keyframes k3{0%,78%{fill:#FFFFFF;stroke:#C9CDD3}81%,94%{fill:#ECFDF3;stroke:#15803D}100%{fill:#FFFFFF;stroke:#C9CDD3}}
+  #atk{animation:atk 10s linear infinite}#hub{animation:hub 10s linear infinite}
+  #r1{animation:r1 10s linear infinite}#r2{animation:r2 10s linear infinite}#r3{animation:r3 10s linear infinite}
+  #s1{animation:s1 10s linear infinite}#s2{animation:s2 10s linear infinite}#s3{animation:s3 10s linear infinite}
+  #onc{animation:onc 10s linear infinite}#stop{animation:stop 10s linear infinite}
+  #k1{animation:k1 10s linear infinite}#k2{animation:k2 10s linear infinite}#k3{animation:k3 10s linear infinite}
+</style>
+<rect class="bg" width="1080" height="1350"/>
+<text x="50" y="92" class="t" font-size="54" font-weight="700">Your ticket system is the incident</text>
+<text x="50" y="142" class="m" font-size="24">ServiceNow AI Platform · CVE-2026-138442 · CVSS 9.3 · no login needed</text>
+<text x="50" y="176" class="m" font-size="24">Added to CISA’s known-exploited list on Dec 22, 2026</text>
+
+<text x="50" y="236" class="lbl" font-size="20">WHERE DO YOU LOG THIS ONE?</text>
+<path class="link" d="M280 335 L400 335 M680 335 L800 335"/>
+<path class="link" d="M540 390 L205 475 M540 390 L540 475 M540 390 L875 475"/>
+<rect class="card" x="50" y="280" width="230" height="110" rx="14"/>
+<text x="165" y="328" class="t" font-size="24" font-weight="700" text-anchor="middle">Attacker</text>
+<text x="165" y="360" class="m" font-size="20" text-anchor="middle">no account</text>
+<rect class="card" x="800" y="280" width="230" height="110" rx="14"/>
+<text x="915" y="328" class="t" font-size="24" font-weight="700" text-anchor="middle">Your on-call</text>
+<text x="915" y="360" class="m" font-size="20" text-anchor="middle">opens a ticket</text>
+<rect id="hub" class="card" x="400" y="265" width="280" height="125" rx="14"/>
+<text x="540" y="318" class="t" font-size="26" font-weight="700" text-anchor="middle">Your instance</text>
+<text x="540" y="352" class="m" font-size="20" text-anchor="middle">incidents · CMDB · HR</text>
+<circle id="atk" r="14" fill="#B91C1C"/>
+<circle id="s1" r="12" fill="#B91C1C"/><circle id="s2" r="12" fill="#B91C1C"/><circle id="s3" r="12" fill="#B91C1C"/>
+<circle id="onc" r="14" fill="#1D4ED8"/>
+<g id="stop"><rect x="800" y="238" width="230" height="36" rx="18" fill="#B45309"/><text x="915" y="263" fill="#FFFFFF" font-size="20" font-weight="700" text-anchor="middle">can’t trust it</text></g>
+
+<rect id="r1" class="card" x="50" y="475" width="310" height="110" rx="14"/>
+<text x="70" y="520" class="t" font-size="24" font-weight="700">Read any table</text>
+<text x="70" y="554" class="m" font-size="20">tickets and records</text>
+<rect id="r2" class="card" x="385" y="475" width="310" height="110" rx="14"/>
+<text x="405" y="520" class="t" font-size="24" font-weight="700">Create admins</text>
+<text x="405" y="554" class="m" font-size="20">new accounts</text>
+<rect id="r3" class="card" x="720" y="475" width="310" height="110" rx="14"/>
+<text x="740" y="520" class="t" font-size="24" font-weight="700">Reach MID Servers</text>
+<text x="740" y="554" class="m" font-size="20">commands on your hosts</text>
+<text x="50" y="622" class="m" font-size="20">Reach shown is what was reported for July’s sandbox escape (CVE-2026-6875).</text>
+<text x="50" y="650" class="m" font-size="20">ServiceNow has not published the attack path for the December one.</text>
+
+<text x="50" y="712" class="lbl" font-size="20">WHO APPLIES THE FIX</text>
+<rect class="card" x="50" y="732" width="480" height="110" rx="14"/>
+<text x="70" y="777" class="t" font-size="24" font-weight="700">Hosted by ServiceNow</text>
+<text x="70" y="811" class="m" font-size="20">already applied by the vendor</text>
+<rect class="card" x="550" y="732" width="480" height="110" rx="14"/>
+<text x="570" y="777" class="t" font-size="24" font-weight="700">Self-hosted or partner-hosted</text>
+<text x="570" y="811" class="m" font-size="20">you upgrade; no workaround published</text>
+
+<text x="50" y="904" class="lbl" font-size="20">KEEP THIS OUTSIDE THE PLATFORM (MY TAKE)</text>
+<rect id="k1" class="card" x="50" y="924" width="310" height="150" rx="14"/>
+<text x="70" y="967" class="t" font-size="24" font-weight="700">1. Second log</text>
+<text x="70" y="1008" class="m" font-size="20">incident channel and</text>
+<text x="70" y="1036" class="m" font-size="20">timeline, separate login</text>
+<rect id="k2" class="card" x="385" y="924" width="310" height="150" rx="14"/>
+<text x="405" y="967" class="t" font-size="24" font-weight="700">2. Offline copy</text>
+<text x="405" y="1008" class="m" font-size="20">service owners, contacts,</text>
+<text x="405" y="1036" class="m" font-size="20">MID Server list</text>
+<rect id="k3" class="card" x="720" y="924" width="310" height="150" rx="14"/>
+<text x="740" y="967" class="t" font-size="24" font-weight="700">3. Key list</text>
+<text x="740" y="1008" class="m" font-size="20">every credential the</text>
+<text x="740" y="1036" class="m" font-size="20">instance holds, to rotate</text>
+
+<text x="50" y="1138" class="t" font-size="32" font-weight="700">The system of record can’t be the only record</text>
+<text x="50" y="1178" class="t" font-size="32" font-weight="700">of its own breach.</text>
+<text x="50" y="1226" class="m" font-size="20">Sources: CVE.org, CISA KEV (Dec 22, 2026), The Hacker News,</text>
+<text x="50" y="1254" class="m" font-size="20">Cloud Security Alliance research note.</text>
+<line x1="50" y1="1280" x2="1030" y2="1280" stroke="#C9CDD3" stroke-width="2"/>
+<text x="50" y="1320" class="m" font-size="22" font-weight="700">Emerging Things · Rahul Adokar</text>
+</svg>
