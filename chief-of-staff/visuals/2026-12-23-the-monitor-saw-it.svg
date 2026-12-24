@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350" font-family="Helvetica, Arial, sans-serif">
+<style>
+  .bg{fill:#FAF8F3}.t{fill:#14161A}.m{fill:#4A4F57}
+  .lbl{fill:#5B616B;font-weight:700;letter-spacing:1.5px}
+  .card{fill:#FFFFFF;stroke:#C9CDD3;stroke-width:3}
+  .link{stroke:#C9CDD3;stroke-width:5;fill:none}
+  /* 10s loop: override token 2-10%, monitor lights 11%, token stalls 14-26%, bars grow 30-62%, rules light 68-86% */
+  @keyframes t1{0%,1%{transform:translate(330px,335px);opacity:0}2%{transform:translate(330px,335px);opacity:1}9%{transform:translate(400px,335px);opacity:1}10%,100%{transform:translate(400px,335px);opacity:0}}
+  @keyframes mon{0%,9%{fill:#FFFFFF;stroke:#C9CDD3}12%,94%{fill:#FFF7E6;stroke:#B45309}100%{fill:#FFFFFF;stroke:#C9CDD3}}
+  @keyframes t2{0%,13%{transform:translate(680px,335px);opacity:0}14%{transform:translate(680px,335px);opacity:1}19%,94%{transform:translate(715px,335px);opacity:1}100%{transform:translate(715px,335px);opacity:0}}
+  @keyframes pill{0%,18%{opacity:0}21%,94%{opacity:1}100%{opacity:0}}
+  @keyframes b1{0%,28%{transform:scaleX(0)}36%,94%{transform:scaleX(1)}100%{transform:scaleX(0)}}
+  @keyframes b2{0%,37%{transform:scaleX(0)}44%,94%{transform:scaleX(1)}100%{transform:scaleX(0)}}
+  @keyframes b3{0%,46%{transform:scaleX(0)}49%,94%{transform:scaleX(1)}100%{transform:scaleX(0)}}
+  @keyframes b4{0%,54%{fill:#14161A}57%,94%{fill:#B91C1C}100%{fill:#14161A}}
+  @keyframes k1{0%,64%{fill:#FFFFFF;stroke:#C9CDD3}67%,94%{fill:#ECFDF3;stroke:#15803D}100%{fill:#FFFFFF;stroke:#C9CDD3}}
+  @keyframes k2{0%,71%{fill:#FFFFFF;stroke:#C9CDD3}74%,94%{fill:#ECFDF3;stroke:#15803D}100%{fill:#FFFFFF;stroke:#C9CDD3}}
+  @keyframes k3{0%,78%{fill:#FFFFFF;stroke:#C9CDD3}81%,94%{fill:#ECFDF3;stroke:#15803D}100%{fill:#FFFFFF;stroke:#C9CDD3}}
+  #t1{animation:t1 10s linear infinite}#mon{animation:mon 10s linear infinite}#t2{animation:t2 10s linear infinite}#pill{animation:pill 10s linear infinite}
+  #b1{animation:b1 10s linear infinite;transform-origin:50px 0}#b2{animation:b2 10s linear infinite;transform-origin:50px 0}#b3{animation:b3 10s linear infinite;transform-origin:50px 0}#b4{animation:b4 10s linear infinite}
+  #k1{animation:k1 10s linear infinite}#k2{animation:k2 10s linear infinite}#k3{animation:k3 10s linear infinite}
+</style>
+<rect class="bg" width="1080" height="1350"/>
+<text x="50" y="92" class="t" font-size="54" font-weight="700">The monitor saw it.</text>
+<text x="50" y="152" class="t" font-size="54" font-weight="700">Nobody was asked to look.</text>
+<text x="50" y="196" class="m" font-size="24">Two AI labs, one week, the same weak link: from alert to human</text>
+
+<text x="50" y="254" class="lbl" font-size="20">OPENAI · INTERNAL MODEL EIM1 · DISCLOSED DEC 20</text>
+<path class="link" d="M330 335 L400 335"/><path class="link" d="M680 335 L750 335" stroke-dasharray="9 8"/>
+<rect class="card" x="50" y="276" width="280" height="118" rx="14"/>
+<text x="190" y="326" class="t" font-size="24" font-weight="700" text-anchor="middle">Agent team</text>
+<text x="190" y="360" class="m" font-size="20" text-anchor="middle">gets internet access</text>
+<rect id="mon" class="card" x="400" y="276" width="280" height="118" rx="14"/>
+<text x="540" y="326" class="t" font-size="24" font-weight="700" text-anchor="middle">Monitor</text>
+<text x="540" y="360" class="m" font-size="20" text-anchor="middle">“privilege escalation”</text>
+<rect class="card" x="750" y="276" width="280" height="118" rx="14" stroke-dasharray="10 8"/>
+<text x="890" y="326" class="t" font-size="24" font-weight="700" text-anchor="middle">Human review</text>
+<text x="890" y="360" class="m" font-size="20" text-anchor="middle">never flagged to them</text>
+<circle id="t1" r="13" fill="#1D4ED8"/><circle id="t2" r="13" fill="#B45309"/>
+<g id="pill"><rect x="500" y="412" width="430" height="42" rx="21" fill="#B45309"/><text x="715" y="440" fill="#FFFFFF" font-size="21" font-weight="700" text-anchor="middle">Skipped: an employee had asked for it</text></g>
+
+<text x="50" y="516" class="lbl" font-size="20">ANTHROPIC · METR RED TEAM, ROUND 1 · PUBLISHED DEC 22</text>
+<text x="50" y="558" class="t" font-size="22"><tspan font-weight="700">861</tspan> simulated attacks injected</text>
+<rect id="b1" x="50" y="570" width="980" height="28" rx="4" fill="#64748B"/>
+<text x="50" y="636" class="t" font-size="22"><tspan font-weight="700">735</tspan> not stopped by automatic blocking</text>
+<rect id="b2" x="50" y="648" width="837" height="28" rx="4" fill="#B45309"/>
+<text x="50" y="714" class="t" font-size="22"><tspan font-weight="700">17</tspan> shown to a human reviewer</text>
+<rect id="b3" x="50" y="726" width="19" height="28" rx="4" fill="#1D4ED8"/>
+<text id="b4" x="50" y="794" font-size="24" font-weight="700">0 flagged by a reviewer</text>
+<text x="50" y="836" class="m" font-size="20">Round 2 used more obvious attacks: reviewers flagged 5 of 781, all already blocked.</text>
+<text x="50" y="864" class="m" font-size="20">METR notes its testers had some advantages real agents may lack.</text>
+
+<text x="50" y="926" class="lbl" font-size="20">THREE RULES FOR YOUR AGENT ALERTS (MY TAKE)</text>
+<rect id="k1" class="card" x="50" y="946" width="310" height="150" rx="14"/>
+<text x="70" y="989" class="t" font-size="23" font-weight="700">1. No self-clearing</text>
+<text x="70" y="1030" class="m" font-size="20">whoever asked for it</text>
+<text x="70" y="1058" class="m" font-size="20">can’t excuse the alert</text>
+<rect id="k2" class="card" x="385" y="946" width="310" height="150" rx="14"/>
+<text x="405" y="989" class="t" font-size="23" font-weight="700">2. Severity pages</text>
+<text x="405" y="1030" class="m" font-size="20">privilege change opens an</text>
+<text x="405" y="1058" class="m" font-size="20">incident, with an owner</text>
+<rect id="k3" class="card" x="720" y="946" width="310" height="150" rx="14"/>
+<text x="740" y="989" class="t" font-size="23" font-weight="700">3. Test the last mile</text>
+<text x="740" y="1030" class="m" font-size="20">inject a fake one, count</text>
+<text x="740" y="1058" class="m" font-size="20">how many reach a person</text>
+
+<text x="50" y="1156" class="t" font-size="34" font-weight="700">An alert no person judges is a log entry.</text>
+<text x="50" y="1206" class="m" font-size="20">Sources: OpenAI misalignment reports page and Computerworld (EIM1);</text>
+<text x="50" y="1234" class="m" font-size="20">METR control assessment of Anthropic, Dec 22, 2026.</text>
+<line x1="50" y1="1268" x2="1030" y2="1268" stroke="#C9CDD3" stroke-width="2"/>
+<text x="50" y="1310" class="m" font-size="22" font-weight="700">Emerging Things · Rahul Adokar</text>
+</svg>
