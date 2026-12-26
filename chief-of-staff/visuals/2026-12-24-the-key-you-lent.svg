@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350" font-family="Helvetica, Arial, sans-serif">
+<style>
+.t{fill:#14161A}.m{fill:#4A4F57}.lbl{fill:#6B7280;font-weight:700;letter-spacing:2px}.card{fill:#FFFFFF;stroke:#C9CDD3;stroke-width:3}.link{stroke:#C9CDD3;stroke-width:5;fill:none}
+@keyframes k1{0%,1%{transform:translate(340px,320px);opacity:0}2%{transform:translate(340px,320px);opacity:1}9%{transform:translate(400px,320px);opacity:1}10%,100%{transform:translate(400px,320px);opacity:0}}
+@keyframes hub{0%{fill:#FFFFFF;stroke:#C9CDD3}12%{fill:#FFFFFF;stroke:#C9CDD3}14%{fill:#FEF2F2;stroke:#B91C1C}95%{fill:#FEF2F2;stroke:#B91C1C}100%{fill:#FFFFFF;stroke:#C9CDD3}}
+@keyframes k2{0%,15%{transform:translate(680px,320px);opacity:0}16%{transform:translate(680px,320px);opacity:1}21%{transform:translate(740px,320px);opacity:1}22%,100%{transform:translate(740px,320px);opacity:0}}
+@keyframes d1{0%{fill:#FFFFFF;stroke:#C9CDD3}28%{fill:#FFFFFF;stroke:#C9CDD3}30%{fill:#FEF2F2;stroke:#B91C1C}52%{fill:#FEF2F2;stroke:#B91C1C}54%{fill:#ECFDF3;stroke:#15803D}95%{fill:#ECFDF3;stroke:#15803D}100%{fill:#FFFFFF;stroke:#C9CDD3}}
+@keyframes k3{0%,22%{transform:translate(885px,385px);opacity:0}23%{transform:translate(885px,385px);opacity:1}28%{transform:translate(290px,500px);opacity:1}29%,100%{transform:translate(290px,500px);opacity:0}}
+@keyframes p1{0%,28%{opacity:0}30%,50%{opacity:1}52%,100%{opacity:0}}
+@keyframes p1b{0%,52%{opacity:0}54%,95%{opacity:1}97%,100%{opacity:0}}
+@keyframes k4{0%,34%{transform:translate(885px,385px);opacity:0}35%{transform:translate(885px,385px);opacity:1}39%{transform:translate(790px,500px);opacity:1}40%,100%{transform:translate(790px,500px);opacity:0}}
+@keyframes d2{0%{fill:#FFFFFF;stroke:#C9CDD3}39%{fill:#FFFFFF;stroke:#C9CDD3}41%{fill:#FEF2F2;stroke:#B91C1C}74%{fill:#FEF2F2;stroke:#B91C1C}76%{fill:#ECFDF3;stroke:#15803D}95%{fill:#ECFDF3;stroke:#15803D}100%{fill:#FFFFFF;stroke:#C9CDD3}}
+@keyframes p2{0%,39%{opacity:0}41%,72%{opacity:1}74%,100%{opacity:0}}
+@keyframes p2b{0%,74%{opacity:0}76%,95%{opacity:1}97%,100%{opacity:0}}
+@keyframes k5{0%,56%{transform:translate(885px,385px);opacity:0}57%{transform:translate(885px,385px);opacity:1}61%{transform:translate(320px,494px);opacity:1}65%{transform:translate(885px,385px);opacity:1}66%,100%{transform:translate(885px,385px);opacity:0}}
+@keyframes k6{0%,66%{transform:translate(885px,385px);opacity:0}67%{transform:translate(885px,385px);opacity:1}70%{transform:translate(790px,500px);opacity:1}71%,100%{transform:translate(790px,500px);opacity:0}}
+@keyframes t1{0%{fill:#FFFFFF;stroke:#C9CDD3}78%{fill:#FFFFFF;stroke:#C9CDD3}80%{fill:#ECFDF3;stroke:#15803D}95%{fill:#ECFDF3;stroke:#15803D}100%{fill:#FFFFFF;stroke:#C9CDD3}}
+@keyframes t2{0%{fill:#FFFFFF;stroke:#C9CDD3}82%{fill:#FFFFFF;stroke:#C9CDD3}84%{fill:#ECFDF3;stroke:#15803D}95%{fill:#ECFDF3;stroke:#15803D}100%{fill:#FFFFFF;stroke:#C9CDD3}}
+@keyframes t3{0%{fill:#FFFFFF;stroke:#C9CDD3}86%{fill:#FFFFFF;stroke:#C9CDD3}88%{fill:#ECFDF3;stroke:#15803D}95%{fill:#ECFDF3;stroke:#15803D}100%{fill:#FFFFFF;stroke:#C9CDD3}}
+#k1{animation:k1 10s linear infinite}#hub{animation:hub 10s linear infinite}#k2{animation:k2 10s linear infinite}#d1{animation:d1 10s linear infinite}#k3{animation:k3 10s linear infinite}#p1{animation:p1 10s linear infinite}#p1b{animation:p1b 10s linear infinite}#k4{animation:k4 10s linear infinite}#d2{animation:d2 10s linear infinite}#p2{animation:p2 10s linear infinite}#p2b{animation:p2b 10s linear infinite}#k5{animation:k5 10s linear infinite}#k6{animation:k6 10s linear infinite}#t1{animation:t1 10s linear infinite}#t2{animation:t2 10s linear infinite}#t3{animation:t3 10s linear infinite}
+</style>
+<rect width="1080" height="1350" fill="#FAF8F3"/>
+<text x="50" y="92" class="t" font-size="54" font-weight="700">The key you lent your help desk</text>
+<text x="50" y="142" class="m" font-size="24">Ivanti cloud ITSM · commercial service suspended Dec 21, 2026</text>
+<text x="50" y="176" class="m" font-size="24">No restore date as of its Dec 23 update</text>
+<text x="50" y="228" class="lbl" font-size="20">HOW THE KEY TRAVELLED</text>
+<path class="link" d="M340 320H400M680 320H740M885 385L290 500M885 385L790 500"/>
+<rect class="card" x="50" y="255" width="290" height="130" rx="14"/>
+<text x="195.0" y="297" class="t" font-size="26" font-weight="700" text-anchor="middle">You</text>
+<text x="195.0" y="331" class="m" font-size="20" text-anchor="middle">create an app in Entra,</text>
+<text x="195.0" y="359" class="m" font-size="20" text-anchor="middle">share its secret</text>
+<rect id="hub" class="card" x="400" y="255" width="280" height="130" rx="14"/>
+<text x="540.0" y="297" class="t" font-size="26" font-weight="700" text-anchor="middle">Ivanti ITSM</text>
+<text x="540.0" y="331" class="m" font-size="20" text-anchor="middle">stores the secret;</text>
+<text x="540.0" y="359" class="m" font-size="20" text-anchor="middle">database accessed</text>
+<rect class="card" x="740" y="255" width="290" height="130" rx="14"/>
+<text x="885.0" y="297" class="t" font-size="26" font-weight="700" text-anchor="middle">Storm-3429</text>
+<text x="885.0" y="331" class="m" font-size="20" text-anchor="middle">signs in as the app,</text>
+<text x="885.0" y="359" class="m" font-size="20" text-anchor="middle">no MFA prompt</text>
+<text x="50" y="470" class="lbl" font-size="20">YOUR MICROSOFT TENANT</text>
+<rect id="d1" class="card" x="50" y="500" width="480" height="190" rx="14"/>
+<rect id="d2" class="card" x="550" y="500" width="480" height="190" rx="14"/>
+<text x="75" y="545" class="t" font-size="26" font-weight="700">Door 1: the stolen secret</text>
+<text x="75" y="580" class="m" font-size="20">Opens the Ivanti-linked app.</text>
+<text x="75" y="608" class="m" font-size="20">Rotate it and this door shuts.</text>
+<text x="575" y="545" class="t" font-size="26" font-weight="700">Door 2: secrets they added</text>
+<text x="575" y="580" class="m" font-size="20">Put on other apps in some tenants.</text>
+<text x="575" y="608" class="m" font-size="20">Rotating key 1 leaves these alone.</text>
+<g id="p1"><rect x="75" y="635" width="120" height="36" rx="18" fill="#B91C1C"/><text x="135.0" y="660" fill="#FFFFFF" font-size="20" font-weight="700" text-anchor="middle">OPEN</text></g>
+<g id="p1b"><rect x="75" y="635" width="210" height="36" rx="18" fill="#15803D"/><text x="180.0" y="660" fill="#FFFFFF" font-size="20" font-weight="700" text-anchor="middle">SHUT: rotated</text></g>
+<g id="p2"><rect x="575" y="635" width="120" height="36" rx="18" fill="#B91C1C"/><text x="635.0" y="660" fill="#FFFFFF" font-size="20" font-weight="700" text-anchor="middle">OPEN</text></g>
+<g id="p2b"><rect x="575" y="635" width="390" height="36" rx="18" fill="#15803D"/><text x="770.0" y="660" fill="#FFFFFF" font-size="20" font-weight="700" text-anchor="middle">SHUT: audited and removed</text></g>
+<text x="50" y="745" class="lbl" font-size="20">WHAT THE VENDOR COULD NOT, OR WOULD NOT, DO</text>
+<rect class="card" x="50" y="765" width="310" height="135" rx="14"/>
+<text x="70" y="808" class="t" font-size="24" font-weight="700">Pull the keys</text>
+<text x="70" y="845" class="m" font-size="20">apps sit in your tenant;</text>
+<text x="70" y="873" class="m" font-size="20">only you can rotate them</text>
+<rect class="card" x="385" y="765" width="310" height="135" rx="14"/>
+<text x="405" y="808" class="t" font-size="24" font-weight="700">Fail over</text>
+<text x="405" y="845" class="m" font-size="20">disaster recovery ruled</text>
+<text x="405" y="873" class="m" font-size="20">out by the attack type</text>
+<rect class="card" x="720" y="765" width="310" height="135" rx="14"/>
+<text x="740" y="808" class="t" font-size="24" font-weight="700">Export tickets</text>
+<text x="740" y="845" class="m" font-size="20">asked for open tickets,</text>
+<text x="740" y="873" class="m" font-size="20">it answered “No”</text>
+<text x="50" y="955" class="lbl" font-size="20">DO THIS BEFORE IT IS YOUR VENDOR (MY TAKE)</text>
+<rect id="t1" class="card" x="50" y="975" width="310" height="135" rx="14"/>
+<text x="70" y="1018" class="t" font-size="24" font-weight="700">1. List the keys</text>
+<text x="70" y="1055" class="m" font-size="20">every secret your ITSM</text>
+<text x="70" y="1083" class="m" font-size="20">tool holds, with an owner</text>
+<rect id="t2" class="card" x="385" y="975" width="310" height="135" rx="14"/>
+<text x="405" y="1018" class="t" font-size="24" font-weight="700">2. Shrink them</text>
+<text x="405" y="1055" class="m" font-size="20">one mailbox, not all;</text>
+<text x="405" y="1083" class="m" font-size="20">allowed IP ranges only</text>
+<rect id="t3" class="card" x="720" y="975" width="310" height="135" rx="14"/>
+<text x="740" y="1018" class="t" font-size="24" font-weight="700">3. Run a day dark</text>
+<text x="740" y="1055" class="m" font-size="20">tickets, changes and</text>
+<text x="740" y="1083" class="m" font-size="20">approvals without it</text>
+<text x="50" y="1165" class="t" font-size="32" font-weight="700">Your vendor can switch off the platform.</text>
+<text x="50" y="1205" class="t" font-size="32" font-weight="700">Only you can take back the keys.</text>
+<text x="50" y="1246" class="m" font-size="20">Sources: Ivanti security advisory (Dec 23), Microsoft Security Blog (Dec 22, 2026).</text>
+<path d="M50 1280H1030" stroke="#C9CDD3" stroke-width="2"/>
+<text x="50" y="1320" class="m" font-size="22" font-weight="700">Emerging Things · Rahul Adokar</text>
+<circle id="k1" r="13" fill="#1D4ED8"/>
+<circle id="k2" r="13" fill="#B91C1C"/>
+<circle id="k3" r="13" fill="#B91C1C"/>
+<circle id="k4" r="13" fill="#B91C1C"/>
+<circle id="k5" r="13" fill="#B91C1C"/>
+<circle id="k6" r="13" fill="#B91C1C"/>
+</svg>

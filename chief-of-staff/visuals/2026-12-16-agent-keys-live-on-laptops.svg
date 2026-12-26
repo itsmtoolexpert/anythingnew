@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350" font-family="Helvetica, Arial, sans-serif">
+<style>
+  .bg{fill:#FAF8F3}
+  .t{fill:#14161A}
+  .m{fill:#4A4F57}
+  .lbl{fill:#6B7280;font-weight:700;letter-spacing:2px}
+  .card{fill:#FFFFFF;stroke:#C9CDD3;stroke-width:3}
+  .link{stroke:#D1D5DB;stroke-width:5;fill:none;stroke-dasharray:10 8}
+  @keyframes d1{0%,4%{fill:#FFFFFF;stroke:#C9CDD3}6%,92%{fill:#FEF2F2;stroke:#B91C1C}100%{fill:#FFFFFF;stroke:#C9CDD3}}
+  @keyframes d2{0%,19%{fill:#FFFFFF;stroke:#C9CDD3}21%,92%{fill:#FEF2F2;stroke:#B91C1C}100%{fill:#FFFFFF;stroke:#C9CDD3}}
+  @keyframes d3{0%,34%{fill:#FFFFFF;stroke:#C9CDD3}36%,92%{fill:#FEF2F2;stroke:#B91C1C}100%{fill:#FFFFFF;stroke:#C9CDD3}}
+  @keyframes d4{0%,49%{fill:#FFFFFF;stroke:#C9CDD3}51%,92%{fill:#FEF2F2;stroke:#B91C1C}100%{fill:#FFFFFF;stroke:#C9CDD3}}
+  #d1{animation:d1 10s linear infinite}
+  #d2{animation:d2 10s linear infinite}
+  #d3{animation:d3 10s linear infinite}
+  #d4{animation:d4 10s linear infinite}
+  @keyframes k1{0%,7%{transform:translate(560px,330px);opacity:0}8%{opacity:1}17%{transform:translate(650px,570px);opacity:1}19%,100%{transform:translate(650px,570px);opacity:0}}
+  @keyframes k2{0%,22%{transform:translate(560px,490px);opacity:0}23%{opacity:1}32%{transform:translate(650px,570px);opacity:1}34%,100%{transform:translate(650px,570px);opacity:0}}
+  @keyframes k3{0%,37%{transform:translate(560px,650px);opacity:0}38%{opacity:1}47%{transform:translate(650px,570px);opacity:1}49%,100%{transform:translate(650px,570px);opacity:0}}
+  @keyframes k4{0%,52%{transform:translate(560px,810px);opacity:0}53%{opacity:1}62%{transform:translate(650px,570px);opacity:1}64%,100%{transform:translate(650px,570px);opacity:0}}
+  #k1{animation:k1 10s linear infinite}
+  #k2{animation:k2 10s linear infinite}
+  #k3{animation:k3 10s linear infinite}
+  #k4{animation:k4 10s linear infinite}
+  .tok{fill:#B91C1C}
+  @keyframes vault{0%,16%{stroke:#14161A;fill:#FFFFFF}18%,92%{stroke:#B91C1C;fill:#FEF2F2}100%{stroke:#14161A;fill:#FFFFFF}}
+  #vault{animation:vault 10s linear infinite}
+  @keyframes c1{0%,17%{opacity:0}18%,32%{opacity:1}33%,100%{opacity:0}}
+  @keyframes c2{0%,32%{opacity:0}33%,47%{opacity:1}48%,100%{opacity:0}}
+  @keyframes c3{0%,47%{opacity:0}48%,62%{opacity:1}63%,100%{opacity:0}}
+  @keyframes c4{0%,62%{opacity:0}63%,92%{opacity:1}100%{opacity:0}}
+  #c1{animation:c1 10s linear infinite}
+  #c2{animation:c2 10s linear infinite}
+  #c3{animation:c3 10s linear infinite}
+  #c4{animation:c4 10s linear infinite}
+  @keyframes q{0%,66%{opacity:0}69%,92%{opacity:1}100%{opacity:0}}
+  #q{animation:q 10s linear infinite}
+  @keyframes b1{0%,68%{fill:#FFFFFF}70%,92%{fill:#F3F4F6}100%{fill:#FFFFFF}}
+  @keyframes b2{0%,72%{fill:#FFFFFF}74%,92%{fill:#ECFDF3}100%{fill:#FFFFFF}}
+  @keyframes b3{0%,76%{fill:#FFFFFF;stroke:#B45309}78%{fill:#FFF7E6}81%{fill:#FFFFFF}84%,92%{fill:#FFF7E6}100%{fill:#FFFFFF;stroke:#B45309}}
+  #b1{animation:b1 10s linear infinite}
+  #b2{animation:b2 10s linear infinite}
+  #b3{animation:b3 10s linear infinite}
+</style>
+<rect class="bg" width="1080" height="1350"/>
+
+<text x="50" y="92" class="t" font-size="48" font-weight="700">Attackers now go for</text>
+<text x="50" y="148" class="t" font-size="48" font-weight="700">the agent's keys first</text>
+<text x="50" y="196" class="m" font-size="24">Four doors into one developer laptop · Dec 10–15, 2026</text>
+<text x="50" y="246" class="lbl" font-size="20">THE DOORS</text>
+<text x="650" y="246" class="lbl" font-size="20">THE PRIZE</text>
+
+<!-- links -->
+<line class="link" x1="560" y1="330" x2="650" y2="570"/>
+<line class="link" x1="560" y1="490" x2="650" y2="570"/>
+<line class="link" x1="560" y1="650" x2="650" y2="570"/>
+<line class="link" x1="560" y1="810" x2="650" y2="570"/>
+
+<!-- door 1: Vite -->
+<rect id="d1" class="card" x="50" y="262" width="510" height="136" rx="14"/>
+<text x="74" y="302" class="t" font-size="26" font-weight="700">Exposed Vite dev server</text>
+<text x="74" y="334" class="m" font-size="20">CVE-2026-140097, CVSS 9.1, CISA KEV Dec 11.</text>
+<text x="74" y="362" class="m" font-size="20">Implant reads AI coding tool</text>
+<text x="74" y="388" class="m" font-size="20">credential files first</text>
+
+<!-- door 2: AI-Hulud -->
+<rect id="d2" class="card" x="50" y="422" width="510" height="136" rx="14"/>
+<text x="74" y="462" class="t" font-size="26" font-weight="700">Poisoned agent config in a repo</text>
+<text x="74" y="494" class="m" font-size="20">AI-Hulud: Claude Code, Gemini CLI,</text>
+<text x="74" y="522" class="m" font-size="20">Cursor, VS Code files · 400+ repos,</text>
+<text x="74" y="548" class="m" font-size="20">50 GitHub accounts (AIR, Dec 10)</text>
+
+<!-- door 3: MCP -->
+<rect id="d3" class="card" x="50" y="582" width="510" height="136" rx="14"/>
+<text x="74" y="622" class="t" font-size="26" font-weight="700">MCP server the client starts itself</text>
+<text x="74" y="654" class="m" font-size="20">zotero-mcp-server 0.18.1 (Dec 10):</text>
+<text x="74" y="682" class="m" font-size="20">dropper runs when Claude Desktop</text>
+<text x="74" y="708" class="m" font-size="20">or Cursor launches the server</text>
+
+<!-- door 4: Skydive -->
+<rect id="d4" class="card" x="50" y="742" width="510" height="136" rx="14"/>
+<text x="74" y="782" class="t" font-size="26" font-weight="700">Desktop agent that sees the screen</text>
+<text x="74" y="814" class="m" font-size="20">OpenAI Skydive (Dec 14): streams a live</text>
+<text x="74" y="842" class="m" font-size="20">desktop video feed to the model and</text>
+<text x="74" y="868" class="m" font-size="20">clicks as the user</text>
+
+<!-- vault -->
+<rect id="vault" x="650" y="420" width="380" height="300" rx="18" fill="#FFFFFF" stroke="#14161A" stroke-width="4"/>
+<text x="840" y="470" class="t" font-size="28" font-weight="700" text-anchor="middle">Agent credentials</text>
+<text x="840" y="500" class="m" font-size="20" text-anchor="middle">on the developer's laptop</text>
+<rect x="676" y="522" width="160" height="44" rx="22" fill="#EEF2FF" stroke="#4338CA" stroke-width="2"/>
+<text x="756" y="551" font-size="20" fill="#312E81" text-anchor="middle">Claude Code</text>
+<rect x="846" y="522" width="160" height="44" rx="22" fill="#EEF2FF" stroke="#4338CA" stroke-width="2"/>
+<text x="926" y="551" font-size="20" fill="#312E81" text-anchor="middle">Codex</text>
+<rect x="676" y="578" width="160" height="44" rx="22" fill="#EEF2FF" stroke="#4338CA" stroke-width="2"/>
+<text x="756" y="607" font-size="20" fill="#312E81" text-anchor="middle">Gemini CLI</text>
+<rect x="846" y="578" width="160" height="44" rx="22" fill="#EEF2FF" stroke="#4338CA" stroke-width="2"/>
+<text x="926" y="607" font-size="20" fill="#312E81" text-anchor="middle">Antigravity</text>
+<text id="c1" x="840" y="680" font-size="26" font-weight="700" fill="#B91C1C" text-anchor="middle">1 of 4 doors open</text>
+<text id="c2" x="840" y="680" font-size="26" font-weight="700" fill="#B91C1C" text-anchor="middle">2 of 4 doors open</text>
+<text id="c3" x="840" y="680" font-size="26" font-weight="700" fill="#B91C1C" text-anchor="middle">3 of 4 doors open</text>
+<text id="c4" x="840" y="680" font-size="26" font-weight="700" fill="#B91C1C" text-anchor="middle">4 of 4 doors open</text>
+
+<!-- tokens -->
+<circle id="k1" class="tok" r="14" cx="0" cy="0"/>
+<circle id="k2" class="tok" r="14" cx="0" cy="0"/>
+<circle id="k3" class="tok" r="14" cx="0" cy="0"/>
+<circle id="k4" class="tok" r="14" cx="0" cy="0"/>
+
+<!-- revoke question -->
+<line x1="50" y1="912" x2="1030" y2="912" stroke="#D1D5DB" stroke-width="2"/>
+<text x="50" y="956" class="t" font-size="28" font-weight="700">Incident step: "revoke the agent sessions."</text>
+<text id="q" x="50" y="992" font-size="24" font-weight="700" fill="#B45309">Which laptops hold which agent keys?</text>
+
+<rect id="b1" x="50" y="1016" width="310" height="140" rx="14" fill="#FFFFFF" stroke="#C9CDD3" stroke-width="3"/>
+<text x="70" y="1054" class="t" font-size="24" font-weight="700">AI admin console</text>
+<text x="70" y="1086" class="m" font-size="20">No Skydive-specific</text>
+<text x="70" y="1112" class="m" font-size="20">switch documented</text>
+<text x="70" y="1138" class="m" font-size="20">(secondary reports) ⚠</text>
+
+<rect id="b2" x="385" y="1016" width="310" height="140" rx="14" fill="#FFFFFF" stroke="#15803D" stroke-width="3"/>
+<text x="405" y="1054" class="t" font-size="24" font-weight="700">MDM / endpoint</text>
+<text x="405" y="1086" class="m" font-size="20">Deny Screen Recording,</text>
+<text x="405" y="1112" class="m" font-size="20">withhold seats: the</text>
+<text x="405" y="1138" class="m" font-size="20">levers that exist today</text>
+
+<rect id="b3" x="720" y="1016" width="310" height="140" rx="14" fill="#FFFFFF" stroke="#B45309" stroke-width="3" stroke-dasharray="12 8"/>
+<text x="740" y="1054" class="t" font-size="24" font-weight="700">CMDB</text>
+<text x="740" y="1086" class="m" font-size="20">Agent credential as a</text>
+<text x="740" y="1112" class="m" font-size="20">CI on each endpoint:</text>
+<text x="740" y="1140" font-size="26" font-weight="700" fill="#B45309">?</text>
+
+<text x="50" y="1214" class="t" font-size="30" font-weight="700">Agent keys live on laptops. Inventory them</text>
+<text x="50" y="1252" class="t" font-size="30" font-weight="700">before attackers do it for you.</text>
+<text x="50" y="1314" class="m" font-size="20">Emerging Things · Rahul Adokar</text>
+</svg>
