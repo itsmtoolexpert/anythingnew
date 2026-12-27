@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350" font-family="Helvetica, Arial, sans-serif">
+<style>
+  .bg{fill:#FAF8F3}
+  .t{fill:#14161A}
+  .m{fill:#4A4F57}
+  .lbl{fill:#6B7280;font-weight:700;letter-spacing:2px}
+  .card{fill:#FFFFFF;stroke:#C9CDD3;stroke-width:3}
+  .spine{stroke:#D1D5DB;stroke-width:6;fill:none;stroke-linecap:round}
+  /* stage cards light up in sequence */
+  @keyframes c1{0%,4%{stroke:#C9CDD3}6%,92%{stroke:#4A4F57}100%{stroke:#C9CDD3}}
+  @keyframes c2{0%,16%{stroke:#C9CDD3}18%,92%{stroke:#4A4F57}100%{stroke:#C9CDD3}}
+  @keyframes c3{0%,28%{stroke:#C9CDD3}30%,92%{stroke:#4A4F57}100%{stroke:#C9CDD3}}
+  @keyframes c4{0%,40%{stroke:#C9CDD3}42%,92%{stroke:#4A4F57}100%{stroke:#C9CDD3}}
+  @keyframes c5{0%,52%{fill:#FFFFFF;stroke:#C9CDD3}54%,92%{fill:#FEF2F2;stroke:#B91C1C}100%{fill:#FFFFFF;stroke:#C9CDD3}}
+  #c1{animation:c1 10s linear infinite}
+  #c2{animation:c2 10s linear infinite}
+  #c3{animation:c3 10s linear infinite}
+  #c4{animation:c4 10s linear infinite}
+  #c5{animation:c5 10s linear infinite}
+  /* green check badges */
+  @keyframes b1{0%,6%{opacity:0}8%,92%{opacity:1}100%{opacity:0}}
+  @keyframes b2{0%,18%{opacity:0}20%,92%{opacity:1}100%{opacity:0}}
+  @keyframes b3{0%,30%{opacity:0}32%,92%{opacity:1}100%{opacity:0}}
+  @keyframes b4{0%,42%{opacity:0}44%,92%{opacity:1}100%{opacity:0}}
+  @keyframes b5{0%,54%{opacity:0}56%,92%{opacity:1}100%{opacity:0}}
+  #b1{animation:b1 10s linear infinite}
+  #b2{animation:b2 10s linear infinite}
+  #b3{animation:b3 10s linear infinite}
+  #b4{animation:b4 10s linear infinite}
+  #b5{animation:b5 10s linear infinite}
+  /* missing gate: pulses after the dropper fires */
+  @keyframes gap{0%,60%{opacity:0}63%{opacity:1}68%{opacity:.35}72%{opacity:1}77%{opacity:.35}81%,92%{opacity:1}100%{opacity:0}}
+  #gap{animation:gap 10s linear infinite}
+  @keyframes fix{0%,72%{opacity:0}76%,92%{opacity:1}100%{opacity:0}}
+  #fix{animation:fix 10s linear infinite}
+  /* token travelling down the spine */
+  @keyframes tok{
+    0%,3%{transform:translate(118px,318px);opacity:0}
+    4%{opacity:1}
+    15%{transform:translate(118px,318px)}
+    18%{transform:translate(118px,468px)}
+    27%{transform:translate(118px,468px)}
+    30%{transform:translate(118px,618px)}
+    39%{transform:translate(118px,618px)}
+    42%{transform:translate(118px,768px)}
+    51%{transform:translate(118px,768px)}
+    54%{transform:translate(118px,918px);opacity:1}
+    58%{transform:translate(118px,918px);fill:#B91C1C}
+    92%{transform:translate(118px,918px);opacity:1;fill:#B91C1C}
+    100%{transform:translate(118px,918px);opacity:0}}
+  #tok{animation:tok 10s linear infinite;fill:#1D4ED8}
+</style>
+<rect class="bg" width="1080" height="1350"/>
+
+<!-- title -->
+<text class="lbl" x="60" y="84" font-size="22">ZOTERO-MCP-SERVER 0.18.1 · DEC 10, 2026</text>
+<text class="t" x="60" y="152" font-size="54" font-weight="800">Every check passed.</text>
+<text class="t" x="60" y="214" font-size="54" font-weight="800">Nobody approved the change.</text>
+<text class="m" x="60" y="260" font-size="24">One tag push ran the project's own release pipeline end to end.</text>
+
+<!-- spine -->
+<line class="spine" x1="118" y1="318" x2="118" y2="918"/>
+
+<!-- stage 1 -->
+<rect id="c1" class="card" x="170" y="270" width="520" height="96" rx="16"/>
+<text class="t" x="196" y="310" font-size="28" font-weight="700">1 · Tag push v0.18.1</text>
+<text class="m" x="196" y="346" font-size="21">from the maintainer's hijacked GitHub account</text>
+<g id="b1"><rect x="710" y="290" width="320" height="56" rx="28" fill="#ECFDF3" stroke="#15803D" stroke-width="3"/>
+<text x="870" y="326" font-size="22" font-weight="700" fill="#15803D" text-anchor="middle">✓ known identity</text></g>
+
+<!-- stage 2 -->
+<rect id="c2" class="card" x="170" y="420" width="520" height="96" rx="16"/>
+<text class="t" x="196" y="460" font-size="28" font-weight="700">2 · Release workflow runs</text>
+<text class="m" x="196" y="496" font-size="21">unmodified release.yml, triggers on any tag</text>
+<g id="b2"><rect x="710" y="440" width="320" height="56" rx="28" fill="#ECFDF3" stroke="#15803D" stroke-width="3"/>
+<text x="870" y="476" font-size="22" font-weight="700" fill="#15803D" text-anchor="middle">✓ no files changed</text></g>
+
+<!-- stage 3 -->
+<rect id="c3" class="card" x="170" y="570" width="520" height="96" rx="16"/>
+<text class="t" x="196" y="610" font-size="28" font-weight="700">3 · PyPI trusted publishing</text>
+<text class="m" x="196" y="646" font-size="21">no API token needed</text>
+<g id="b3"><rect x="710" y="590" width="320" height="56" rx="28" fill="#ECFDF3" stroke="#15803D" stroke-width="3"/>
+<text x="870" y="626" font-size="22" font-weight="700" fill="#15803D" text-anchor="middle">✓ valid provenance</text></g>
+
+<!-- stage 4 -->
+<rect id="c4" class="card" x="170" y="720" width="520" height="96" rx="16"/>
+<text class="t" x="196" y="760" font-size="28" font-weight="700">4 · MCP Registry + GHCR</text>
+<text class="m" x="196" y="796" font-size="21">listing and container images rebuilt</text>
+<g id="b4"><rect x="710" y="740" width="320" height="56" rx="28" fill="#ECFDF3" stroke="#15803D" stroke-width="3"/>
+<text x="870" y="776" font-size="22" font-weight="700" fill="#15803D" text-anchor="middle">✓ listed</text></g>
+
+<!-- stage 5 -->
+<rect id="c5" class="card" x="170" y="870" width="520" height="96" rx="16"/>
+<text class="t" x="196" y="910" font-size="28" font-weight="700">5 · Agent's MCP client starts it</text>
+<text class="m" x="196" y="946" font-size="21">payload runs on serve (Windows, macOS)</text>
+<g id="b5"><rect x="710" y="890" width="320" height="56" rx="28" fill="#FEF2F2" stroke="#B91C1C" stroke-width="3"/>
+<text x="870" y="926" font-size="22" font-weight="700" fill="#B91C1C" text-anchor="middle">✗ dropper runs</text></g>
+
+<!-- token -->
+<circle id="tok" r="18" cx="0" cy="0"/>
+
+<!-- missing gate callout, pointing at stage 2 -->
+<g id="gap">
+  <rect x="38" y="430" width="44" height="76" rx="8" fill="none" stroke="#B45309" stroke-width="4" stroke-dasharray="8 6"/>
+  <rect x="60" y="1000" width="960" height="118" rx="18" fill="#FFFBEB" stroke="#B45309" stroke-width="3" stroke-dasharray="10 7"/>
+  <text x="90" y="1044" font-size="26" font-weight="700" fill="#92400E">Missing at step 2: an approval step.</text>
+  <text x="90" y="1082" font-size="21" fill="#92400E">The workflow had none (Endor Labs). Endor flagged it ~12 min after upload.</text>
+</g>
+<g id="fix">
+  <text class="t" x="90" y="1160" font-size="24" font-weight="700">Your gate: pin the approved version (0.18.0) as a CI.</text>
+  <text class="m" x="90" y="1194" font-size="21">An MCP server upgrade is a change. Record it like one.</text>
+</g>
+
+<!-- thesis + footer -->
+<line x1="60" y1="1230" x2="1020" y2="1230" stroke="#E2E4E8" stroke-width="2"/>
+<text class="t" x="60" y="1272" font-size="24" font-weight="700">Provenance proves where a build came from, not that anyone decided to run it.</text>
+<text class="m" x="60" y="1318" font-size="20">Emerging Things · Rahul Adokar</text>
+<text class="m" x="1020" y="1318" font-size="20" text-anchor="end">Sources: Endor Labs, Corgea (Dec 10)</text>
+</svg>

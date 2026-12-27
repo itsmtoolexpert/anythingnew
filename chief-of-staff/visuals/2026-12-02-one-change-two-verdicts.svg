@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350" font-family="Helvetica, Arial, sans-serif">
+<style>
+  .bg{fill:#FAF8F3}
+  .t{fill:#14161A}
+  .m{fill:#4A4F57}
+  .lbl{fill:#6B7280;font-weight:700;letter-spacing:2px}
+  .aws{fill:#F1F5FF;stroke:#93A8D8;stroke-width:2}
+  .itsm{fill:#F0FDF4;stroke:#86C49B;stroke-width:2}
+  .node{fill:#FFFFFF;stroke:#C9CDD3;stroke-width:3}
+  .q{fill:#FFF4E5;stroke:#C2410C;stroke-width:3;stroke-dasharray:10 8}
+  .conn{stroke:#9CA3AF;stroke-width:4;fill:none;stroke-dasharray:2 10;stroke-linecap:round}
+  @keyframes l1{0%,9%{stroke:#C9CDD3;fill:#FFFFFF}11%,21%{stroke:#1D4ED8;fill:#EEF3FF}24%,100%{stroke:#C9CDD3;fill:#FFFFFF}}
+  @keyframes l2{0%,21%{stroke:#C9CDD3;fill:#FFFFFF}23%,32%{stroke:#1D4ED8;fill:#EEF3FF}35%,100%{stroke:#C9CDD3;fill:#FFFFFF}}
+  @keyframes l3{0%,34%{stroke:#C9CDD3;fill:#FFFFFF}37%,97%{stroke:#1D4ED8;fill:#E3EBFF}100%{stroke:#C9CDD3;fill:#FFFFFF}}
+  @keyframes r1{0%,51%{stroke:#C9CDD3;fill:#FFFFFF}53%,62%{stroke:#15803D;fill:#ECFDF3}65%,100%{stroke:#C9CDD3;fill:#FFFFFF}}
+  @keyframes r2{0%,62%{stroke:#C9CDD3;fill:#FFFFFF}64%,72%{stroke:#15803D;fill:#ECFDF3}75%,100%{stroke:#C9CDD3;fill:#FFFFFF}}
+  @keyframes r3{0%,74%{stroke:#C9CDD3;fill:#FFFFFF}77%,97%{stroke:#15803D;fill:#DCFCE7}100%{stroke:#C9CDD3;fill:#FFFFFF}}
+  #l1{animation:l1 10s linear infinite}
+  #l2{animation:l2 10s linear infinite}
+  #l3{animation:l3 10s linear infinite}
+  #r1{animation:r1 10s linear infinite}
+  #r2{animation:r2 10s linear infinite}
+  #r3{animation:r3 10s linear infinite}
+  @keyframes tl{0%{transform:translate(540px,300px);opacity:1}8%{transform:translate(282px,380px);opacity:1}
+    18%{transform:translate(282px,458px)}30%{transform:translate(282px,603px)}40%{transform:translate(282px,690px);opacity:1}
+    44%{transform:translate(282px,690px);opacity:0}100%{transform:translate(282px,690px);opacity:0}}
+  @keyframes tr{0%,44%{transform:translate(540px,300px);opacity:0}45%{transform:translate(540px,300px);opacity:1}
+    52%{transform:translate(797px,380px)}60%{transform:translate(797px,458px)}70%{transform:translate(797px,603px)}
+    77%{transform:translate(797px,690px);opacity:1}81%,100%{transform:translate(797px,690px);opacity:0}}
+  #tokL{animation:tl 10s linear infinite}
+  #tokR{animation:tr 10s linear infinite}
+  @keyframes br{0%,78%{opacity:.15}82%,96%{opacity:1}100%{opacity:.15}}
+  #bridge{animation:br 10s linear infinite}
+  @keyframes dash{from{stroke-dashoffset:0}to{stroke-dashoffset:-36}}
+  #bridge line{animation:dash 1s linear infinite}
+  @keyframes qq{0%,80%{opacity:.45}85%,96%{opacity:1}100%{opacity:.45}}
+  #qbox{animation:qq 10s linear infinite}
+  @keyframes top{0%,4%{stroke:#14161A}6%,40%{stroke:#C9CDD3}43%,48%{stroke:#14161A}50%,100%{stroke:#C9CDD3}}
+  #topn{animation:top 10s linear infinite}
+</style>
+<rect class="bg" width="1080" height="1350"/>
+
+<text class="t" x="60" y="98" font-size="56" font-weight="800">One change. Two risk verdicts.</text>
+<text class="m" x="60" y="146" font-size="23">re:Invent, Dec 2: AWS Ops Agent code change risk analysis is GA.</text>
+<text class="m" x="60" y="178" font-size="23">Your ITSM tool already scores the same change.</text>
+
+<!-- top node -->
+<rect id="topn" class="node" x="290" y="200" width="500" height="100" rx="16" stroke="#14161A"/>
+<text class="t" x="540" y="245" font-size="32" font-weight="800" text-anchor="middle">One code change</text>
+<text class="m" x="540" y="280" font-size="21" text-anchor="middle">pull request on its way to production</text>
+<path class="conn" d="M540 300 L282 335"/>
+<path class="conn" d="M540 300 L797 335"/>
+
+<!-- left: pipeline -->
+<rect class="aws" x="40" y="335" width="485" height="555" rx="22"/>
+<text class="lbl" x="62" y="374" font-size="19">PIPELINE · AWS OPS AGENT</text>
+<rect id="l1" class="node" x="62" y="395" width="441" height="125" rx="14"/>
+<text class="t" x="84" y="437" font-size="27" font-weight="800">Reads the change</text>
+<text class="m" x="84" y="472" font-size="21">against repo dependencies and</text>
+<text class="m" x="84" y="500" font-size="21">the app topology it has learned</text>
+<rect id="l2" class="node" x="62" y="540" width="441" height="125" rx="14"/>
+<text class="t" x="84" y="582" font-size="27" font-weight="800">Checks policy</text>
+<text class="m" x="84" y="617" font-size="21">will IAM or resource policies</text>
+<text class="m" x="84" y="645" font-size="21">block it in production?</text>
+<rect id="l3" class="node" x="62" y="685" width="441" height="180" rx="14"/>
+<text class="t" x="84" y="732" font-size="28" font-weight="800">SAFE · CAUTION · BLOCK</text>
+<text class="m" x="84" y="770" font-size="21">posted as a commit status on</text>
+<text class="m" x="84" y="798" font-size="21">the PR; can be a required check</text>
+<text class="m" x="84" y="840" font-size="20" font-style="italic">GA Dec 2 · free until Feb 2, 2027</text>
+
+<!-- right: ITSM -->
+<rect class="itsm" x="555" y="335" width="485" height="555" rx="22"/>
+<text class="lbl" x="577" y="374" font-size="19">ITSM · THE CHANGE RECORD</text>
+<rect id="r1" class="node" x="577" y="395" width="441" height="125" rx="14"/>
+<text class="t" x="599" y="437" font-size="27" font-weight="800">Jira SM · Rovo Ops</text>
+<text class="m" x="599" y="472" font-size="21">reads the change ticket, linked</text>
+<text class="m" x="599" y="500" font-size="21">PRs, test and rollback plans</text>
+<rect id="r2" class="node" x="577" y="540" width="441" height="125" rx="14"/>
+<text class="t" x="599" y="582" font-size="27" font-weight="800">BMC Change Coordinator</text>
+<text class="m" x="599" y="617" font-size="21">scores change risk; a human</text>
+<text class="m" x="599" y="645" font-size="21">approves, holds or rejects</text>
+<rect id="r3" class="node" x="577" y="685" width="441" height="180" rx="14"/>
+<text class="t" x="599" y="732" font-size="28" font-weight="800">LOW · MEDIUM · HIGH</text>
+<text class="m" x="599" y="770" font-size="21">kept on the change ticket</text>
+<text class="m" x="599" y="798" font-size="21">for the approver and the CAB</text>
+<text class="m" x="599" y="840" font-size="20" font-style="italic">ticket-side, not in the pipeline</text>
+
+<!-- bridge -->
+<g id="bridge">
+  <line x1="503" y1="775" x2="577" y2="775" stroke="#C2410C" stroke-width="6" stroke-dasharray="12 6"/>
+  <circle cx="540" cy="775" r="26" fill="#FFF4E5" stroke="#C2410C" stroke-width="3"/>
+  <text x="540" y="785" font-size="30" font-weight="800" fill="#C2410C" text-anchor="middle">?</text>
+</g>
+
+<g id="qbox">
+  <rect class="q" x="110" y="920" width="860" height="125" rx="18"/>
+  <text x="540" y="972" font-size="31" font-weight="800" fill="#9A3412" text-anchor="middle">Which verdict does the approver see?</text>
+  <text x="540" y="1012" font-size="21" fill="#9A3412" text-anchor="middle">No announced link writes the PR verdict onto the change record.</text>
+</g>
+
+<circle id="tokL" r="15" fill="#1D4ED8"/>
+<circle id="tokR" r="15" fill="#15803D"/>
+
+<text class="t" x="540" y="1110" font-size="27" font-weight="800" text-anchor="middle">Change risk is now judged in the pipeline.</text>
+<text class="t" x="540" y="1148" font-size="27" font-weight="800" text-anchor="middle">The change record must read it, or stop being the record.</text>
+
+<text class="m" x="540" y="1235" font-size="18" text-anchor="middle">Sources: AWS What's New (Dec 2, 2026); AWS DevOps Agent, Atlassian JSM and BMC Helix docs</text>
+<line x1="60" y1="1265" x2="1020" y2="1265" stroke="#D6D3CB" stroke-width="2"/>
+<text class="t" x="540" y="1305" font-size="22" font-weight="700" text-anchor="middle">Emerging Things · Rahul Adokar</text>
+</svg>

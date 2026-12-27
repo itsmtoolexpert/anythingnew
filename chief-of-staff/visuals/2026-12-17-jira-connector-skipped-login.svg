@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350" font-family="Helvetica, Arial, sans-serif">
+<style>
+  .bg{fill:#FAF8F3}
+  .t{fill:#14161A}
+  .m{fill:#4A4F57}
+  .lbl{fill:#6B7280;font-weight:700;letter-spacing:2px}
+  .card{fill:#FFFFFF;stroke:#C9CDD3;stroke-width:3}
+  .link{stroke:#C9CDD3;stroke-width:5;fill:none}
+  .dash{stroke-dasharray:10 8}
+  /* lane A (green) runs 0-28%, lane B (red) runs 32-62% */
+  @keyframes ta{0%{transform:translate(175px,345px);opacity:0}2%{opacity:1}8%{transform:translate(470px,345px)}14%{transform:translate(835px,345px)}17%{transform:translate(1055px,345px)}23%{transform:translate(1055px,735px)}26%{transform:translate(850px,735px);opacity:1}28%,100%{transform:translate(850px,735px);opacity:0}}
+  @keyframes tb{0%,31%{transform:translate(175px,535px);opacity:0}33%{opacity:1}41%{transform:translate(470px,535px)}49%{transform:translate(835px,535px)}58%{transform:translate(835px,650px);opacity:1}60%,100%{transform:translate(835px,650px);opacity:0}}
+  #ta{animation:ta 10s linear infinite}
+  #tb{animation:tb 10s linear infinite}
+  @keyframes ga{0%,7%{fill:#FFFFFF;stroke:#C9CDD3}11%,28%{fill:#ECFDF3;stroke:#15803D}30%,100%{fill:#FFFFFF;stroke:#C9CDD3}}
+  @keyframes gb{0%,13%{fill:#FFFFFF;stroke:#C9CDD3}19%,28%{fill:#ECFDF3;stroke:#15803D}30%,100%{fill:#FFFFFF;stroke:#C9CDD3}}
+  #ra{animation:ga 10s linear infinite}
+  #ca{animation:gb 10s linear infinite}
+  @keyframes rb{0%,40%{fill:#FFFFFF;stroke:#C9CDD3}42%,92%{fill:#FEF2F2;stroke:#B91C1C}100%{fill:#FFFFFF;stroke:#C9CDD3}}
+  @keyframes cb{0%,48%{fill:#FFFFFF;stroke:#C9CDD3}50%,92%{fill:#FEF2F2;stroke:#B91C1C}100%{fill:#FFFFFF;stroke:#C9CDD3}}
+  #rb{animation:rb 10s linear infinite}
+  #cb{animation:cb 10s linear infinite}
+  @keyframes skip{0%,40%{opacity:0}42%,92%{opacity:1}100%{opacity:0}}
+  #skip{animation:skip 10s linear infinite}
+  @keyframes jira{0%,26%{stroke:#14161A;fill:#FFFFFF}27%,29%{stroke:#15803D;fill:#ECFDF3}31%,59%{stroke:#14161A;fill:#FFFFFF}61%,92%{stroke:#B91C1C;fill:#FEF2F2}100%{stroke:#14161A;fill:#FFFFFF}}
+  #jira{animation:jira 10s linear infinite}
+  @keyframes chip{0%,60%{fill:#F3F4F6}62%,92%{fill:#FECACA}100%{fill:#F3F4F6}}
+  .chip{animation:chip 10s linear infinite}
+  @keyframes asop{0%,64%{opacity:0}67%,92%{opacity:1}100%{opacity:0}}
+  #asop{animation:asop 10s linear infinite}
+  @keyframes f1{0%,72%{fill:#FFFFFF}74%,94%{fill:#ECFDF3}100%{fill:#FFFFFF}}
+  @keyframes f2{0%,76%{fill:#FFFFFF}78%,94%{fill:#ECFDF3}100%{fill:#FFFFFF}}
+  @keyframes f3{0%,80%{fill:#FFFFFF}82%{fill:#FFF7E6}85%{fill:#FFFFFF}88%,94%{fill:#FFF7E6}100%{fill:#FFFFFF}}
+  #f1{animation:f1 10s linear infinite}
+  #f2{animation:f2 10s linear infinite}
+  #f3{animation:f3 10s linear infinite}
+  @keyframes th{0%,80%{fill:#4A4F57}84%,96%{fill:#14161A}100%{fill:#4A4F57}}
+  #thesis{animation:th 10s linear infinite}
+</style>
+<rect class="bg" width="1080" height="1350"/>
+
+<text x="50" y="92" class="t" font-size="48" font-weight="700">The agent door to Jira</text>
+<text x="50" y="148" class="t" font-size="48" font-weight="700">skipped the login</text>
+<text x="50" y="196" class="m" font-size="24">mcp-atlassian 0.22.0–0.23.0 · CVE-2026-152979 · CVSS 10 · Dec 15, 2026</text>
+
+<text x="50" y="262" class="lbl" font-size="20">WHO CALLS</text>
+<text x="340" y="262" class="lbl" font-size="20">WHICH ROUTE</text>
+<text x="640" y="262" class="lbl" font-size="20">WHOSE CREDENTIALS</text>
+
+<!-- links -->
+<line class="link" x1="300" y1="345" x2="340" y2="345"/>
+<line class="link" x1="600" y1="345" x2="640" y2="345"/>
+<line class="link" x1="300" y1="535" x2="340" y2="535"/>
+<line class="link" x1="600" y1="535" x2="640" y2="535"/>
+<path class="link" d="M1030 345 L1055 345 L1055 735 L850 735"/>
+<path class="link" d="M835 595 L835 650"/>
+
+<!-- lane A -->
+<rect class="card" x="50" y="285" width="250" height="120" rx="14"/>
+<text x="70" y="335" class="t" font-size="24" font-weight="700">Signed-in</text>
+<text x="70" y="367" class="t" font-size="24" font-weight="700">user</text>
+<rect id="ra" class="card" x="340" y="285" width="260" height="120" rx="14"/>
+<text x="360" y="330" class="t" font-size="22" font-weight="700">Auth middleware</text>
+<text x="360" y="362" class="m" font-size="20">checks the user</text>
+<text x="360" y="389" class="m" font-size="20">token</text>
+<rect id="ca" class="card" x="640" y="285" width="390" height="120" rx="14"/>
+<text x="660" y="335" class="t" font-size="24" font-weight="700">The user's own token</text>
+<text x="660" y="367" class="m" font-size="20">acts with the user's rights</text>
+
+<!-- lane B -->
+<rect class="card" x="50" y="475" width="250" height="120" rx="14"/>
+<text x="70" y="525" class="t" font-size="24" font-weight="700">Anyone,</text>
+<text x="70" y="557" class="t" font-size="24" font-weight="700">no login</text>
+<rect id="rb" class="card" x="340" y="475" width="260" height="120" rx="14"/>
+<text x="360" y="520" class="t" font-size="22" font-weight="700">/sse · /messages</text>
+<text x="360" y="552" class="m" font-size="20">SSE routes, auth</text>
+<text x="360" y="579" class="m" font-size="20">middleware not applied</text>
+<g id="skip"><rect x="420" y="448" width="150" height="38" rx="19" fill="#B91C1C"/><text x="495" y="474" fill="#FFFFFF" font-size="20" font-weight="700" text-anchor="middle">SKIPPED</text></g>
+<rect id="cb" class="card" x="640" y="475" width="390" height="120" rx="14"/>
+<text x="660" y="520" class="t" font-size="24" font-weight="700">Global credential fallback</text>
+<text x="660" y="552" class="m" font-size="20">if enabled: the operator's</text>
+<text x="660" y="579" class="m" font-size="20">credentials are used</text>
+
+<!-- target -->
+<rect id="jira" x="230" y="650" width="620" height="170" rx="16" fill="#FFFFFF" stroke="#14161A" stroke-width="4"/>
+<text x="540" y="700" class="t" font-size="30" font-weight="700" text-anchor="middle">Jira + Confluence</text>
+<rect class="chip" x="265" y="728" width="170" height="52" rx="10"/><text x="350" y="762" class="t" font-size="22" text-anchor="middle">read</text>
+<rect class="chip" x="455" y="728" width="170" height="52" rx="10"/><text x="540" y="762" class="t" font-size="22" text-anchor="middle">create</text>
+<rect class="chip" x="645" y="728" width="170" height="52" rx="10"/><text x="730" y="762" class="t" font-size="22" text-anchor="middle">delete</text>
+<g id="asop"><rect x="270" y="836" width="540" height="50" rx="25" fill="#B91C1C"/><text x="540" y="869" fill="#FFFFFF" font-size="22" font-weight="700" text-anchor="middle">Every action runs as the operator</text></g>
+
+<!-- tokens -->
+<circle id="ta" r="16" fill="#15803D"/>
+<circle id="tb" r="16" fill="#B91C1C"/>
+
+<!-- fixes -->
+<text x="50" y="940" class="lbl" font-size="20">TREAT THE CONNECTOR AS A CONFIGURATION ITEM</text>
+<rect id="f1" class="card" x="50" y="960" width="300" height="150" rx="14"/>
+<text x="70" y="1004" class="t" font-size="23" font-weight="700">Pin 0.24.1+</text>
+<text x="70" y="1036" class="m" font-size="20">approved version,</text>
+<text x="70" y="1062" class="m" font-size="20">upgrade = a change</text>
+<rect id="f2" class="card" x="390" y="960" width="300" height="150" rx="14"/>
+<text x="410" y="1004" class="t" font-size="23" font-weight="700">No shared token</text>
+<text x="410" y="1036" class="m" font-size="20">turn off global</text>
+<text x="410" y="1062" class="m" font-size="20">credential fallback</text>
+<rect id="f3" x="730" y="960" width="300" height="150" rx="14" fill="#FFFFFF" stroke="#B45309" stroke-width="3" stroke-dasharray="10 8"/>
+<text x="750" y="1004" class="t" font-size="23" font-weight="700">CMDB: where? ?</text>
+<text x="750" y="1036" class="m" font-size="20">which hosts run it,</text>
+<text x="750" y="1062" class="m" font-size="20">whose token it holds</text>
+
+<text id="thesis" x="50" y="1180" font-size="28" font-weight="700">The connector that writes your tickets is a CI.</text>
+<text x="50" y="1218" class="t" font-size="28" font-weight="700">If nobody owns it, it writes as somebody else.</text>
+<text x="50" y="1264" class="m" font-size="20">Community package sooperset/mcp-atlassian, not Atlassian's own server. Sources: CVE.org, Rapid7.</text>
+<line x1="50" y1="1286" x2="1030" y2="1286" stroke="#C9CDD3" stroke-width="2"/>
+<text x="50" y="1322" class="m" font-size="22" font-weight="700">Emerging Things · Rahul Adokar</text><text x="1030" y="1322" class="m" font-size="20" text-anchor="end">updated 2026-12-18: 0.23.1 fix incomplete</text>
+</svg>

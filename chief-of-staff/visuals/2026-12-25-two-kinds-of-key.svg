@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350" font-family="Helvetica, Arial, sans-serif">
+<style>
+.t{fill:#14161A}.m{fill:#4A4F57}.lbl{fill:#6B7280;font-weight:700;letter-spacing:2px}.card{fill:#FFFFFF;stroke:#C9CDD3;stroke-width:3}.link{stroke:#C9CDD3;stroke-width:5;fill:none}
+@keyframes hub{0%{fill:#FFFFFF;stroke:#C9CDD3}3%{fill:#FFFFFF;stroke:#C9CDD3}5%{fill:#FEF2F2;stroke:#B91C1C}95%{fill:#FEF2F2;stroke:#B91C1C}100%{fill:#FFFFFF;stroke:#C9CDD3}}
+#hub{animation:hub 10s linear infinite}
+@keyframes a0{0%{fill:#FFFFFF;stroke:#C9CDD3}13%{fill:#FFFFFF;stroke:#C9CDD3}15%{fill:#FEF2F2;stroke:#B91C1C}27%{fill:#FEF2F2;stroke:#B91C1C}29%{fill:#ECFDF3;stroke:#15803D}95%{fill:#ECFDF3;stroke:#15803D}100%{fill:#FFFFFF;stroke:#C9CDD3}}
+#a0{animation:a0 10s linear infinite}
+@keyframes b0{0%{fill:#FFFFFF;stroke:#C9CDD3}13%{fill:#FFFFFF;stroke:#C9CDD3}15%{fill:#FEF2F2;stroke:#B91C1C}48%{fill:#FEF2F2;stroke:#B91C1C}50%{fill:#ECFDF3;stroke:#15803D}95%{fill:#ECFDF3;stroke:#15803D}100%{fill:#FFFFFF;stroke:#C9CDD3}}
+#b0{animation:b0 10s linear infinite}
+@keyframes ap0{0%,28%{opacity:0}29%,95%{opacity:1}96%,100%{opacity:0}}
+#ap0{animation:ap0 10s linear infinite}
+@keyframes bq0{0%,14%{opacity:0}15%,48%{opacity:1}49%,100%{opacity:0}}
+#bq0{animation:bq0 10s linear infinite}
+@keyframes bp0{0%,49%{opacity:0}50%,95%{opacity:1}96%,100%{opacity:0}}
+#bp0{animation:bp0 10s linear infinite}
+@keyframes a1{0%{fill:#FFFFFF;stroke:#C9CDD3}13%{fill:#FFFFFF;stroke:#C9CDD3}15%{fill:#FEF2F2;stroke:#B91C1C}27%{fill:#FEF2F2;stroke:#B91C1C}29%{fill:#ECFDF3;stroke:#15803D}95%{fill:#ECFDF3;stroke:#15803D}100%{fill:#FFFFFF;stroke:#C9CDD3}}
+#a1{animation:a1 10s linear infinite}
+@keyframes b1{0%{fill:#FFFFFF;stroke:#C9CDD3}13%{fill:#FFFFFF;stroke:#C9CDD3}15%{fill:#FEF2F2;stroke:#B91C1C}59%{fill:#FEF2F2;stroke:#B91C1C}61%{fill:#ECFDF3;stroke:#15803D}95%{fill:#ECFDF3;stroke:#15803D}100%{fill:#FFFFFF;stroke:#C9CDD3}}
+#b1{animation:b1 10s linear infinite}
+@keyframes ap1{0%,28%{opacity:0}29%,95%{opacity:1}96%,100%{opacity:0}}
+#ap1{animation:ap1 10s linear infinite}
+@keyframes bq1{0%,14%{opacity:0}15%,59%{opacity:1}60%,100%{opacity:0}}
+#bq1{animation:bq1 10s linear infinite}
+@keyframes bp1{0%,60%{opacity:0}61%,95%{opacity:1}96%,100%{opacity:0}}
+#bp1{animation:bp1 10s linear infinite}
+@keyframes a2{0%{fill:#FFFFFF;stroke:#C9CDD3}13%{fill:#FFFFFF;stroke:#C9CDD3}15%{fill:#FEF2F2;stroke:#B91C1C}27%{fill:#FEF2F2;stroke:#B91C1C}29%{fill:#ECFDF3;stroke:#15803D}95%{fill:#ECFDF3;stroke:#15803D}100%{fill:#FFFFFF;stroke:#C9CDD3}}
+#a2{animation:a2 10s linear infinite}
+@keyframes b2{0%{fill:#FFFFFF;stroke:#C9CDD3}13%{fill:#FFFFFF;stroke:#C9CDD3}15%{fill:#FEF2F2;stroke:#B91C1C}70%{fill:#FEF2F2;stroke:#B91C1C}72%{fill:#ECFDF3;stroke:#15803D}95%{fill:#ECFDF3;stroke:#15803D}100%{fill:#FFFFFF;stroke:#C9CDD3}}
+#b2{animation:b2 10s linear infinite}
+@keyframes ap2{0%,28%{opacity:0}29%,95%{opacity:1}96%,100%{opacity:0}}
+#ap2{animation:ap2 10s linear infinite}
+@keyframes bq2{0%,14%{opacity:0}15%,70%{opacity:1}71%,100%{opacity:0}}
+#bq2{animation:bq2 10s linear infinite}
+@keyframes bp2{0%,71%{opacity:0}72%,95%{opacity:1}96%,100%{opacity:0}}
+#bp2{animation:bp2 10s linear infinite}
+@keyframes iv{0%{fill:#FFFFFF;stroke:#C9CDD3}38%{fill:#FFFFFF;stroke:#C9CDD3}40%{fill:#FEF2F2;stroke:#B91C1C}95%{fill:#FEF2F2;stroke:#B91C1C}100%{fill:#FFFFFF;stroke:#C9CDD3}}
+#iv{animation:iv 10s linear infinite}
+@keyframes q0{0%{fill:#FFFFFF;stroke:#C9CDD3}80%{fill:#FFFFFF;stroke:#C9CDD3}82%{fill:#ECFDF3;stroke:#15803D}95%{fill:#ECFDF3;stroke:#15803D}100%{fill:#FFFFFF;stroke:#C9CDD3}}
+#q0{animation:q0 10s linear infinite}
+@keyframes q1{0%{fill:#FFFFFF;stroke:#C9CDD3}84%{fill:#FFFFFF;stroke:#C9CDD3}86%{fill:#ECFDF3;stroke:#15803D}95%{fill:#ECFDF3;stroke:#15803D}100%{fill:#FFFFFF;stroke:#C9CDD3}}
+#q1{animation:q1 10s linear infinite}
+@keyframes q2{0%{fill:#FFFFFF;stroke:#C9CDD3}88%{fill:#FFFFFF;stroke:#C9CDD3}90%{fill:#ECFDF3;stroke:#15803D}95%{fill:#ECFDF3;stroke:#15803D}100%{fill:#FFFFFF;stroke:#C9CDD3}}
+#q2{animation:q2 10s linear infinite}
+@keyframes k1{0%,5%{transform:translate(540px,305px);opacity:0}6%{transform:translate(540px,305px);opacity:1}8%{transform:translate(540px,335px);opacity:1}10%{transform:translate(430px,335px);opacity:1}13%{transform:translate(430px,385px);opacity:1}14%,100%{transform:translate(430px,385px);opacity:0}}
+#k1{animation:k1 10s linear infinite}
+@keyframes k2{0%,5%{transform:translate(540px,305px);opacity:0}6%{transform:translate(540px,305px);opacity:1}8%{transform:translate(540px,335px);opacity:1}10%{transform:translate(650px,335px);opacity:1}13%{transform:translate(650px,385px);opacity:1}14%,100%{transform:translate(650px,385px);opacity:0}}
+#k2{animation:k2 10s linear infinite}
+@keyframes k3{0%,22%{transform:translate(38px,390px);opacity:0}23%{transform:translate(38px,390px);opacity:1}28%{transform:translate(38px,756px);opacity:1}29%,100%{transform:translate(38px,756px);opacity:0}}
+#k3{animation:k3 10s linear infinite}
+@keyframes k4{0%,43%{transform:translate(1042px,447px);opacity:0}44%{transform:translate(1042px,447px);opacity:1}49%{transform:translate(1042px,447px);opacity:1}56%{transform:translate(1042px,575px);opacity:1}60%{transform:translate(1042px,575px);opacity:1}67%{transform:translate(1042px,703px);opacity:1}71%{transform:translate(1042px,703px);opacity:1}72%,100%{transform:translate(1042px,703px);opacity:0}}
+#k4{animation:k4 10s linear infinite}
+</style>
+<rect width="1080" height="1350" fill="#FAF8F3"/>
+<text x="50" y="92" class="t" font-size="54" font-weight="700">Same breach. Two kinds of key.</text>
+<text x="50" y="142" class="m" font-size="24">Exalate Cloud syncs tickets between Jira, ServiceNow, Salesforce and more.</text>
+<text x="50" y="176" class="m" font-size="24">On Dec 16, 2026 an intruder reached the credentials it stored.</text>
+<path class="link" d="M540 305V335M430 335H650M430 335V390M650 335V390"/>
+<rect id="hub" class="card" x="290" y="205" width="500" height="100" rx="14"/>
+<text x="540" y="246" class="t" font-size="28" font-weight="700" text-anchor="middle">Exalate Cloud</text>
+<text x="540" y="281" class="m" font-size="20" text-anchor="middle">stores keys to the tools it connects</text>
+<text x="50" y="372" class="lbl" font-size="20">THE PLATFORM PULLS IT</text>
+<text text-anchor="end" x="1030" y="372" class="lbl" font-size="20">ONLY YOU CAN PULL IT</text>
+<rect id="a0" class="card" x="50" y="390" width="480" height="114" rx="14"/>
+<rect id="b0" class="card" x="550" y="390" width="480" height="114" rx="14"/>
+<text x="72" y="428" class="t" font-size="25" font-weight="700">Jira Cloud</text>
+<text x="72" y="459" class="m" font-size="20">Atlassian revoked the tokens</text>
+<text x="72" y="486" class="m" font-size="20">and issued new ones</text>
+<text x="572" y="428" class="t" font-size="25" font-weight="700">ServiceNow</text>
+<text x="572" y="459" class="m" font-size="20">admin-role login not locked out:</text>
+<text x="572" y="486" class="m" font-size="20">valid until you change it</text>
+<g id="ap0"><rect x="400" y="402" width="115" height="34" rx="17" fill="#15803D"/><text x="457.5" y="426" fill="#FFFFFF" font-size="20" font-weight="700" text-anchor="middle">DEAD</text></g>
+<g id="bq0"><rect x="900" y="402" width="115" height="34" rx="17" fill="#B91C1C"/><text x="957.5" y="426" fill="#FFFFFF" font-size="20" font-weight="700" text-anchor="middle">LIVE</text></g>
+<g id="bp0"><rect x="900" y="402" width="115" height="34" rx="17" fill="#15803D"/><text x="957.5" y="426" fill="#FFFFFF" font-size="20" font-weight="700" text-anchor="middle">DEAD</text></g>
+<rect id="a1" class="card" x="50" y="518" width="480" height="114" rx="14"/>
+<rect id="b1" class="card" x="550" y="518" width="480" height="114" rx="14"/>
+<text x="72" y="556" class="t" font-size="25" font-weight="700">Salesforce</text>
+<text x="72" y="587" class="m" font-size="20">revoked every access and</text>
+<text x="72" y="614" class="m" font-size="20">refresh token</text>
+<text x="572" y="556" class="t" font-size="25" font-weight="700">Azure DevOps</text>
+<text x="572" y="587" class="m" font-size="20">delete the old secret or</text>
+<text x="572" y="614" class="m" font-size="20">token, end its sessions</text>
+<g id="ap1"><rect x="400" y="530" width="115" height="34" rx="17" fill="#15803D"/><text x="457.5" y="554" fill="#FFFFFF" font-size="20" font-weight="700" text-anchor="middle">DEAD</text></g>
+<g id="bq1"><rect x="900" y="530" width="115" height="34" rx="17" fill="#B91C1C"/><text x="957.5" y="554" fill="#FFFFFF" font-size="20" font-weight="700" text-anchor="middle">LIVE</text></g>
+<g id="bp1"><rect x="900" y="530" width="115" height="34" rx="17" fill="#15803D"/><text x="957.5" y="554" fill="#FFFFFF" font-size="20" font-weight="700" text-anchor="middle">DEAD</text></g>
+<rect id="a2" class="card" x="50" y="646" width="480" height="114" rx="14"/>
+<rect id="b2" class="card" x="550" y="646" width="480" height="114" rx="14"/>
+<text x="72" y="684" class="t" font-size="25" font-weight="700">Zendesk</text>
+<text x="72" y="715" class="m" font-size="20">revoked the tokens; sync back</text>
+<text x="72" y="742" class="m" font-size="20">once you re-authorize</text>
+<text x="572" y="684" class="t" font-size="25" font-weight="700">Freshservice</text>
+<text x="572" y="715" class="m" font-size="20">remove the old key,</text>
+<text x="572" y="742" class="m" font-size="20">create a new one</text>
+<g id="ap2"><rect x="400" y="658" width="115" height="34" rx="17" fill="#15803D"/><text x="457.5" y="682" fill="#FFFFFF" font-size="20" font-weight="700" text-anchor="middle">DEAD</text></g>
+<g id="bq2"><rect x="900" y="658" width="115" height="34" rx="17" fill="#B91C1C"/><text x="957.5" y="682" fill="#FFFFFF" font-size="20" font-weight="700" text-anchor="middle">LIVE</text></g>
+<g id="bp2"><rect x="900" y="658" width="115" height="34" rx="17" fill="#15803D"/><text x="957.5" y="682" fill="#FFFFFF" font-size="20" font-weight="700" text-anchor="middle">DEAD</text></g>
+<text x="50" y="812" class="lbl" font-size="20">SAME WEEK, SAME RIGHT-HAND COLUMN</text>
+<rect id="iv" class="card" x="50" y="830" width="980" height="92" rx="14"/>
+<text x="72" y="868" class="t" font-size="25" font-weight="700">Ivanti cloud ITSM</text>
+<text x="72" y="900" class="m" font-size="20">Its customers' app secrets sat in their own Microsoft tenants. Ivanti could not pull them.</text>
+<text x="50" y="966" class="lbl" font-size="20">ASK THIS OF EVERY INTEGRATION (MY TAKE)</text>
+<rect id="q0" class="card" x="50" y="984" width="310" height="128" rx="14"/>
+<text x="70" y="1024" class="t" font-size="24" font-weight="700">1. Who can kill it?</text>
+<text x="70" y="1060" class="m" font-size="20">the platform, or</text>
+<text x="70" y="1088" class="m" font-size="20">only us?</text>
+<rect id="q1" class="card" x="385" y="984" width="310" height="128" rx="14"/>
+<text x="405" y="1024" class="t" font-size="24" font-weight="700">2. Who is on call?</text>
+<text x="405" y="1060" class="m" font-size="20">a named owner and</text>
+<text x="405" y="1088" class="m" font-size="20">a backup, not a team</text>
+<rect id="q2" class="card" x="720" y="984" width="310" height="128" rx="14"/>
+<text x="740" y="1024" class="t" font-size="24" font-weight="700">3. Have we tried?</text>
+<text x="740" y="1060" class="m" font-size="20">pull one key and time it,</text>
+<text x="740" y="1088" class="m" font-size="20">before you need to</text>
+<text x="50" y="1162" class="t" font-size="32" font-weight="700">Know who can kill each key</text>
+<text x="50" y="1200" class="t" font-size="32" font-weight="700">before the vendor's email arrives.</text>
+<text x="50" y="1240" class="m" font-size="20">Sources: Exalate status page and FAQ (Dec 17-24), Ivanti advisory (Dec 23, 2026).</text>
+<path d="M50 1272H1030" stroke="#C9CDD3" stroke-width="2"/>
+<text x="50" y="1315" class="m" font-size="22" font-weight="700">Emerging Things · Rahul Adokar</text>
+<circle id="k1" r="13" fill="#B91C1C"/>
+<circle id="k2" r="13" fill="#B91C1C"/>
+<circle id="k3" r="13" fill="#15803D"/>
+<circle id="k4" r="13" fill="#1D4ED8"/>
+</svg>

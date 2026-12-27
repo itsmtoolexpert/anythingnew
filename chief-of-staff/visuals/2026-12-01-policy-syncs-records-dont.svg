@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350" font-family="Helvetica, Arial, sans-serif">
+<style>
+  .bg{fill:#FAF8F3}
+  .t{fill:#14161A}
+  .m{fill:#4A4F57}
+  .lbl{fill:#6B7280;font-weight:700;letter-spacing:2px}
+  .vendor{fill:#F1F3F6;stroke:#9CA3AF;stroke-width:2}
+  .snow{fill:#F0FDF4;stroke:#15803D;stroke-width:2}
+  .node{fill:#FFFFFF;stroke:#C9CDD3;stroke-width:3}
+  .inv{fill:#FFF4E5;stroke:#C2410C;stroke-width:3;stroke-dasharray:10 8}
+  .tok{fill:#1D4ED8}
+  @keyframes a1{0%,2%{stroke:#C9CDD3;fill:#FFFFFF}4%,22%{stroke:#1D4ED8;fill:#EEF3FF}25%,100%{stroke:#C9CDD3;fill:#FFFFFF}}
+  @keyframes a2{0%,24%{stroke:#C9CDD3;fill:#FFFFFF}26%,46%{stroke:#15803D;fill:#ECFDF3}49%,100%{stroke:#C9CDD3;fill:#FFFFFF}}
+  @keyframes a3{0%,48%{stroke:#C9CDD3;fill:#FFFFFF}50%,70%{stroke:#1D4ED8;fill:#EEF3FF}73%,100%{stroke:#C9CDD3;fill:#FFFFFF}}
+  @keyframes a4{0%,72%{stroke:#C9CDD3;fill:#FFFFFF}74%,96%{stroke:#1D4ED8;fill:#EEF3FF}99%,100%{stroke:#C9CDD3;fill:#FFFFFF}}
+  #a1{animation:a1 10s linear infinite}
+  #a2{animation:a2 10s linear infinite}
+  #a3{animation:a3 10s linear infinite}
+  #a4{animation:a4 10s linear infinite}
+  @keyframes sync{from{stroke-dashoffset:0}to{stroke-dashoffset:-88}}
+  @keyframes syncb{from{stroke-dashoffset:0}to{stroke-dashoffset:88}}
+  #syncR{animation:sync 1.25s linear infinite}
+  #syncL{animation:syncb 1.25s linear infinite}
+  @keyframes fl{0%,30%{opacity:0}34%,46%{opacity:1}50%,100%{opacity:0}}
+  #flag{animation:fl 10s linear infinite}
+  @keyframes rv{0%,36%{stroke:#C9CDD3;fill:#FFFFFF}40%,50%{stroke:#C2410C;fill:#FFF4E5}54%,100%{stroke:#C9CDD3;fill:#FFFFFF}}
+  #s2{animation:rv 10s linear infinite}
+  @keyframes ex{0%,74%{opacity:.2}78%,96%{opacity:1}100%{opacity:.2}}
+  #exlink{animation:ex 10s linear infinite}
+  @keyframes q{0%,78%{opacity:.4}84%,94%{opacity:1}100%{opacity:.4}}
+  #qbox{animation:q 10s linear infinite}
+</style>
+<rect class="bg" width="1080" height="1350"/>
+
+<text class="t" x="60" y="100" font-size="56" font-weight="800">Policy syncs. Records don't.</text>
+<text class="m" x="60" y="148" font-size="23">re:Invent, Dec 1: AWS ships an agent control stack (preview).</text>
+<text class="m" x="60" y="180" font-size="23">ServiceNow plugs its Control Tower into it.</text>
+
+<!-- AWS column -->
+<rect class="vendor" x="40" y="215" width="520" height="790" rx="22"/>
+<text class="lbl" x="66" y="254" font-size="20">AWS · AGENT RUNS HERE</text>
+<line x1="300" y1="300" x2="300" y2="960" stroke="#C9CDD3" stroke-width="5" stroke-dasharray="2 12" stroke-linecap="round"/>
+
+<g>
+  <rect id="a1" class="node" x="66" y="280" width="468" height="140" rx="14"/>
+  <text class="t" x="92" y="326" font-size="29" font-weight="800">1 · IAM for Agents</text>
+  <text class="m" x="92" y="362" font-size="21">an identity per agent; CloudTrail</text>
+  <text class="m" x="92" y="392" font-size="21">records actions by agent</text>
+</g>
+<g>
+  <rect id="a2" class="node" x="66" y="445" width="468" height="140" rx="14"/>
+  <text class="t" x="92" y="491" font-size="29" font-weight="800">2 · Greenlight</text>
+  <text class="m" x="92" y="527" font-size="21">rules enforced outside the agent,</text>
+  <text class="m" x="92" y="557" font-size="21">at the AgentCore gateway</text>
+</g>
+<g>
+  <rect id="a3" class="node" x="66" y="610" width="468" height="140" rx="14"/>
+  <text class="t" x="92" y="656" font-size="29" font-weight="800">3 · Bedrock Gateway</text>
+  <text class="m" x="92" y="692" font-size="21">spend caps per user, group, role</text>
+  <text class="m" x="92" y="722" font-size="21">(gated preview)</text>
+</g>
+<g>
+  <rect id="a4" class="node" x="66" y="775" width="468" height="140" rx="14"/>
+  <text class="t" x="92" y="821" font-size="29" font-weight="800">4 · AWS Assurance</text>
+  <text class="m" x="92" y="857" font-size="21">audit evidence: what each agent</text>
+  <text class="m" x="92" y="887" font-size="21">is configured to do and can reach</text>
+</g>
+<text class="lbl" x="66" y="980" font-size="20">EVIDENCE STAYS IN AWS</text>
+
+<circle class="tok" r="15">
+  <animateMotion dur="10s" repeatCount="indefinite" keyPoints="0;0.33;0.33;0.66;0.66;1;1" keyTimes="0;0.2;0.3;0.5;0.55;0.75;1" calcMode="linear" path="M520,350 L520,515 L520,680 L520,845"/>
+</circle>
+
+<!-- ServiceNow column -->
+<rect class="snow" x="620" y="215" width="420" height="560" rx="22"/>
+<text class="lbl" x="646" y="254" font-size="20" style="letter-spacing:1px">SERVICENOW CONTROL TOWER</text>
+<g>
+  <rect class="node" x="646" y="280" width="368" height="140" rx="14"/>
+  <text class="t" x="668" y="326" font-size="27" font-weight="800">Set policy once</text>
+  <text class="m" x="668" y="362" font-size="21">synced with AgentCore</text>
+  <text class="m" x="668" y="392" font-size="21">+ AI Passport token limits</text>
+</g>
+<g>
+  <rect id="s2" class="node" x="646" y="445" width="368" height="140" rx="14"/>
+  <text class="t" x="668" y="491" font-size="27" font-weight="800">Flag out-of-bounds</text>
+  <text class="m" x="668" y="527" font-size="21">auto-respond or route</text>
+  <text class="m" x="668" y="557" font-size="21">to a human reviewer</text>
+</g>
+<g>
+  <rect class="node" x="646" y="610" width="368" height="140" rx="14"/>
+  <text class="t" x="668" y="656" font-size="27" font-weight="800">Greenlight inside</text>
+  <text class="m" x="668" y="692" font-size="21">finds rule gaps, proposes</text>
+  <text class="m" x="668" y="722" font-size="21">a fix for review</text>
+</g>
+
+<!-- sync arrows -->
+<line id="syncR" x1="534" y1="500" x2="646" y2="350" stroke="#15803D" stroke-width="6" stroke-dasharray="14 8"/>
+<line id="syncL" x1="534" y1="530" x2="646" y2="680" stroke="#15803D" stroke-width="6" stroke-dasharray="14 8"/>
+<text x="1020" y="1060" font-size="20" font-weight="800" fill="#15803D" text-anchor="end">green = policy sync</text>
+<text x="1020" y="1088" font-size="20" font-weight="800" fill="#C2410C" text-anchor="end">red = out-of-bounds flag</text>
+<g id="flag">
+  <line x1="534" y1="515" x2="646" y2="515" stroke="#C2410C" stroke-width="6"/>
+  <polygon points="646,515 628,504 628,526" fill="#C2410C"/>
+  </g>
+
+<!-- missing record -->
+<path id="exlink" d="M534,880 C600,880 640,860 700,840" fill="none" stroke="#C2410C" stroke-width="5" stroke-dasharray="12 10"/>
+<g id="qbox">
+  <rect class="inv" x="620" y="800" width="420" height="205" rx="18"/>
+  <text class="t" x="830" y="848" font-size="26" font-weight="800" text-anchor="middle">ITSM change record</text>
+  <text class="t" x="830" y="882" font-size="26" font-weight="800" text-anchor="middle">for what the agent did ?</text>
+  <text class="m" x="830" y="926" font-size="20" text-anchor="middle">not in the Dec 1 release;</text>
+  <text class="m" x="830" y="954" font-size="20" text-anchor="middle">preview with Entergy,</text>
+  <text class="m" x="830" y="982" font-size="20" text-anchor="middle">GA not announced</text>
+</g>
+
+<text class="m" x="60" y="1060" font-size="20">Sources: ServiceNow / Business Wire;</text>
+<text class="m" x="60" y="1088" font-size="20">itWire, GeekWire, ITPro (all Dec 1).</text>
+<text class="m" x="60" y="1116" font-size="20">All AWS items in preview.</text>
+
+<text class="t" x="60" y="1170" font-size="29" font-weight="800">ITSM now writes the agent's rules.</text>
+<text class="t" x="60" y="1210" font-size="29" font-weight="800">The hyperscaler still keeps the agent's record.</text>
+<text class="m" x="60" y="1310" font-size="20">Emerging Things · Rahul Adokar</text>
+</svg>
