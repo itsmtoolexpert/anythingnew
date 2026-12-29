@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350" font-family="Helvetica, Arial, sans-serif">
+<style>
+.t{fill:#14161A}.m{fill:#4A4F57}.lbl{fill:#6B7280;font-weight:700;letter-spacing:2px}.card{fill:#FFFFFF;stroke:#C9CDD3;stroke-width:3}
+@keyframes a1{0%,4.0%{transform:scaleX(0)}21.8%,97%{transform:scaleX(1)}99%,100%{transform:scaleX(0)}}#a1{animation:a1 10s linear infinite;transform-box:fill-box;transform-origin:left}
+@keyframes a2{0%,21.8%{transform:scaleX(0)}60.0%,97%{transform:scaleX(1)}99%,100%{transform:scaleX(0)}}#a2{animation:a2 10s linear infinite;transform-box:fill-box;transform-origin:left}
+@keyframes a3{0%,60.0%{opacity:0}62.0%,96%{opacity:1}99%,100%{opacity:0}}#a3{animation:a3 10s linear infinite}
+@keyframes b1{0%,4.0%{transform:scaleX(0)}9.1%,97%{transform:scaleX(1)}99%,100%{transform:scaleX(0)}}#b1{animation:b1 10s linear infinite;transform-box:fill-box;transform-origin:left}
+@keyframes b2{0%,9.1%{transform:scaleX(0)}18.0%,97%{transform:scaleX(1)}99%,100%{transform:scaleX(0)}}#b2{animation:b2 10s linear infinite;transform-box:fill-box;transform-origin:left}
+@keyframes b3{0%,18.0%{opacity:0}20.0%,96%{opacity:1}99%,100%{opacity:0}}#b3{animation:b3 10s linear infinite}
+@keyframes la1{0%,14.2%{opacity:0}16.2%,96%{opacity:1}99%,100%{opacity:0}}#la1{animation:la1 10s linear infinite}
+@keyframes la2{0%,34.5%{opacity:0}36.5%,96%{opacity:1}99%,100%{opacity:0}}#la2{animation:la2 10s linear infinite}
+@keyframes lb2{0%,15.5%{opacity:0}17.5%,96%{opacity:1}99%,100%{opacity:0}}#lb2{animation:lb2 10s linear infinite}
+@keyframes lb3{0%,34.5%{opacity:0}36.5%,96%{opacity:1}99%,100%{opacity:0}}#lb3{animation:lb3 10s linear infinite}
+@keyframes sw{0%,4%{transform:translate(70px,0)}60%,96%{transform:translate(950px,0);opacity:1}97%{transform:translate(950px,0);opacity:0}98%{transform:translate(70px,0);opacity:0}100%{transform:translate(70px,0);opacity:1}}#sw{animation:sw 10s linear infinite}
+@keyframes c1{0%,62%{fill:#FFFFFF;stroke:#C9CDD3}64%,96%{fill:#FFF7E0;stroke:#B7791F}100%{fill:#FFFFFF;stroke:#C9CDD3}}#c1{animation:c1 10s linear infinite}
+@keyframes c2{0%,66%{fill:#FFFFFF;stroke:#C9CDD3}68%,96%{fill:#FFF7E0;stroke:#B7791F}100%{fill:#FFFFFF;stroke:#C9CDD3}}#c2{animation:c2 10s linear infinite}
+@keyframes c3{0%,70%{fill:#FFFFFF;stroke:#C9CDD3}72%,96%{fill:#FEF2F2;stroke:#B91C1C}100%{fill:#FFFFFF;stroke:#C9CDD3}}#c3{animation:c3 10s linear infinite}
+@keyframes d1{0%,76%{fill:#FFFFFF;stroke:#C9CDD3}78%,96%{fill:#ECFDF3;stroke:#15803D}100%{fill:#FFFFFF;stroke:#C9CDD3}}#d1{animation:d1 10s linear infinite}
+@keyframes d2{0%,80%{fill:#FFFFFF;stroke:#C9CDD3}82%,96%{fill:#ECFDF3;stroke:#15803D}100%{fill:#FFFFFF;stroke:#C9CDD3}}#d2{animation:d2 10s linear infinite}
+@keyframes d3{0%,84%{fill:#FFFFFF;stroke:#C9CDD3}86%,96%{fill:#ECFDF3;stroke:#15803D}100%{fill:#FFFFFF;stroke:#C9CDD3}}#d3{animation:d3 10s linear infinite}
+</style>
+<rect width="1080" height="1350" fill="#FAF8F3"/>
+<text x="50" y="92" class="t" font-size="56" font-weight="700" >The way out is offline</text>
+<text x="50" y="142" class="m" font-size="24" >Ivanti retires Cherwell on Thursday, Dec 31, 2026. The cloud</text>
+<text x="50" y="174" class="m" font-size="24" >help desk it steers customers to has been dark since Dec 21.</text>
+<text x="150" y="232" class="t" font-size="20" font-weight="700" text-anchor="middle" >Dec 21</text>
+<path d="M150 245V560" stroke="#C9CDD3" stroke-width="2" stroke-dasharray="5 7"/>
+<text x="350" y="232" class="t" font-size="20" font-weight="700" text-anchor="middle" >Dec 31</text>
+<path d="M350 245V560" stroke="#C9CDD3" stroke-width="2" stroke-dasharray="5 7"/>
+<text x="950" y="232" class="t" font-size="20" font-weight="700" text-anchor="middle" >Jan 30</text>
+<path d="M950 245V560" stroke="#C9CDD3" stroke-width="2" stroke-dasharray="5 7"/>
+<rect x="70" y="300" width="930" height="70" rx="8" fill="#ECEAE4"/>
+<rect x="70" y="440" width="930" height="70" rx="8" fill="#ECEAE4"/>
+<rect id="a1" x="70" y="300" width="280" height="70" fill="#15803D"/>
+<rect id="a2" x="350" y="300" width="600" height="70" fill="#F2B53C"/>
+<g id="a3"><rect x="950" y="300" width="50" height="70" fill="#B91C1C"/></g>
+<rect id="b1" x="70" y="440" width="80" height="70" fill="#15803D"/>
+<rect id="b2" x="150" y="440" width="140" height="70" fill="#B91C1C"/>
+<g id="b3"><rect x="290" y="442" width="708" height="66" fill="#FEF2F2" stroke="#B91C1C" stroke-width="3" stroke-dasharray="10 8"/></g>
+<g id="la1"><text x="210.0" y="343" font-size="22" font-weight="700" text-anchor="middle" fill="#FFFFFF">supported</text></g>
+<g id="la2"><text x="650.0" y="343" font-size="22" font-weight="700" text-anchor="middle" fill="#14161A">ended: your tenant closes in 30 days</text></g>
+<g id="lb2"><text x="220.0" y="483" font-size="22" font-weight="700" text-anchor="middle" fill="#FFFFFF">suspended</text></g>
+<g id="lb3"><text x="645.0" y="483" font-size="22" font-weight="700" text-anchor="middle" fill="#B91C1C">no return date as of Dec 26</text></g>
+<text x="962" y="396" class="t" font-size="20" font-weight="700" >closed</text>
+<rect x="66" y="260" width="560" height="32" fill="#FAF8F3"/>
+<text x="70" y="286" font-size="24" class="t"><tspan font-weight="700">Cherwell</tspan><tspan class="m" font-size="20" dx="10">the old help desk, Ivanti-hosted</tspan></text>
+<rect x="66" y="400" width="640" height="32" fill="#FAF8F3"/>
+<text x="70" y="426" font-size="24" class="t"><tspan font-weight="700">Neurons for ITSM cloud</tspan><tspan class="m" font-size="20" dx="10">the one Ivanti points you to</tspan></text>
+<g id="sw"><path d="M0 248V528" stroke="#1D4ED8" stroke-width="5"/><circle cx="0" cy="535" r="13" fill="#1D4ED8"/></g>
+<text x="50" y="612" class="lbl" font-size="20" >THE OTHER DOORS, ON JANUARY 1</text>
+<rect id="c1" class="card" x="50" y="632" width="310" height="164" rx="14"/>
+<text x="70" y="674" class="t" font-size="24" font-weight="700" >Stay on Cherwell</text>
+<text x="70" y="708" class="m" font-size="20" >own perpetual license, on</text>
+<text x="70" y="736" class="m" font-size="20" >your servers: still runs,</text>
+<text x="70" y="764" class="m" font-size="20" >no Ivanti support</text>
+<rect id="c2" class="card" x="385" y="632" width="310" height="164" rx="14"/>
+<text x="405" y="674" class="t" font-size="24" font-weight="700" >Go on-premises</text>
+<text x="405" y="708" class="m" font-size="20" >Neurons on-prem is not</text>
+<text x="405" y="736" class="m" font-size="20" >suspended, but Ivanti does</text>
+<text x="405" y="764" class="m" font-size="20" >not recommend moving now</text>
+<rect id="c3" class="card" x="720" y="632" width="310" height="164" rx="14"/>
+<text x="740" y="674" class="t" font-size="24" font-weight="700" >Wait for the cloud</text>
+<text x="740" y="708" class="m" font-size="20" >a few days’ notice before</text>
+<text x="740" y="736" class="m" font-size="20" >any tenant returns; no</text>
+<text x="740" y="764" class="m" font-size="20" >ticket exports for now</text>
+<text x="50" y="858" class="lbl" font-size="20" >DO THIS BEFORE THURSDAY (MY TAKE)</text>
+<rect id="d1" class="card" x="50" y="878" width="310" height="164" rx="14"/>
+<text x="70" y="920" class="t" font-size="24" font-weight="700" >1. Ask for the data</text>
+<text x="70" y="954" class="m" font-size="20" >open a support case; it</text>
+<text x="70" y="982" class="m" font-size="20" >counts as your written</text>
+<text x="70" y="1010" class="m" font-size="20" >request to Ivanti</text>
+<rect id="d2" class="card" x="385" y="878" width="310" height="164" rx="14"/>
+<text x="405" y="920" class="t" font-size="24" font-weight="700" >2. Pin the cutoff</text>
+<text x="405" y="954" class="m" font-size="20" >get your tenant’s last day</text>
+<text x="405" y="982" class="m" font-size="20" >in writing; an earlier</text>
+<text x="405" y="1010" class="m" font-size="20" >license expiry may count</text>
+<rect id="d3" class="card" x="720" y="878" width="310" height="164" rx="14"/>
+<text x="740" y="920" class="t" font-size="24" font-weight="700" >3. Keep a side log</text>
+<text x="740" y="954" class="m" font-size="20" >changes, approvals and</text>
+<text x="740" y="982" class="m" font-size="20" >password resets, ready to</text>
+<text x="740" y="1010" class="m" font-size="20" >load when a tool is back</text>
+<text x="50" y="1104" class="t" font-size="34" font-weight="700" >An exit plan is only a plan</text>
+<text x="50" y="1146" class="t" font-size="34" font-weight="700" >while the destination is up.</text>
+<text x="50" y="1190" class="m" font-size="20" >The two events are separate; no source says Cherwell was hit. Jan 30 = 30 days after</text>
+<text x="50" y="1216" class="m" font-size="20" >end of life. Export steps come from Ivanti’s Cherwell Asset Management FAQ.</text>
+<text x="50" y="1250" class="m" font-size="20" >Sources: Ivanti end-of-life pages and FAQs; Ivanti ITSM advisory; InvGate.</text>
+<path d="M50 1280H1030" stroke="#C9CDD3" stroke-width="2"/>
+<text x="50" y="1320" class="m" font-size="22" font-weight="700" >Emerging Things · Rahul Adokar</text>
+</svg>
