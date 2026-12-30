@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350" font-family="Helvetica, Arial, sans-serif">
+<style>
+.t{fill:#14161A}.m{fill:#4A4F57}.lbl{fill:#6B7280;font-weight:700;letter-spacing:2px}.card{fill:#FFFFFF;stroke:#C9CDD3;stroke-width:3}
+@keyframes fl{to{stroke-dashoffset:-40}}.fl{animation:fl 1s linear infinite}
+@keyframes r0c{0%,10%{fill:#FFFFFF;stroke:#C9CDD3}11%,96%{fill:#FEF2F2;stroke:#B91C1C}100%{fill:#FFFFFF;stroke:#C9CDD3}}#r0c{animation:r0c 10s linear infinite}
+@keyframes r0b{0%,10%{fill:#15803D}11%,96%{fill:#B91C1C}100%{fill:#15803D}}#r0b{animation:r0b 10s linear infinite}
+@keyframes r0k{0%,10%{transform:translate(44px,0)}11%,96%{transform:translate(0,0)}100%{transform:translate(44px,0)}}#r0k{animation:r0k 10s linear infinite}
+@keyframes r0f{0%,10%{opacity:1}11%,96%{opacity:0}100%{opacity:1}}#r0f{animation:r0f 10s linear infinite}
+@keyframes r0s{0%,10%{opacity:0}11%,96%{opacity:1}100%{opacity:0}}#r0s{animation:r0s 10s linear infinite}
+@keyframes r1c{0%,19%{fill:#FFFFFF;stroke:#C9CDD3}20%,96%{fill:#FEF2F2;stroke:#B91C1C}100%{fill:#FFFFFF;stroke:#C9CDD3}}#r1c{animation:r1c 10s linear infinite}
+@keyframes r1b{0%,19%{fill:#15803D}20%,96%{fill:#B91C1C}100%{fill:#15803D}}#r1b{animation:r1b 10s linear infinite}
+@keyframes r1k{0%,19%{transform:translate(44px,0)}20%,96%{transform:translate(0,0)}100%{transform:translate(44px,0)}}#r1k{animation:r1k 10s linear infinite}
+@keyframes r1f{0%,19%{opacity:1}20%,96%{opacity:0}100%{opacity:1}}#r1f{animation:r1f 10s linear infinite}
+@keyframes r1s{0%,19%{opacity:0}20%,96%{opacity:1}100%{opacity:0}}#r1s{animation:r1s 10s linear infinite}
+@keyframes r2c{0%,28%{fill:#FFFFFF;stroke:#C9CDD3}29%,96%{fill:#FEF2F2;stroke:#B91C1C}100%{fill:#FFFFFF;stroke:#C9CDD3}}#r2c{animation:r2c 10s linear infinite}
+@keyframes r2b{0%,28%{fill:#15803D}29%,96%{fill:#B91C1C}100%{fill:#15803D}}#r2b{animation:r2b 10s linear infinite}
+@keyframes r2k{0%,28%{transform:translate(44px,0)}29%,96%{transform:translate(0,0)}100%{transform:translate(44px,0)}}#r2k{animation:r2k 10s linear infinite}
+@keyframes r2f{0%,28%{opacity:1}29%,96%{opacity:0}100%{opacity:1}}#r2f{animation:r2f 10s linear infinite}
+@keyframes r2s{0%,28%{opacity:0}29%,96%{opacity:1}100%{opacity:0}}#r2s{animation:r2s 10s linear infinite}
+@keyframes r3c{0%,37%{fill:#FFFFFF;stroke:#C9CDD3}38%,49%{fill:#FEF2F2;stroke:#B91C1C}50%,96%{fill:#ECFDF3;stroke:#15803D}100%{fill:#FFFFFF;stroke:#C9CDD3}}#r3c{animation:r3c 10s linear infinite}
+@keyframes r3b{0%,37%{fill:#15803D}38%,49%{fill:#B91C1C}50%,100%{fill:#15803D}}#r3b{animation:r3b 10s linear infinite}
+@keyframes r3k{0%,37%{transform:translate(44px,0)}38%,49%{transform:translate(0,0)}50%,100%{transform:translate(44px,0)}}#r3k{animation:r3k 10s linear infinite}
+@keyframes r3f{0%,37%{opacity:1}38%,49%{opacity:0}50%,100%{opacity:1}}#r3f{animation:r3f 10s linear infinite}
+@keyframes r3s{0%,49%{opacity:0}50%,96%{opacity:1}100%{opacity:0}}#r3s{animation:r3s 10s linear infinite}
+@keyframes c1{0%,56%{fill:#FFFFFF;stroke:#C9CDD3}58%,96%{fill:#ECFDF3;stroke:#15803D}100%{fill:#FFFFFF;stroke:#C9CDD3}}#c1{animation:c1 10s linear infinite}
+@keyframes c2{0%,61%{fill:#FFFFFF;stroke:#C9CDD3}63%,96%{fill:#FEF2F2;stroke:#B91C1C}100%{fill:#FFFFFF;stroke:#C9CDD3}}#c2{animation:c2 10s linear infinite}
+@keyframes d1{0%,68%{fill:#FFFFFF;stroke:#C9CDD3}70%,96%{fill:#EFF4FF;stroke:#1D4ED8}100%{fill:#FFFFFF;stroke:#C9CDD3}}#d1{animation:d1 10s linear infinite}
+@keyframes d2{0%,74%{fill:#FFFFFF;stroke:#C9CDD3}76%,96%{fill:#EFF4FF;stroke:#1D4ED8}100%{fill:#FFFFFF;stroke:#C9CDD3}}#d2{animation:d2 10s linear infinite}
+@keyframes d3{0%,80%{fill:#FFFFFF;stroke:#C9CDD3}82%,96%{fill:#EFF4FF;stroke:#1D4ED8}100%{fill:#FFFFFF;stroke:#C9CDD3}}#d3{animation:d3 10s linear infinite}
+</style>
+<rect width="1080" height="1350" fill="#FAF8F3"/>
+<text x="50" y="92" class="t" font-size="56" font-weight="700">Switched off on purpose</text>
+<text x="50" y="142" class="m" font-size="24">Dec 18 to 28: four tools IT runs on went dark. The attackers</text>
+<text x="50" y="174" class="m" font-size="24">did not pull the plug. The defenders did.</text>
+<rect id="r0c" class="card" x="50" y="206" width="980" height="128" rx="14"/>
+<rect id="r0b" x="72" y="230" width="92" height="48" rx="24" fill="#15803D"/><g id="r0k"><circle cx="96" cy="254" r="18" fill="#FFFFFF"/></g>
+<text x="118" y="310" class="t" font-size="20" font-weight="700" text-anchor="middle">Dec 18</text>
+<text x="196" y="244" class="t" font-size="26" font-weight="700">Exalate Cloud</text>
+<text x="196" y="274" class="m" font-size="20">Atlassian, Salesforce, ServiceNow and</text>
+<text x="196" y="300" class="m" font-size="20">Zendesk disabled its apps. Ticket sync stopped.</text>
+<path d="M196 319 H750" stroke="#C9CDD3" stroke-width="5"/><g id="r0f"><path class="fl" d="M196 319 H750" stroke="#15803D" stroke-width="5" stroke-dasharray="26 14"/></g>
+<g id="r0s">
+<text x="895" y="266" fill="#B91C1C" font-size="28" font-weight="700" text-anchor="middle">STILL OFF*</text>
+<text x="895" y="298" fill="#B91C1C" font-size="22" font-weight="700" text-anchor="middle">as of Dec 27</text>
+</g>
+<rect id="r1c" class="card" x="50" y="346" width="980" height="128" rx="14"/>
+<rect id="r1b" x="72" y="370" width="92" height="48" rx="24" fill="#15803D"/><g id="r1k"><circle cx="96" cy="394" r="18" fill="#FFFFFF"/></g>
+<text x="118" y="450" class="t" font-size="20" font-weight="700" text-anchor="middle">Dec 21</text>
+<text x="196" y="384" class="t" font-size="26" font-weight="700">Ivanti ITSM cloud</text>
+<text x="196" y="414" class="m" font-size="20">Ivanti suspended every commercial tenant.</text>
+<text x="196" y="440" class="m" font-size="20">Tickets and change records out of reach.</text>
+<path d="M196 459 H750" stroke="#C9CDD3" stroke-width="5"/><g id="r1f"><path class="fl" d="M196 459 H750" stroke="#15803D" stroke-width="5" stroke-dasharray="26 14"/></g>
+<g id="r1s">
+<text x="895" y="406" fill="#B91C1C" font-size="28" font-weight="700" text-anchor="middle">STILL OFF</text>
+<text x="895" y="438" fill="#B91C1C" font-size="22" font-weight="700" text-anchor="middle">as of Dec 28</text>
+</g>
+<rect id="r2c" class="card" x="50" y="486" width="980" height="128" rx="14"/>
+<rect id="r2b" x="72" y="510" width="92" height="48" rx="24" fill="#15803D"/><g id="r2k"><circle cx="96" cy="534" r="18" fill="#FFFFFF"/></g>
+<text x="118" y="590" class="t" font-size="20" font-weight="700" text-anchor="middle">Dec 26</text>
+<text x="196" y="524" class="t" font-size="26" font-weight="700">Ansible Galaxy</text>
+<text x="196" y="554" class="m" font-size="20">The Ansible team took the registry down.</text>
+<text x="196" y="580" class="m" font-size="20">Installs that pull from it fail.</text>
+<path d="M196 599 H750" stroke="#C9CDD3" stroke-width="5"/><g id="r2f"><path class="fl" d="M196 599 H750" stroke="#15803D" stroke-width="5" stroke-dasharray="26 14"/></g>
+<g id="r2s">
+<text x="895" y="546" fill="#B91C1C" font-size="28" font-weight="700" text-anchor="middle">STILL OFF</text>
+<text x="895" y="578" fill="#B91C1C" font-size="22" font-weight="700" text-anchor="middle">as of Dec 28</text>
+</g>
+<rect id="r3c" class="card" x="50" y="626" width="980" height="128" rx="14"/>
+<rect id="r3b" x="72" y="650" width="92" height="48" rx="24" fill="#15803D"/><g id="r3k"><circle cx="96" cy="674" r="18" fill="#FFFFFF"/></g>
+<text x="118" y="730" class="t" font-size="20" font-weight="700" text-anchor="middle">Dec 27</text>
+<text x="196" y="664" class="t" font-size="26" font-weight="700">HaloPSA, hosted</text>
+<text x="196" y="694" class="m" font-size="20">Halo pulled every hosted instance about two</text>
+<text x="196" y="720" class="m" font-size="20">hours after an exploit went public.</text>
+<path d="M196 739 H750" stroke="#C9CDD3" stroke-width="5"/><g id="r3f"><path class="fl" d="M196 739 H750" stroke="#15803D" stroke-width="5" stroke-dasharray="26 14"/></g>
+<g id="r3s">
+<text x="895" y="686" fill="#15803D" font-size="28" font-weight="700" text-anchor="middle">BACK ON</text>
+<text x="895" y="718" fill="#15803D" font-size="22" font-weight="700" text-anchor="middle">after 7h 48m</text>
+</g>
+<text x="50" y="794" class="lbl" font-size="20">WHY ONE TOOK HOURS AND ONE IS PAST A WEEK</text>
+<rect id="c1" class="card" x="50" y="812" width="478" height="136" rx="14"/>
+<text x="70" y="850" class="t" font-size="24" font-weight="700">Halo: a hole to patch</text>
+<text x="70" y="882" class="m" font-size="20">A fix was ready, and Halo says its hosted</text>
+<text x="70" y="909" class="m" font-size="20">logs show no evidence of a breach.</text>
+<rect id="c2" class="card" x="552" y="812" width="478" height="136" rx="14"/>
+<text x="572" y="850" class="t" font-size="24" font-weight="700">Ivanti: an intruder to clear out</text>
+<text x="572" y="882" class="m" font-size="20">Customer credentials were accessed. The</text>
+<text x="572" y="909" class="m" font-size="20">core is reportedly being rebuilt.</text>
+<text x="50" y="992" class="lbl" font-size="20">ASK EVERY IT TOOL VENDOR (MY TAKE)</text>
+<rect id="d1" class="card" x="50" y="1010" width="310" height="138" rx="14"/>
+<text x="70" y="1048" class="t" font-size="24" font-weight="700">1. Who can pull it?</text>
+<text x="70" y="1080" class="m" font-size="20">you, the vendor, or a</text>
+<text x="70" y="1107" class="m" font-size="20">platform in between</text>
+<rect id="d2" class="card" x="385" y="1010" width="310" height="138" rx="14"/>
+<text x="405" y="1048" class="t" font-size="24" font-weight="700">2. What do we keep?</text>
+<text x="405" y="1080" class="m" font-size="20">read-only access or an</text>
+<text x="405" y="1107" class="m" font-size="20">export while it is off</text>
+<rect id="d3" class="card" x="720" y="1010" width="310" height="138" rx="14"/>
+<text x="740" y="1048" class="t" font-size="24" font-weight="700">3. Have we tested it?</text>
+<text x="740" y="1080" class="m" font-size="20">one working day with</text>
+<text x="740" y="1107" class="m" font-size="20">the tool switched off</text>
+<text x="50" y="1196" class="t" font-size="34" font-weight="700">Your vendor’s containment is your outage.</text>
+<text x="50" y="1228" class="m" font-size="20">*Zendesk sync is back once customers re-authorize. Times UTC. Green line = work flowing.</text>
+<text x="50" y="1256" class="m" font-size="20">Sources: Exalate, Ivanti, Ansible forum, BleepingComputer, The Hacker News, UW-Milwaukee.</text>
+<path d="M50 1280H1030" stroke="#C9CDD3" stroke-width="2"/>
+<text x="50" y="1320" class="m" font-size="22" font-weight="700">Emerging Things · Rahul Adokar</text>
+</svg>
