@@ -73,7 +73,27 @@ The plugin has no tracking. The map and its small server run only on your comput
 | You submit a false alarm report | The text you see before sending. It can name a file | GitHub, in public |
 
 - **Private code?** Don't map a project if you wouldn't want Anthropic to receive its code.
-- **To stop that card:** click **Don't ask again**, or set `FLOORPLAN_NO_PROMPTS=1`.
+
+### Keep it to Claude only
+
+If the map can't find Claude but you have Codex, it sends your questions to OpenAI instead. To prevent that, and to hide the card that asks for your email, add these lines to `~/.zshrc` (Mac):
+
+```sh
+export FLOORPLAN_ENGINE=claude
+export FLOORPLAN_NO_PROMPTS=1
+```
+
+Then:
+
+1. Open a new terminal. If you use VS Code, restart it too.
+2. If a map is already running, restart it from your project folder:
+
+```sh
+node floorplan/serve.mjs --stop
+node floorplan/serve.mjs
+```
+
+It should say `asking via Claude Code CLI`.
 
 ## Install, update, remove
 
