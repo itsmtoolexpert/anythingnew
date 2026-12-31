@@ -81,7 +81,7 @@ kepler: { html: () => `<label class="f">Distance from the Sun<input type="range"
 };
 const row = (k, note) => `<li><button class="stop pg" data-key="${k}"><b>${esc(obj(canon(k)).name)}</b>${note ? `<small>${esc(note)}</small>` : ''}</button></li>`;
 const dl = a => `<dl>${a.map(q => `<dt>${esc(q[0])}</dt><dd>${esc(q[1])}</dd>`).join('')}</dl>`;
-const pic = k => { const p = PIC[k]; return p ? `<figure><img src="${p.f}" alt="${esc(p.alt)}" loading="lazy"><figcaption>${esc(p.alt)} <a href="${p.u}" target="_blank" rel="noopener">${esc(p.c)}</a></figcaption></figure>` : ''; };
+const pic = k => { const p = PIC[k] || (G.comets.some(c => c.id === k) ? PIC.comet : null); return p ? `<figure><img src="${p.f}" width="${p.w}" height="${p.h}" alt="" onerror="this.parentNode.remove()"><figcaption>${esc(p.alt)} <a href="${p.u}" target="_blank" rel="noopener">Picture: ${esc(p.c)}</a></figcaption></figure>` : ''; };
 
 /* ---------- layered pages ---------- */
 /* each layer: [title, html, code to run once it is on the page] */

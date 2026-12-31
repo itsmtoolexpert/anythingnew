@@ -24,3 +24,4 @@ const box = { addEventListener() {} }, pass = () => ({}); global.window.STARS = 
 const T = window.Learn({ A, G: { ...GUIDE, deep: DEEP }, SKY, $: () => box, S: {}, mem: { get: (k, d) => d, set() {} }, obj: pass, esc: String }), star = s => T.phys(+Object.keys(SKY.names).find(i => SKY.names[i] === s));
 near('Hamal radius, Suns (measured 14.5)', star('Hamal').R, 14.5, 2.5); near('Denebola radius, Suns (measured 1.73)', star('Denebola').R, 1.73, .2); near('Diphda radius, Suns (measured 17)', star('Diphda').R, 17, 2.5);
 assert.deepStrictEqual(T.fold({ x: { d: 1, seen: 'a', at: 5 } }, { x: { d: 3, seen: '', at: 9 }, y: { d: 1, at: 1 } }), { x: { d: 3, seen: '', at: 9, i: 0, ok: 0 }, y: { d: 1, at: 1 } }); console.log('ok merging two logbooks');
+require('./pictures.js'); for (const [k, p] of Object.entries(window.PICTURES)) assert((k === 'comet' || real(k)) && p.alt && p.c && require('fs').existsSync(`${__dirname}/${p.f}`), k); console.log('ok pictures');

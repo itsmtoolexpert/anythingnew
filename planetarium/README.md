@@ -21,6 +21,7 @@ On claude.ai the logbook is saved to the viewer's own account, and each page has
 | `library.js` | In-depth text on the Solar System and stars, with sources |
 | `ideas.js` | Ideas, journeys, questions and dates in space history |
 | `deep-data.js` | 110 Messier objects and other famous ones |
+| `pictures.js`, `images/` | Pictures from images.nasa.gov, with captions and credits |
 | `sky-data.js`, `star-data.js` | Star positions, distances, types and known planets |
 | `check.js` | Run `node check.js` to test the engine, links and star physics |
 
@@ -35,5 +36,7 @@ A star's temperature is estimated from its spectral type, and its power and widt
 The text was checked against NASA, ESA and JPL pages in December 2026. Mission news and moon counts will date; `checked` in `library.js` is the date shown to readers.
 
 New comets are not fetched automatically. Add one in the Events tab, or add its orbit to `content.js`.
+
+Pictures: NASA and its partners, credited under each one.
 
 Star data: [d3-celestial](https://github.com/ofrohn/d3-celestial), BSD 3-Clause (`LICENSE-d3-celestial`). Distances and types: HYG database, CC BY-SA 4.0. Planets: Open Exoplanet Catalogue, MIT (`LICENSE-star-data`). Comet orbits: Minor Planet Center.
