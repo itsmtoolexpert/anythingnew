@@ -243,7 +243,7 @@ function tick() {
 }
 function setRun(v) { S.run = v; $('#run').setAttribute('aria-pressed', v); $('#run').textContent = v ? 'Pause time' : 'Run time'; }
 function setDay(key, keep) { S.day = key; $('#date').value = key; const n = nightOf(key), stops = []; for (let i = 0; i <= 24; i++) { const [a, b] = skyCols(A.altOf('sun', n.noon + i/24, S.place)); stops.push(`${rgb(mix(a, b, .45))} ${(i/24*100).toFixed(1)}%`); } $('#night').style.setProperty('--track', `linear-gradient(90deg,${stops})`);
-  const mk = [['Sunset', n.set, 1], ['Dark', n.astro[0], 0], ['Dawn', n.astro[1], 1], ['Sunrise', n.rise, 0]].filter(q => q[1]); $('#marks').innerHTML = mk.map(([l, t, left]) => `<span style="${left ? `right:${100 - (t - n.noon)*100}%` : `left:${(t - n.noon)*100}%`}">${l} ${clock(t)}</span>`).join('');
+  const mk = [['Sunset', n.set, 1], ['Dark', n.astro[0], 0], ['Dawn', n.astro[1], 1], ['Sunrise', n.rise, 0]].filter(q => q[1]); $('#marks').innerHTML = mk.map(([l, t, left]) => `<span class="${l[0]}${l.length}" style="${left ? `right:min(${100 - (t - n.noon)*100}%, 100% - 92px)` : `left:min(${(t - n.noon)*100}%, 100% - 92px)`}">${l} ${clock(t)}</span>`).join('');
   if (!keep) { picked = null; S.stop = -1; S.playing = false; hush(); if (Math.abs(noonOf(key) - base) > 380 || noonOf(key) < base - 1) loadEvents(); buildTour(); } }
 const restTime = () => { const n = nightOf(S.day), now = A.jdOf(Date.now()); return nightKey(now) === S.day && A.altOf('sun', now, S.place) < -9 ? now : (n.nautical[0] ? Math.min(n.nautical[0] + .06, ((n.nautical[0] + (n.nautical[1] || n.nautical[0] + .1))/2)) : n.noon + .5); };
 /* Face the liveliest part of the sky */
