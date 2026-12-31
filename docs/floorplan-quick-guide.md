@@ -50,7 +50,6 @@ You get a short answer, plus the cards involved.
 - **Health is a quick check, not a security audit.** A short list doesn't prove your app is safe.
 - **It doesn't change your code.** It adds a `floorplan/` folder, which git ignores. It may offer to add a note to `CLAUDE.local.md`. You can say no.
 - **It uses your Claude plan.** The first map costs the most. Updates only re-read what changed.
-- **A card may ask for your email**, to tell you when a hosted version launches. Click **Don't ask again** to skip it.
 - **Check before you share an export.** It shows how your app fits together, but not your source code.
 
 To open the map again later, run this in your project folder:
@@ -60,6 +59,21 @@ node floorplan/serve.mjs
 ```
 
 Add `--stop` to stop it. It also stops by itself two hours after you close the last tab.
+
+## What leaves your computer
+
+The plugin has no tracking. The map and its small server run only on your computer. Some things do go out:
+
+| When | What is sent | To |
+|---|---|---|
+| Claude makes or updates a map | The code it reads, as in any Claude Code task | Anthropic |
+| You ask the map a question | Your question, plus the map details and code needed to answer | Anthropic (OpenAI if you use Codex) |
+| You click **Notify me** on the card about a future hosted version | Your email, and "just me" or "with my team" | The plugin's author |
+| You agree to publish the map to claude.ai | File paths, names, descriptions and structure, not source code | Your private claude.ai account |
+| You submit a false alarm report | The text you see before sending. It can name a file | GitHub, in public |
+
+- **Private code?** Don't map a project if you wouldn't want Anthropic to receive its code.
+- **To stop that card:** click **Don't ask again**, or set `FLOORPLAN_NO_PROMPTS=1`.
 
 ## Install, update, remove
 
