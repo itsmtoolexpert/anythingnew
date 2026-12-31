@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350" font-family="Helvetica, Arial, sans-serif">
+<style>
+.t{fill:#14161A}.m{fill:#4A4F57}.lbl{fill:#6B7280;font-weight:700;letter-spacing:2px}.card{fill:#FFFFFF;stroke:#C9CDD3;stroke-width:3}
+@keyframes a{0%,8%{fill:#FFFFFF;stroke:#C9CDD3}10%,96%{fill:#ECFDF3;stroke:#15803D}100%{fill:#FFFFFF;stroke:#C9CDD3}}#a{animation:a 10s linear infinite}
+@keyframes ah{0%,8%{opacity:0}10%,96%{opacity:1}100%{opacity:0}}#ah{animation:ah 10s linear infinite}
+@keyframes b{0%,20%{fill:#FFFFFF;stroke:#C9CDD3}22%,96%{fill:#FEF2F2;stroke:#B91C1C}100%{fill:#FFFFFF;stroke:#C9CDD3}}#b{animation:b 10s linear infinite}
+@keyframes bh{0%,20%{opacity:0}22%,96%{opacity:1}100%{opacity:0}}#bh{animation:bh 10s linear infinite}
+@keyframes c{0%,33%{fill:#FFFFFF;stroke:#C9CDD3}35%,96%{fill:#FEF2F2;stroke:#B91C1C}100%{fill:#FFFFFF;stroke:#C9CDD3}}#c{animation:c 10s linear infinite}
+@keyframes ch{0%,33%{opacity:0}35%,96%{opacity:1}100%{opacity:0}}#ch{animation:ch 10s linear infinite}
+@keyframes d{0%,45%{fill:#FFFFFF;stroke:#C9CDD3}47%,96%{fill:#FFF7E6;stroke:#B45309}100%{fill:#FFFFFF;stroke:#C9CDD3}}#d{animation:d 10s linear infinite}
+@keyframes dh{0%,45%{opacity:0}47%,96%{opacity:1}100%{opacity:0}}#dh{animation:dh 10s linear infinite}
+@keyframes tk{0%{transform:translate(287px,232px);opacity:0}8%{transform:translate(287px,540px);opacity:1}18%{transform:translate(287px,540px);opacity:1}20%{transform:translate(287px,848px);opacity:1}29%{transform:translate(287px,848px);opacity:1}33%{transform:translate(792px,540px);opacity:1}43%{transform:translate(792px,540px);opacity:1}45%{transform:translate(792px,848px);opacity:1}94%{transform:translate(792px,848px);opacity:1}96%{transform:translate(287px,232px);opacity:0}100%{transform:translate(287px,232px);opacity:0}}#tk{animation:tk 10s linear infinite}
+@keyframes e{0%,58%{fill:#FFFFFF;stroke:#C9CDD3}60%,96%{fill:#EFF4FF;stroke:#1D4ED8}100%{fill:#FFFFFF;stroke:#C9CDD3}}#e{animation:e 10s linear infinite}
+@keyframes f{0%,67%{fill:#FFFFFF;stroke:#C9CDD3}69%,96%{fill:#EFF4FF;stroke:#1D4ED8}100%{fill:#FFFFFF;stroke:#C9CDD3}}#f{animation:f 10s linear infinite}
+@keyframes g{0%,76%{fill:#FFFFFF;stroke:#C9CDD3}78%,96%{fill:#EFF4FF;stroke:#1D4ED8}100%{fill:#FFFFFF;stroke:#C9CDD3}}#g{animation:g 10s linear infinite}
+</style>
+<rect width="1080" height="1350" fill="#FAF8F3"/>
+<rect id="a" class="card" x="50" y="322" width="475" height="240" rx="14"/>
+<rect id="b" class="card" x="50" y="630" width="475" height="240" rx="14"/>
+<rect id="c" class="card" x="555" y="322" width="475" height="240" rx="14"/>
+<rect id="d" class="card" x="555" y="630" width="475" height="240" rx="14"/>
+<g id="tk"><circle r="15" fill="#1D4ED8" stroke="#FFFFFF" stroke-width="4"/></g>
+<text x="50" y="92" class="t" font-size="56" font-weight="700">Hosted or self-hosted?</text>
+<text x="50" y="142" class="m" font-size="24">Service desks of both kinds were hit in December.</text>
+<text x="50" y="174" class="m" font-size="24">They failed at different jobs.</text>
+<rect x="50" y="204" width="475" height="56" rx="12" fill="#14161A"/>
+<text x="287" y="241" fill="#FFFFFF" font-size="26" font-weight="700" text-anchor="middle">HOSTED</text>
+<rect x="555" y="204" width="475" height="56" rx="12" fill="#14161A"/>
+<text x="792" y="241" fill="#FFFFFF" font-size="26" font-weight="700" text-anchor="middle">SELF-HOSTED</text>
+<text x="50" y="304" class="lbl" font-size="20">JOB 1: CLOSE THE HOLE FAST</text>
+<text x="50" y="612" class="lbl" font-size="20">JOB 2: KEEP THE KEYS SAFE</text>
+<g id="ah">
+<text x="74" y="370" fill="#15803D" font-size="26" font-weight="700">VENDOR DOES IT</text>
+</g>
+<text x="74" y="414" class="t" font-size="23">Halo took every hosted server</text>
+<text x="74" y="446" class="t" font-size="23">offline, patched, back in 7h 48m.</text>
+<text x="74" y="478" class="t" font-size="23">ServiceNow fixed its hosted</text>
+<text x="74" y="510" class="t" font-size="23">instances itself.</text>
+<g id="bh">
+<text x="74" y="678" fill="#B91C1C" font-size="26" font-weight="700">VENDOR LOST THEM</text>
+</g>
+<text x="74" y="722" class="t" font-size="23">Ivanti: a database of customer</text>
+<text x="74" y="754" class="t" font-size="23">credentials was accessed. Every</text>
+<text x="74" y="786" class="t" font-size="23">commercial cloud tenant has been</text>
+<text x="74" y="818" class="t" font-size="23">off since Dec 21.</text>
+<g id="ch">
+<text x="579" y="370" fill="#B91C1C" font-size="26" font-weight="700">YOU DO IT, OR NOBODY DOES</text>
+</g>
+<text x="579" y="414" class="t" font-size="23">GLPI: a hole fixed in October 2020</text>
+<text x="579" y="446" class="t" font-size="23">is on the US exploited list now.</text>
+<text x="579" y="478" class="t" font-size="23">Halo: attackers hit self-hosted</text>
+<text x="579" y="510" class="t" font-size="23">servers that were not patched.</text>
+<g id="dh">
+<text x="579" y="678" fill="#B45309" font-size="26" font-weight="700">ONLY AS SAFE AS JOB 1</text>
+</g>
+<text x="579" y="722" class="t" font-size="23">Ivanti on-premises was not part</text>
+<text x="579" y="754" class="t" font-size="23">of the shutdown. But anyone who</text>
+<text x="579" y="786" class="t" font-size="23">gets in through an unpatched hole</text>
+<text x="579" y="818" class="t" font-size="23">can go for your keys too.</text>
+<text x="50" y="920" class="lbl" font-size="20">DO BOTH JOBS, WHICHEVER YOU PICK (MY TAKE)</text>
+<rect id="e" class="card" x="50" y="938" width="312" height="180" rx="14"/>
+<text x="70" y="978" class="t" font-size="25" font-weight="700">1. Patch clock</text>
+<text x="70" y="1012" class="m" font-size="21">hours from “fix is out”</text>
+<text x="70" y="1040" class="m" font-size="21">to “fix is in”, by tool</text>
+<text x="70" y="1093" class="m" font-size="21">hosted: ask the vendor</text>
+<rect id="f" class="card" x="384" y="938" width="312" height="180" rx="14"/>
+<text x="404" y="978" class="t" font-size="25" font-weight="700">2. Key list</text>
+<text x="404" y="1012" class="m" font-size="21">every stored secret and</text>
+<text x="404" y="1040" class="m" font-size="21">who can revoke it</text>
+<text x="404" y="1093" class="m" font-size="21">one drill a quarter</text>
+<rect id="g" class="card" x="718" y="938" width="312" height="180" rx="14"/>
+<text x="738" y="978" class="t" font-size="25" font-weight="700">3. Offline copy</text>
+<text x="738" y="1012" class="m" font-size="21">open tickets, owners</text>
+<text x="738" y="1040" class="m" font-size="21">and asset records</text>
+<text x="738" y="1093" class="m" font-size="21">refreshed weekly</text>
+<text x="50" y="1170" class="t" font-size="34" font-weight="700">Hosting decides which job is yours.</text>
+<text x="50" y="1208" class="t" font-size="34" font-weight="700">It never removes one.</text>
+<text x="50" y="1242" class="m" font-size="20">Exploited list: CISA KEV, added Dec 29; US agencies must fix by Jan 1, 2027.</text>
+<text x="50" y="1269" class="m" font-size="20">Sources: CISA, Halo, Ivanti, ServiceNow, The Hacker News, SecurityWeek.</text>
+<path d="M50 1287 H1030" stroke="#C9CDD3" stroke-width="2"/>
+<text x="50" y="1322" class="m" font-size="22" font-weight="700">Emerging Things · Rahul Adokar</text>
+</svg>
