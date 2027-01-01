@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350" font-family="Helvetica, Arial, sans-serif">
+<style>
+.t{fill:#14161A}.m{fill:#4A4F57}.lbl{fill:#6B7280;font-weight:700;letter-spacing:2px}.card{fill:#FFFFFF;stroke:#C9CDD3;stroke-width:3}
+@keyframes l0{0%,5%{fill:#FFFFFF;stroke:#C9CDD3}7%,96%{fill:#ECFDF3;stroke:#15803D}100%{fill:#FFFFFF;stroke:#C9CDD3}}#l0{animation:l0 10s linear infinite}
+@keyframes r0{0%,11%{fill:#FFFFFF;stroke:#C9CDD3}13%,96%{fill:#FEF2F2;stroke:#B91C1C}100%{fill:#FFFFFF;stroke:#C9CDD3}}#r0{animation:r0 10s linear infinite}
+@keyframes l1{0%,17%{fill:#FFFFFF;stroke:#C9CDD3}19%,96%{fill:#ECFDF3;stroke:#15803D}100%{fill:#FFFFFF;stroke:#C9CDD3}}#l1{animation:l1 10s linear infinite}
+@keyframes r1{0%,23%{fill:#FFFFFF;stroke:#C9CDD3}25%,96%{fill:#FEF2F2;stroke:#B91C1C}100%{fill:#FFFFFF;stroke:#C9CDD3}}#r1{animation:r1 10s linear infinite}
+@keyframes l2{0%,29%{fill:#FFFFFF;stroke:#C9CDD3}31%,96%{fill:#ECFDF3;stroke:#15803D}100%{fill:#FFFFFF;stroke:#C9CDD3}}#l2{animation:l2 10s linear infinite}
+@keyframes r2{0%,35%{fill:#FFFFFF;stroke:#C9CDD3}37%,96%{fill:#FEF2F2;stroke:#B91C1C}100%{fill:#FFFFFF;stroke:#C9CDD3}}#r2{animation:r2 10s linear infinite}
+@keyframes l3{0%,41%{fill:#FFFFFF;stroke:#C9CDD3}43%,96%{fill:#ECFDF3;stroke:#15803D}100%{fill:#FFFFFF;stroke:#C9CDD3}}#l3{animation:l3 10s linear infinite}
+@keyframes r3{0%,47%{fill:#FFFFFF;stroke:#C9CDD3}49%,96%{fill:#FEF2F2;stroke:#B91C1C}100%{fill:#FFFFFF;stroke:#C9CDD3}}#r3{animation:r3 10s linear infinite}
+@keyframes tk{0%{transform:translate(384px,326px);opacity:0}5%{transform:translate(384px,326px);opacity:0}6%{transform:translate(384px,326px);opacity:1}11%{transform:translate(464px,326px);opacity:1}13%{transform:translate(464px,326px);opacity:0}17%{transform:translate(384px,468px);opacity:0}18%{transform:translate(384px,468px);opacity:1}23%{transform:translate(464px,468px);opacity:1}25%{transform:translate(464px,468px);opacity:0}29%{transform:translate(384px,610px);opacity:0}30%{transform:translate(384px,610px);opacity:1}35%{transform:translate(464px,610px);opacity:1}37%{transform:translate(464px,610px);opacity:0}41%{transform:translate(384px,752px);opacity:0}42%{transform:translate(384px,752px);opacity:1}47%{transform:translate(464px,752px);opacity:1}49%{transform:translate(464px,752px);opacity:0}100%{transform:translate(384px,326px);opacity:0}}#tk{animation:tk 10s linear infinite}
+@keyframes c0{0%,58%{fill:#FFFFFF;stroke:#C9CDD3}60%,96%{fill:#EFF4FF;stroke:#1D4ED8}100%{fill:#FFFFFF;stroke:#C9CDD3}}#c0{animation:c0 10s linear infinite}
+@keyframes k0{0%,58%{opacity:0}60%,96%{opacity:1}100%{opacity:0}}#k0{animation:k0 10s linear infinite}
+@keyframes c1{0%,66%{fill:#FFFFFF;stroke:#C9CDD3}68%,96%{fill:#EFF4FF;stroke:#1D4ED8}100%{fill:#FFFFFF;stroke:#C9CDD3}}#c1{animation:c1 10s linear infinite}
+@keyframes k1{0%,66%{opacity:0}68%,96%{opacity:1}100%{opacity:0}}#k1{animation:k1 10s linear infinite}
+@keyframes c2{0%,74%{fill:#FFFFFF;stroke:#C9CDD3}76%,96%{fill:#EFF4FF;stroke:#1D4ED8}100%{fill:#FFFFFF;stroke:#C9CDD3}}#c2{animation:c2 10s linear infinite}
+@keyframes k2{0%,74%{opacity:0}76%,96%{opacity:1}100%{opacity:0}}#k2{animation:k2 10s linear infinite}
+@keyframes st{0%,84%{fill:#FFFFFF;stroke:#C9CDD3}86%,96%{fill:#ECFDF3;stroke:#15803D}100%{fill:#FFFFFF;stroke:#C9CDD3}}#st{animation:st 10s linear infinite}
+@keyframes so{0%,84%{opacity:1}85%,96%{opacity:0}100%{opacity:1}}#so{animation:so 10s linear infinite}
+@keyframes sc{0%,84%{opacity:0}85%,96%{opacity:1}100%{opacity:0}}#sc{animation:sc 10s linear infinite}
+</style>
+<rect width="1080" height="1350" fill="#FAF8F3"/>
+<text x="50" y="92" class="t" font-size="60" font-weight="700">Patched is not closed</text>
+<text x="50" y="138" class="m" font-size="24">Four fixes IT teams were dealing with this week.</text>
+<text x="50" y="170" class="m" font-size="24">What was still true after the new version went in.</text>
+<rect x="50" y="196" width="330" height="50" rx="12" fill="#14161A"/><rect x="470" y="196" width="560" height="50" rx="12" fill="#14161A"/>
+<text x="215" y="229" fill="#FFFFFF" font-size="23" font-weight="700" text-anchor="middle">THE FIX IS IN</text>
+<text x="750" y="229" fill="#FFFFFF" font-size="23" font-weight="700" text-anchor="middle">STILL OPEN UNTIL YOU ACT</text>
+<rect id="l0" class="card" x="50" y="262" width="330" height="128" rx="14"/><rect id="r0" class="card" x="470" y="262" width="560" height="128" rx="14"/>
+<path d="M384 326 H464" stroke="#C9CDD3" stroke-width="5"/>
+<text x="72" y="302" class="t" font-size="27" font-weight="700">HaloPSA</text>
+<text x="72" y="332" class="m" font-size="20">service desk for MSPs</text>
+<text x="72" y="367" fill="#15803D" font-size="21" font-weight="700">build 2.250.115</text>
+<text x="492" y="302" fill="#B91C1C" font-size="26" font-weight="700">An attacker&#x27;s API key</text>
+<text x="492" y="337" class="t" font-size="22">A key made before the upgrade can still work.</text>
+<text x="492" y="367" class="t" font-size="22">Look for API applications you did not create.</text>
+<rect id="l1" class="card" x="50" y="404" width="330" height="128" rx="14"/><rect id="r1" class="card" x="470" y="404" width="560" height="128" rx="14"/>
+<path d="M384 468 H464" stroke="#C9CDD3" stroke-width="5"/>
+<text x="72" y="444" class="t" font-size="27" font-weight="700">PaperCut NG/MF</text>
+<text x="72" y="474" class="m" font-size="20">print management</text>
+<text x="72" y="509" fill="#15803D" font-size="21" font-weight="700">26.0.8 or 25.0.15</text>
+<text x="492" y="444" fill="#B91C1C" font-size="26" font-weight="700">An attacker&#x27;s admin account</text>
+<text x="492" y="479" class="t" font-size="22">“Installing the update alone does not</text>
+<text x="492" y="509" class="t" font-size="22">remediate an existing compromise.”</text>
+<rect id="l2" class="card" x="50" y="546" width="330" height="128" rx="14"/><rect id="r2" class="card" x="470" y="546" width="560" height="128" rx="14"/>
+<path d="M384 610 H464" stroke="#C9CDD3" stroke-width="5"/>
+<text x="72" y="586" class="t" font-size="27" font-weight="700">Citrix NetScaler</text>
+<text x="72" y="616" class="m" font-size="20">remote access gateway</text>
+<text x="72" y="651" fill="#15803D" font-size="21" font-weight="700">fixed since August</text>
+<text x="492" y="586" fill="#B91C1C" font-size="26" font-weight="700">Sessions from before</text>
+<text x="492" y="621" class="t" font-size="22">Logins issued before the upgrade stay valid.</text>
+<text x="492" y="651" class="t" font-size="22">End every session after you upgrade.</text>
+<rect id="l3" class="card" x="50" y="688" width="330" height="128" rx="14"/><rect id="r3" class="card" x="470" y="688" width="560" height="128" rx="14"/>
+<path d="M384 752 H464" stroke="#C9CDD3" stroke-width="5"/>
+<text x="72" y="728" class="t" font-size="27" font-weight="700">QEMU</text>
+<text x="72" y="758" class="m" font-size="20">runs virtual machines</text>
+<text x="72" y="793" fill="#15803D" font-size="21" font-weight="700">host package updated</text>
+<text x="492" y="728" fill="#B91C1C" font-size="26" font-weight="700">VMs on the old code</text>
+<text x="492" y="763" class="t" font-size="22">Each running VM keeps the old version until a</text>
+<text x="492" y="793" class="t" font-size="22">full stop and start. A guest reboot is not enough.</text>
+<g id="tk"><circle r="14" fill="#1D4ED8" stroke="#FFFFFF" stroke-width="4"/></g>
+<text x="50" y="858" class="lbl" font-size="20">THREE BOXES BEFORE THE TICKET CLOSES (MY TAKE)</text>
+<rect id="c0" class="card" x="50" y="876" width="312" height="132" rx="14"/>
+<rect x="70" y="896" width="32" height="32" rx="6" fill="#FFFFFF" stroke="#4A4F57" stroke-width="3"/>
+<path id="k0" d="M77 912 l7 8 l12 -16" fill="none" stroke="#1D4ED8" stroke-width="5"/>
+<text x="116" y="922" class="t" font-size="26" font-weight="700">Fixed</text>
+<text x="70" y="960" class="m" font-size="21">new version confirmed</text>
+<text x="70" y="988" class="m" font-size="21">on the running system</text>
+<rect id="c1" class="card" x="384" y="876" width="312" height="132" rx="14"/>
+<rect x="404" y="896" width="32" height="32" rx="6" fill="#FFFFFF" stroke="#4A4F57" stroke-width="3"/>
+<path id="k1" d="M411 912 l7 8 l12 -16" fill="none" stroke="#1D4ED8" stroke-width="5"/>
+<text x="450" y="922" class="t" font-size="26" font-weight="700">Checked</text>
+<text x="404" y="960" class="m" font-size="21">logs read back to before</text>
+<text x="404" y="988" class="m" font-size="21">the flaw was public</text>
+<rect id="c2" class="card" x="718" y="876" width="312" height="132" rx="14"/>
+<rect x="738" y="896" width="32" height="32" rx="6" fill="#FFFFFF" stroke="#4A4F57" stroke-width="3"/>
+<path id="k2" d="M745 912 l7 8 l12 -16" fill="none" stroke="#1D4ED8" stroke-width="5"/>
+<text x="784" y="922" class="t" font-size="26" font-weight="700">Cleared</text>
+<text x="738" y="960" class="m" font-size="21">old sessions, keys and</text>
+<text x="738" y="988" class="m" font-size="21">accounts are gone</text>
+<rect id="st" class="card" x="50" y="1026" width="980" height="62" rx="14"/>
+<g id="so"><text x="540" y="1066" text-anchor="middle" font-size="25" font-weight="700" fill="#B45309">TICKET: PATCHED, STILL OPEN</text></g><g id="sc"><text x="540" y="1066" text-anchor="middle" font-size="25" font-weight="700" fill="#15803D">TICKET: CLOSED</text></g>
+<text x="50" y="1138" class="t" font-size="34" font-weight="700">The patch locks the door.</text>
+<text x="50" y="1178" class="t" font-size="34" font-weight="700">It doesn’t check who is already inside.</text>
+<text x="50" y="1216" class="m" font-size="20">No attacks reported for QEMU. The other three are on the US exploited list.</text>
+<text x="50" y="1243" class="m" font-size="20">PaperCut quote: security bulletin, Dec 29, 2026.</text>
+<text x="50" y="1270" class="m" font-size="20">Sources: Halo, Huntress, PaperCut, SOCRadar, Proxmox, Red Hat, CISA.</text>
+<path d="M50 1287 H1030" stroke="#C9CDD3" stroke-width="2"/>
+<text x="50" y="1322" class="m" font-size="22" font-weight="700">Emerging Things · Rahul Adokar</text>
+</svg>
