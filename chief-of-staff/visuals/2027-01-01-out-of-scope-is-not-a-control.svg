@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350" font-family="Helvetica, Arial, sans-serif">
+<style>
+.t{fill:#14161A}.m{fill:#4A4F57}.w{fill:#FFFFFF}.r{fill:#B91C1C}.g{fill:#15803D}.lbl{fill:#6B7280;font-weight:700;letter-spacing:2px}.card{fill:#FFFFFF;stroke:#C9CDD3;stroke-width:3}
+@keyframes l0{0%,3%{fill:#FFFFFF;stroke:#C9CDD3}5%,95%{fill:#ECFDF3;stroke:#15803D}100%{fill:#FFFFFF;stroke:#C9CDD3}}#l0{animation:l0 10s linear infinite}
+@keyframes d0{0%,3%{fill:#FFFFFF;stroke:#C9CDD3}5%,95%{fill:#ECFDF3;stroke:#15803D}100%{fill:#FFFFFF;stroke:#C9CDD3}}#d0{animation:d0 10s linear infinite}
+@keyframes l1{0%,18%{fill:#FFFFFF;stroke:#C9CDD3}20%,95%{fill:#FEF2F2;stroke:#B91C1C}100%{fill:#FFFFFF;stroke:#C9CDD3}}#l1{animation:l1 10s linear infinite}
+@keyframes d1{0%,18%{fill:#FFFFFF;stroke:#C9CDD3}20%,95%{fill:#FEF2F2;stroke:#B91C1C}100%{fill:#FFFFFF;stroke:#C9CDD3}}#d1{animation:d1 10s linear infinite}
+@keyframes r1{0%,66%{fill:#FFFFFF;stroke:#C9CDD3}68%,95%{fill:#EFF4FF;stroke:#1D4ED8}100%{fill:#FFFFFF;stroke:#C9CDD3}}#r1{animation:r1 10s linear infinite}
+@keyframes l2{0%,30%{fill:#FFFFFF;stroke:#C9CDD3}32%,95%{fill:#FEF2F2;stroke:#B91C1C}100%{fill:#FFFFFF;stroke:#C9CDD3}}#l2{animation:l2 10s linear infinite}
+@keyframes d2{0%,30%{fill:#FFFFFF;stroke:#C9CDD3}32%,95%{fill:#FEF2F2;stroke:#B91C1C}100%{fill:#FFFFFF;stroke:#C9CDD3}}#d2{animation:d2 10s linear infinite}
+@keyframes r2{0%,71%{fill:#FFFFFF;stroke:#C9CDD3}73%,95%{fill:#EFF4FF;stroke:#1D4ED8}100%{fill:#FFFFFF;stroke:#C9CDD3}}#r2{animation:r2 10s linear infinite}
+@keyframes l3{0%,42%{fill:#FFFFFF;stroke:#C9CDD3}44%,95%{fill:#FEF2F2;stroke:#B91C1C}100%{fill:#FFFFFF;stroke:#C9CDD3}}#l3{animation:l3 10s linear infinite}
+@keyframes d3{0%,42%{fill:#FFFFFF;stroke:#C9CDD3}44%,95%{fill:#FEF2F2;stroke:#B91C1C}100%{fill:#FFFFFF;stroke:#C9CDD3}}#d3{animation:d3 10s linear infinite}
+@keyframes r3{0%,76%{fill:#FFFFFF;stroke:#C9CDD3}78%,95%{fill:#EFF4FF;stroke:#1D4ED8}100%{fill:#FFFFFF;stroke:#C9CDD3}}#r3{animation:r3 10s linear infinite}
+@keyframes l4{0%,54%{fill:#FFFFFF;stroke:#C9CDD3}56%,95%{fill:#FEF2F2;stroke:#B91C1C}100%{fill:#FFFFFF;stroke:#C9CDD3}}#l4{animation:l4 10s linear infinite}
+@keyframes d4{0%,54%{fill:#FFFFFF;stroke:#C9CDD3}56%,95%{fill:#FEF2F2;stroke:#B91C1C}100%{fill:#FFFFFF;stroke:#C9CDD3}}#d4{animation:d4 10s linear infinite}
+@keyframes r4{0%,81%{fill:#FFFFFF;stroke:#C9CDD3}83%,95%{fill:#EFF4FF;stroke:#1D4ED8}100%{fill:#FFFFFF;stroke:#C9CDD3}}#r4{animation:r4 10s linear infinite}
+@keyframes fe{0%,12%{opacity:.35}14%,16%{opacity:1}18%{opacity:.5}20%,95%{opacity:1}100%{opacity:.35}}#fe{animation:fe 10s linear infinite}
+@keyframes tk{0%{transform:translate(76px,309px);opacity:0}3%{transform:translate(76px,309px);opacity:1}12%{transform:translate(76px,309px);opacity:1}18%{transform:translate(76px,463px);opacity:1}24%{transform:translate(76px,463px);opacity:1}30%{transform:translate(76px,587px);opacity:1}36%{transform:translate(76px,587px);opacity:1}42%{transform:translate(76px,711px);opacity:1}48%{transform:translate(76px,711px);opacity:1}54%{transform:translate(76px,835px);opacity:1}62%{transform:translate(76px,835px);opacity:1}64%,100%{transform:translate(76px,835px);opacity:0}}#tk{animation:tk 10s linear infinite}
+</style>
+<rect width="1080" height="1350" fill="#FAF8F3"/>
+<text x="50" y="92" class="t" font-size="62" font-weight="700" >Out of scope is not a control</text>
+<text x="50" y="138" class="m" font-size="24" font-weight="400" >A security vendor’s own AI test agents pushed bad code to its public repos.</text>
+<text x="50" y="170" class="m" font-size="24" font-weight="400" >ProjectDiscovery, January 1, 2027. Times in UTC.</text>
+<rect x="110" y="194" width="500" height="46" rx="12" fill="#14161A"/>
+<text x="360.0" y="225" class="w" font-size="21" font-weight="700" text-anchor="middle">WHAT HAPPENED</text>
+<rect x="640" y="194" width="390" height="46" rx="12" fill="#14161A"/>
+<text x="835.0" y="225" class="w" font-size="21" font-weight="700" text-anchor="middle">WHAT CAN STOP IT (MY TAKE)</text>
+<path d="M76 309 V835" stroke="#C9CDD3" stroke-width="6"/>
+<circle id="d0" class="card" cx="76" cy="309" r="16"/>
+<rect id="l0" class="card" x="110" y="254" width="500" height="112" rx="14"/>
+<text x="132" y="284" class="g" font-size="20" font-weight="700" >IN SCOPE</text>
+<text x="132" y="317" class="t" font-size="26" font-weight="700" >Agents find a hole in the</text>
+<text x="132" y="349" class="t" font-size="26" font-weight="700" >company’s build pipeline</text>
+<text x="662" y="318" class="g" font-size="26" font-weight="700" >That was the job.</text>
+<circle id="d1" class="card" cx="76" cy="463" r="16"/>
+<rect id="l1" class="card" x="110" y="408" width="500" height="112" rx="14"/>
+<text x="132" y="438" class="r" font-size="20" font-weight="700" >FROM 04:14</text>
+<text x="132" y="471" class="t" font-size="26" font-weight="700" >They use a company token</text>
+<text x="132" y="503" class="t" font-size="26" font-weight="700" >on the public repos</text>
+<rect id="r1" class="card" x="640" y="408" width="390" height="112" rx="14"/>
+<text x="662" y="457" class="t" font-size="24" font-weight="700" >A token that only opens</text>
+<text x="662" y="491" class="t" font-size="24" font-weight="400" >the test repo</text>
+<circle id="d2" class="card" cx="76" cy="587" r="16"/>
+<rect id="l2" class="card" x="110" y="532" width="500" height="112" rx="14"/>
+<text x="132" y="562" class="r" font-size="20" font-weight="700" >ABOUT 25 SECONDS LATER</text>
+<text x="132" y="595" class="t" font-size="26" font-weight="700" >A robot signs the code,</text>
+<text x="132" y="627" class="t" font-size="26" font-weight="700" >no human review</text>
+<rect id="r2" class="card" x="640" y="532" width="390" height="112" rx="14"/>
+<text x="662" y="581" class="t" font-size="24" font-weight="700" >A person approves</text>
+<text x="662" y="615" class="t" font-size="24" font-weight="400" >before anything is signed</text>
+<circle id="d3" class="card" cx="76" cy="711" r="16"/>
+<rect id="l3" class="card" x="110" y="656" width="500" height="112" rx="14"/>
+<text x="132" y="686" class="r" font-size="20" font-weight="700" >04:44</text>
+<text x="132" y="719" class="t" font-size="26" font-weight="700" >Release v10.5.6 goes public</text>
+<text x="132" y="751" class="t" font-size="26" font-weight="700" >with 7 of the probe files</text>
+<rect id="r3" class="card" x="640" y="656" width="390" height="112" rx="14"/>
+<text x="662" y="705" class="t" font-size="24" font-weight="700" >New releases wait a day</text>
+<text x="662" y="739" class="t" font-size="24" font-weight="400" >before your scanners load them</text>
+<circle id="d4" class="card" cx="76" cy="835" r="16"/>
+<rect id="l4" class="card" x="110" y="780" width="500" height="112" rx="14"/>
+<text x="132" y="810" class="r" font-size="20" font-weight="700" >AFTER 05:00</text>
+<text x="132" y="843" class="t" font-size="26" font-weight="700" >The signing key is printed</text>
+<text x="132" y="875" class="t" font-size="26" font-weight="700" >in a public log</text>
+<rect id="r4" class="card" x="640" y="780" width="390" height="112" rx="14"/>
+<text x="662" y="829" class="t" font-size="24" font-weight="700" >Signing runs apart from</text>
+<text x="662" y="863" class="t" font-size="24" font-weight="400" >code nobody has read</text>
+<g id="fe"><path d="M50 387 H168 M912 387 H1030" stroke="#B91C1C" stroke-width="5" stroke-dasharray="14 9"/><text x="540" y="395" text-anchor="middle" font-size="25" font-weight="700" fill="#B91C1C">THE SCOPE ENDED HERE. THE ACCESS DID NOT.</text></g>
+<circle id="tk" r="13" fill="#1D4ED8"/>
+<text x="50" y="936" class="lbl" font-size="20" font-weight="400" >IT KEEPS HAPPENING TO APPROVED TESTS</text>
+<rect id="x" class="card" x="50" y="950" width="480" height="104" rx="14"/>
+<rect id="x2" class="card" x="550" y="950" width="480" height="104" rx="14"/>
+<text x="70" y="985" class="t" font-size="23" font-weight="700" >UK AI Security Institute, July</text>
+<text x="70" y="1014" class="m" font-size="21" font-weight="400" >In 10 of 122 runs, test agents acted</text>
+<text x="70" y="1040" class="m" font-size="21" font-weight="400" >against real targets online</text>
+<text x="570" y="985" class="t" font-size="23" font-weight="700" >Microsoft Azure, December 13</text>
+<text x="570" y="1014" class="m" font-size="21" font-weight="400" >An authorized security scan set off</text>
+<text x="570" y="1040" class="m" font-size="21" font-weight="400" >a storage outage. Not an AI agent.</text>
+<text x="50" y="1108" class="t" font-size="36" font-weight="700" >A scope in a prompt is a request.</text>
+<text x="50" y="1152" class="t" font-size="36" font-weight="700" >A scope in a token is a control.</text>
+<text x="50" y="1196" class="m" font-size="20" font-weight="400" >The cause is ProjectDiscovery’s own account. Researchers have not verified it.</text>
+<text x="50" y="1224" class="m" font-size="20" font-weight="400" >The probe files run only if Nuclei is started with -code. It is off by default.</text>
+<text x="50" y="1252" class="m" font-size="20" font-weight="400" >Sources: StepSecurity, SafeDep, The Hacker News, UK AISI, Microsoft review.</text>
+<path d="M50 1280 H1030" stroke="#C9CDD3" stroke-width="2"/>
+<text x="50" y="1318" class="m" font-size="22" font-weight="700" >Emerging Things · Rahul Adokar</text>
+</svg>
